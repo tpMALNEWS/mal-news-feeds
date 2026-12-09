@@ -1,247 +1,327 @@
 {
-  "generated": "2026-12-09T14:30:04.463Z",
-  "max_total": 30,
+  "generated": "2026-12-09T16:32:42.584Z",
+  "max_total": 40,
   "max_per_feed": 4,
   "items": [
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Hezbollah supporters block roads for hours in show of force against govt",
+      "link": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-roads-hours-show-force-against-govt",
+      "date": "2026-12-09T11:30:24-0500"
+    },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Why we accepted 30% salary increase despite demanding 50% &#8211; NMA",
-      "link": "https://www.premiumtimesng.com/health/health-news/931311-why-we-accepted-30-salary-increase-despite-demanding-50-nma.html",
-      "date": "Wed, 09 Dec 2026 14:23:35 +0000"
+      "title": "Kefas’ ₦848.8bn 2027 budget raises questions over ₦390bn funding gap",
+      "link": "https://www.premiumtimesng.com/regional/north-central/931344-kefas-%e2%82%a6848-8bn-2027-budget-raises-questions-over-%e2%82%a6390bn-funding-gap.html",
+      "date": "Wed, 09 Dec 2026 16:29:16 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism",
+      "link": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
+      "date": "Wed, 09 Dec 2026 21:28:20 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Andrew Tate charged with four child sex offences in UK relating to 15yo girl",
+      "link": "https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082",
+      "date": "Wed, 09 Dec 2026 16:26:23 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Stick-y situation: FIA says 6 arrested for posing as hockey players headed to US for tournament",
+      "link": "https://www.dawn.com/news/2050124/stick-y-situation-fia-says-6-arrested-for-posing-as-hockey-players-headed-to-us-for-tournament",
+      "date": "Wed, 09 Dec 2026 21:25:42 +0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
+      "link": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+      "date": "Wed, 09 Dec 2026 16:21:41 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Niger governor proposes N873.6bn budget amid worsening insecurity",
+      "link": "https://www.premiumtimesng.com/regional/north-central/931341-niger-governor-proposes-n873-6bn-budget-amid-worsening-insecurity.html",
+      "date": "Wed, 09 Dec 2026 16:17:28 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "'It was heartbreaking’: Mother of Palestine Action activist jailed as terrorist speaks before appeal",
+      "link": "https://www.middleeasteye.net/news/it-was-heartbreaking-mother-palestine-action-activist-jailed-terrorist-speaks-appeal",
+      "date": "Wed, 09 Dec 2026 16:15:28 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "NDAA includes trans athletes ban at defense schools",
+      "link": "https://thehill.com/homenews/house/6268846-ndaa-transgender-sports-ban/",
+      "date": "Wed, 09 Dec 2026 16:15:19 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Here's how human forerunners butchered an elephant 2.6 million years ago",
+      "link": "https://www.dawn.com/news/2050127/heres-how-human-forerunners-butchered-an-elephant-26-million-years-ago",
+      "date": "Wed, 09 Dec 2026 21:14:36 +0500"
     },
     {
       "fuente": "The Moscow Times",
       "region": "Rusia",
       "tipo": "noticia",
-      "title": "Moscow Court Jails U.S. Man Over 10 Years for Drug Smuggling",
-      "link": "https://www.themoscowtimes.com/2026/12/09/moscow-court-jails-us-man-over-10-years-for-drug-smuggling-a812487",
-      "date": "Wed, 09 Dec 2026 14:22:43 GMT"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel",
-      "link": "https://www.middleeasteye.net/news/belgium-investigating-flights-allegedly-used-uk-military-supplies-israel",
-      "date": "Wed, 09 Dec 2026 14:16:43 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "TRENDING: Dangote announces 30-month break from social events",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/931307-trending-dangote-announces-30-month-break-from-social-events.html",
-      "date": "Wed, 09 Dec 2026 14:13:42 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Hong Kong Palace Museum postpones Russian art exhibition over transport woes",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3377473/hong-kong-palace-museum-postpones-russian-art-exhibition-over-transport-woes",
-      "date": "Wed, 09 Dec 2026 14:07:42 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Is Europe on the brink of World War Three?",
-      "link": "https://www.middleeasteye.net/opinion/europe-brink-world-war-three",
-      "date": "Wed, 09 Dec 2026 14:05:35 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Firms interested in Hong Kong’s industrial park hit double digits as launch nears",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377470/firms-interested-hong-kongs-industrial-park-hit-double-digits-launch-nears",
-      "date": "Wed, 09 Dec 2026 14:04:57 +0000"
+      "title": "Moscow Court Extends Detention of Japanese Reporter Yuki Imai",
+      "link": "https://www.themoscowtimes.com/2026/12/09/moscow-court-extends-detention-of-japanese-reporter-yuki-imai-a812490",
+      "date": "Wed, 09 Dec 2026 16:13:53 GMT"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Un joven sufrió amputación por pólvora en Popayán durante las Velitas: van 16 quemados en el Cauca desde que arrancó diciembre y seis son menores",
-      "link": "https://www.eltiempo.com/colombia/cali/un-joven-sufrio-amputacion-por-polvora-en-popayan-durante-las-velitas-van-16-quemados-en-el-cauca-desde-que-arranco-diciembre-y-seis-son-menores-3608036",
-      "date": "2026-12-09T09:04:28-05:00"
+      "title": "Hombre requerido por narcotráfico en Venezuela fue retenido en Bucaramanga tras circular roja de la Interpol",
+      "link": "https://www.eltiempo.com/colombia/santander/hombre-requerido-por-narcotrafico-en-venezuela-fue-retenido-en-bucaramanga-tras-circular-roja-de-la-interpol-3608086",
+      "date": "2026-12-09T11:12:38-05:00"
     },
     {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Praising US Sen. Chuck Schumer, his life and achievements - opinion",
-      "link": "https://www.jpost.com/opinion/article-917599",
-      "date": "Wed, 09 Dec 2026 14:02:58 GMT"
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "date": "Thu, 10 Dec 2026 00:11:56 +0800"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "ICC witness Lerma flags ‘strange’ patterns in ‘nanlaban’ drug war deaths",
+      "link": "https://www.rappler.com/philippines/photojournalist-raffy-lerma-icc-testimony-strange-patterns-nanlaban-drug-war/",
+      "date": "Thu, 10 Dec 2026 00:09:51 +0800"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Zhuhai air show: China’s ‘new-type conventional submarine’ a glimpse of evolving designs",
-      "link": "https://www.scmp.com/news/china/military/article/3377401/zhuhai-air-show-chinas-new-type-conventional-submarine-glimpse-evolving-designs",
-      "date": "Wed, 09 Dec 2026 14:00:12 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump’s TikTok slush fund makes the presidency a personal piggy bank",
-      "link": "https://thehill.com/opinion/white-house/6266413-trump-tiktok-slush-fund/",
-      "date": "Wed, 09 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Listen live: Trump’s deportation crackdown faces major Supreme Court test",
-      "link": "https://thehill.com/regulation/court-battles/6268057-listen-live-donald-trump-deportation-agenda-supreme-court-arguments/",
-      "date": "Wed, 09 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran’s IRGC says it will retain control of the Strait of Hormuz",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-irgc-says-it-will-retain-control-strait-hormuz",
-      "date": "Wed, 09 Dec 2026 13:53:27 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Watch live: House GOP leaders speak as shutdown fight comes to a head",
-      "link": "https://thehill.com/homenews/house/6268056-watch-live-house-republicans-government-shutdown-deadline/",
-      "date": "Wed, 09 Dec 2026 13:52:58 +0000"
-    },
-    {
-      "fuente": "ECFR",
-      "region": "Europa",
-      "tipo": "opinion",
-      "title": "Mind the gap: How the EU can stop accession treaties becoming waiting rooms",
-      "link": "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms/",
-      "date": "Wed, 09 Dec 2026 13:52:47 +0000"
+      "title": "EU leaders aim to meet China’s Xi Jinping at G20 in Miami",
+      "link": "https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami",
+      "date": "Wed, 09 Dec 2026 16:09:00 +0000"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "BREAKING: Nigeria&#8217;s Central Bank Governor emerges chair of global Islamic Finance Services Board",
-      "link": "https://www.premiumtimesng.com/business/business-news/931305-breaking-nigerias-central-bank-governor-emerges-chair-of-global-islamic-finance-services-board.html",
-      "date": "Wed, 09 Dec 2026 13:52:43 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Tyson Fury vs Anthony Joshua – Start time, prize money, predictions",
-      "link": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing?traffic_source=rss",
-      "date": "Wed, 09 Dec 2026 13:51:48 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
-      "date": "Wed, 09 Dec 2026 13:51:15 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Scotch dispute, financial ties in focus ahead of India-UK economic dialogue",
-      "link": "https://www.business-standard.com/economy/news/scotch-dispute-financial-ties-in-focus-ahead-of-india-uk-economic-dialogue-126120901123_1.html",
-      "date": "Wed, 09 Dec 2026 19:19:01 +0530"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "GITEX AI Kazakhstan to Return to Almaty in June 2027",
-      "link": "https://astanatimes.com/2026/12/gitex-ai-kazakhstan-to-return-to-almaty-in-june-2027/",
-      "date": "2026-12-09T13:48:01Z"
+      "title": "Namadi will retire selfish politicians, win second term in 2027 — Jigawa North-East Senator, Mallammadori",
+      "link": "https://www.premiumtimesng.com/promoted/931338-namadi-will-retire-selfish-politicians-win-second-term-in-2027-jigawa-north-east-senator-mallammadori.html",
+      "date": "Wed, 09 Dec 2026 16:08:51 +0000"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Iran declares one-day shutdown as war strains energy supplies",
-      "link": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876",
-      "date": "Wed, 09 Dec 2026 13:47:09 +0000"
+      "title": "Houthi drones repeatedly target Saudi skyscrapers in Riyadh",
+      "link": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+      "date": "Wed, 09 Dec 2026 16:07:49 +0000"
     },
     {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel&#039;s Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu",
-      "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-seals-coalition-deal-ultra-orthodox-party-major-step-toward",
-      "date": "2026-12-09T08:46:33-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Iran opposition leader urges EU to tie Tehran relations to end of executions",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-opposition-leader-urges-eu-tie-tehran-relations-end-executions",
-      "date": "2026-12-09T08:46:33-0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
-      "link": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
-      "date": "Wed, 09 Dec 2026 13:40:11 +0000"
+      "title": "State Police: Speakers pledge oversight against political abuse",
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/931336-state-police-speakers-pledge-oversight-against-political-abuse.html",
+      "date": "Wed, 09 Dec 2026 16:03:51 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "AI-led job disruption may outpace creation of new roles, cautions CEA",
+      "link": "https://www.business-standard.com/economy/news/ai-led-job-disruption-may-outpace-creation-of-new-roles-cautions-cea-126120901318_1.html",
+      "date": "Wed, 09 Dec 2026 21:32:53 +0530"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Weather: Otago officials prepare for flooding amid heavy rain warnings",
+      "link": "https://www.rnz.co.nz/news/weather/3129980/weather-otago-officials-prepare-for-flooding-amid-heavy-rain-warnings",
+      "date": "Thu, 10 Dec 2026 05:02:07 +1300"
+    },
+    {
+      "fuente": "Lowy Interpreter",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Australia will need new AUKUS champions in a reshuffled US Congress",
+      "link": "https://www.lowyinstitute.org/the-interpreter/australia-will-need-new-aukus-champions-in-a-reshuffled-us-congress",
+      "date": "Thu, 10 Dec 2026 03:00:00 +1100"
     },
     {
       "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Thirty years after the 'Chanukah Song,' Jews are taking their names off the door - opinion",
-      "link": "https://www.jpost.com/opinion/article-917595",
-      "date": "Wed, 09 Dec 2026 13:40:03 GMT"
+      "title": "It’s time to build a US-Israel relationship that serves peace - opinion",
+      "link": "https://www.jpost.com/opinion/article-917617",
+      "date": "Wed, 09 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The case for keeping GAO independent and nonpartisan",
+      "link": "https://thehill.com/opinion/congress-blog/the-administration/6267089-eric-ualand-gao-nomination/",
+      "date": "Wed, 09 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Watch live: Sanders, Wyden outline healthcare priorities for 120th Congress",
+      "link": "https://thehill.com/homenews/senate/6268601-watch-live-senate-democrats-sanders-wyden-affordable-healthcare-democrats-120th-congress/",
+      "date": "Wed, 09 Dec 2026 15:59:14 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "It’s Hard to Be a Governor in Russia These Days",
+      "link": "https://www.themoscowtimes.com/2026/12/09/its-hard-to-be-a-governor-in-russia-these-days-a812489",
+      "date": "Wed, 09 Dec 2026 15:52:25 GMT"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Carbón de mangle talado y quemado en la Isla de Salamanca iría al Medio Oriente: Fiscalía vincula a un comerciante condenado con red exportadora",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/carbon-de-mangle-talado-y-quemado-en-la-isla-de-salamanca-iria-al-medio-oriente-fiscalia-vincula-a-un-comerciante-condenado-con-red-exportadora-3608025",
-      "date": "2026-12-09T08:38:33-05:00"
+      "title": "Medellín se une con la Fundación Rockefeller para resolver uno de los mayores retos del país: conozca los detalles de esta alianza estratégica",
+      "link": "https://www.eltiempo.com/colombia/medellin/medellin-se-une-con-la-fundacion-rockefeller-para-resolver-uno-de-los-mayores-retos-del-pais-conozca-los-detalles-de-esta-alianza-estrategica-3608075",
+      "date": "2026-12-09T10:50:17-05:00"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Conglomerates account for nearly half of India Inc's capital spending: S&P",
-      "link": "https://www.business-standard.com/economy/news/conglomerates-account-for-nearly-half-of-india-inc-s-capital-spending-s-p-126120901093_1.html",
-      "date": "Wed, 09 Dec 2026 19:05:09 +0530"
+      "title": "SC takes note of lack of financial autonomy for Sindh police, observes force bound to ‘whims’ of govt",
+      "link": "https://www.dawn.com/news/2050117/sc-takes-note-of-lack-of-financial-autonomy-for-sindh-police-observes-force-bound-to-whims-of-govt",
+      "date": "Wed, 09 Dec 2026 20:50:02 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Witness, photojournalist Lerma undergoes shortest defense questioning at ICC so far",
+      "link": "https://www.rappler.com/philippines/photojournalist-raffy-lerma-shortest-defense-questioning-icc-trial/",
+      "date": "Wed, 09 Dec 2026 23:49:52 +0800"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Estados Unidos alerta sobre viajes a Nariño tras atentados: el presidente Abelardo De La Espriella encabeza un consejo de seguridad en Pasto",
+      "link": "https://www.eltiempo.com/colombia/cali/estados-unidos-alerta-sobre-viajes-a-narino-tras-atentados-el-presidente-abelardo-de-la-espriella-encabeza-un-consejo-de-seguridad-en-pasto-3608063",
+      "date": "2026-12-09T10:49:10-05:00"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "ACC cost-cutting pushing patients onto public surgery waiting lists, private hospitals group says",
+      "link": "https://www.rnz.co.nz/news/health/3130005/acc-cost-cutting-pushing-patients-onto-public-surgery-waiting-lists-private-hospitals-group-says",
+      "date": "Thu, 10 Dec 2026 04:47:01 +1300"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "How to Tell Dems Are Taking Medicare for All Seriously",
+      "link": "https://www.thebulwark.com/p/how-to-tell-democrats-are-taking-medicare-for-all-seriously",
+      "date": "Wed, 09 Dec 2026 15:45:30 GMT"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Doha Forum: Qatar's show of hate and fraud",
+      "link": "https://www.jpost.com/opinion/article-917651",
+      "date": "Wed, 09 Dec 2026 15:44:41 GMT"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "New Zealand workers think success unachievable",
+      "link": "https://www.rnz.co.nz/news/personal-finance/3129982/new-zealand-workers-think-success-unachievable",
+      "date": "Thu, 10 Dec 2026 04:43:58 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "More households using heat pumps to cool homes in summer",
+      "link": "https://www.rnz.co.nz/news/environment/3129979/more-households-using-heat-pumps-to-cool-homes-in-summer",
+      "date": "Thu, 10 Dec 2026 04:43:58 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong races draw 2,000 business visitors as city pushes racing tourism",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377480/hong-kong-races-draw-2000-business-visitors-city-pushes-racing-tourism",
+      "date": "Wed, 09 Dec 2026 15:43:09 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Denmark’s Eriksen, who collapsed on the pitch twice, retires from football",
-      "link": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
-      "date": "Wed, 09 Dec 2026 13:35:08 +0000"
+      "title": "Does the world still need OPEC?",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
+      "date": "Wed, 09 Dec 2026 15:41:33 +0000"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Eisenkot secures United Torah Judaism deal ahead of Knesset vote",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-secures-united-torah-judaism-deal-ahead-knesset-vote",
-      "date": "Wed, 09 Dec 2026 13:33:34 +0000"
+      "title": "Why Gold Could Rally Even If Fed Hikes Interest Rates",
+      "link": "https://www.forbes.com/sites/conormurray/2026/12/09/why-gold-could-rally-even-if-fed-hikes-interest-rates/",
+      "date": "Wed, 09 Dec 2026 10:40:02 -0500"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Business Standard",
+      "region": "India",
       "tipo": "noticia",
-      "title": "Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot",
-      "link": "https://www.abc.net.au/news/2026-12-10/gadi-eisenkot-united-torah-party/107452056",
-      "date": "Wed, 09 Dec 2026 13:32:11 +0000"
+      "title": "Cabinet clears India-Myanmar coastal shipping pact to boost maritime trade",
+      "link": "https://www.business-standard.com/economy/news/cabinet-clears-india-myanmar-coastal-shipping-pact-to-boost-maritime-trade-126120901288_1.html",
+      "date": "Wed, 09 Dec 2026 21:09:26 +0530"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Africa: Q and A with Standard Bank's Lungisa Fuzile",
+      "link": "https://allafrica.com/stories/202612090507.html",
+      "date": "Wed, 09 Dec 2026 15:36:22 GMT"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years",
+      "date": "Wed, 09 Dec 2026 15:34:43 +0000"
     }
   ],
   "feeds_status": [
@@ -427,6 +507,16 @@
     },
     {
       "fuente": "Bank Underground",
+      "error": null,
+      "n": 4
+    },
+    {
+      "fuente": "Dawn",
+      "error": null,
+      "n": 4
+    },
+    {
+      "fuente": "Rappler",
       "error": null,
       "n": 4
     }
