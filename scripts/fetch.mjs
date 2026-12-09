@@ -1,12 +1,18 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const MAX_PER_FEED = 4;
-const MAX_TOTAL = 30;
+const MAX_TOTAL = 50;
 
 const pick = (block, tag) => {
   const m = block.match(new RegExp('<' + tag + '[^>]*>([\\s\\S]*?)</' + tag + '>'));
   return m ? m[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').trim() : '';
 };
+// quita entidades HTML de los títulos: &#8217; &#039; &amp; ...
+const decode = (s) => s
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&amp;/g, '&');
 const linkOf = (block) => {
   const href = block.match(/<link[^>]*href="([^"]+)"/);
   return href ? href[1] : pick(block, 'link');
@@ -28,7 +34,7 @@ async function one(f) {
       fuente: f.fuente,
       region: f.region,
       tipo: f.tipo,
-      title: pick(b, 'title'),
+      title: decode(pick(b, 'title')),
       link: linkOf(b),
       date: pick(b, 'pubDate') || pick(b, 'updated') || pick(b, 'published'),
     })).filter((i) => i.link)
