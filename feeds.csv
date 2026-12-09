@@ -1,1 +1,47 @@
-
+fuente,region,tipo,url,activo,estado,ultima_comprobacion
+ABC News Australia,Oceanía,noticia,https://www.abc.net.au/news/feed/51120/rss.xml,si,ok,2026-12-08
+RNZ,Oceanía,noticia,https://www.rnz.co.nz/rss/national.xml,si,ok,2026-12-08
+Crikey,Oceanía,noticia,https://crikey.com.au/feed,si,ok,2026-12-08
+The Spectator Australia,Oceanía,opinion,https://www.spectator.com.au/feed,si,ok,2026-12-08
+Lowy Interpreter,Oceanía,opinion,https://www.lowyinstitute.org/the-interpreter/rss.xml,si,ok,2026-12-08
+The Times of Central Asia,Asia central,noticia,https://timesca.com/feed,si,ok,2026-12-08
+Novastan,Asia central,noticia,https://novastan.org/en/feed/,si,ok,2026-12-08
+Astana Times,Asia central,noticia,https://astanatimes.com/feed/atom,si,ok,2026-12-08
+The Narwhal,Canadá,noticia,https://thenarwhal.ca/feed/,si,ok (solo medioambiente),2026-12-08
+AllAfrica,África,noticia,https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf,si,ok,2026-12-08
+Premium Times,África,noticia,https://www.premiumtimesng.com/feed,si,ok,2026-12-08
+Al Jazeera,Oriente Medio,noticia,https://www.aljazeera.com/xml/rss/all.xml,si,ok,2026-12-08
+Middle East Eye,Oriente Medio,noticia,https://www.middleeasteye.net/rss,si,ok,2026-12-08
+The Jerusalem Post,Oriente Medio,opinion,https://www.jpost.com/rss/rssfeedsopinion.aspx,si,ok,2026-12-08
+Al-Monitor,Oriente Medio,opinion,https://www.al-monitor.com/rss,si,ok,2026-12-08
++972 Magazine,Oriente Medio,opinion,https://www.972mag.com/feed/,si,ok,2026-12-08
+SCMP,China,noticia,https://www.scmp.com/rss/91/feed,si,ok,2026-12-08
+Sixth Tone,China,noticia,https://www.sixthtone.com/rss,si,ok (redirige a api.sixthtone.com),2026-12-08
+The Moscow Times,Rusia,noticia,https://www.themoscowtimes.com/rss/news,si,ok,2026-12-08
+The Moscow Times Opinion,Rusia,opinion,https://www.themoscowtimes.com/rss/opinion,si,ok,2026-12-08
+El Tiempo,LATAM,noticia,https://www.eltiempo.com/rss/colombia.xml,si,ok,2026-12-08
+Latinoamérica21,LATAM,opinion,https://latinoamerica21.com/feed/,si,ok,2026-12-08
+Confidencial,LATAM,opinion,https://confidencial.digital/opinion/feed/,si,ok,2026-12-08
+Business Standard,India,noticia,https://www.business-standard.com/rss/economy-policy-102.rss,si,ok,2026-12-08
+Rest of World,Global,noticia,https://restofworld.org/feed/latest/,si,ok,2026-12-08
+Project Syndicate,Global,opinion,https://www.project-syndicate.org/rss,si,ok,2026-12-08
+ECFR,Europa,opinion,https://ecfr.eu/feed/,si,ok (vista parcial),2026-12-08
+Crisis Group,Global,opinion,https://www.crisisgroup.org/rss.xml,si,ok (vista parcial),2026-12-08
+Voxeurop,Europa,opinion,https://voxeurop.eu/en/feed/,si,ok,2026-12-08
+Social Europe,Europa,opinion,https://www.socialeurope.eu/feed,si,ok,2026-12-08
+lavoce.info,Italia,opinion,https://lavoce.info/feed/,si,ok,2026-12-08
+National Review,EE.UU.,opinion,https://www.nationalreview.com/feed/,si,ok,2026-12-08
+The Bulwark,EE.UU.,opinion,https://www.thebulwark.com/feed/,si,ok,2026-12-08
+The Hill,EE.UU.,opinion,https://thehill.com/rss/syndicator/19110,si,ok,2026-12-08
+UnHerd,Reino Unido,opinion,https://unherd.com/feed/,si,ok,2026-12-08
+Forbes Business,Global,noticia,https://www.forbes.com/business/feed/,si,ok,2026-12-08
+Bank Underground,Reino Unido,opinion,https://bankunderground.co.uk/feed/,si,ok (solo 3 items),2026-12-08
+Arab News,Oriente Medio,noticia,https://www.arabnews.com/rss.xml,no,desactualizado (último ítem oct 2026),2026-12-08
+Liberty Street Economics,EE.UU.,opinion,https://libertystreeteconomics.newyorkfed.org/feed/,no,desactualizado (último ítem nov 2026),2026-12-08
+Bruegel,Europa,opinion,https://www.bruegel.org/rss.xml,no,desactualizado (último ítem ago 2026),2026-12-08
+Canadaland,Canadá,noticia,https://canadaland.com/feed/,no,desactualizado (último ítem oct 2026),2026-12-08
+The Spinoff,Nueva Zelanda,noticia,https://thespinoff.co.nz/feed,no,desactualizado (último ítem may 2026),2026-12-08
+Brookings,EE.UU.,opinion,https://www.brookings.edu/feed/,no,error: devuelve HTML no RSS,2026-12-08
+Carnegie Endowment,EE.UU.,opinion,https://carnegieendowment.org/rss/publications,no,error 404,2026-12-08
+ISS Africa,África,opinion,https://issafrica.org/rss/,no,error 404,2026-12-08
+The Epoch Times (nativo),China,noticia,https://www.theepochtimes.com/c-china/feed,no,error: devuelve HTML no RSS,2026-12-08
