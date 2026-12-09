@@ -45,3 +45,5 @@ Brookings,EE.UU.,opinion,https://www.brookings.edu/feed/,no,error: devuelve HTML
 Carnegie Endowment,EE.UU.,opinion,https://carnegieendowment.org/rss/publications,no,error 404,2026-12-08
 ISS Africa,África,opinion,https://issafrica.org/rss/,no,error 404,2026-12-08
 The Epoch Times (nativo),China,noticia,https://www.theepochtimes.com/c-china/feed,no,error: devuelve HTML no RSS,2026-12-08
+Dawn,Asia del Sur,noticia,https://www.dawn.com/feeds/home,si,ok,2026-12-09
+Rappler,Sudeste asiático,noticia,https://www.rappler.com/feed/,si,ok (validador estricto falla por guid vacío; el parser lo lee),2026-12-09
