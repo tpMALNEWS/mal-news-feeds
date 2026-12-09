@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const MAX_PER_FEED = 4;
-const MAX_TOTAL = 50;
+const MAX_TOTAL = 40; // 50 en total, 10 reservadas para noticias manuales
 
 const pick = (block, tag) => {
   const m = block.match(new RegExp('<' + tag + '[^>]*>([\\s\\S]*?)</' + tag + '>'));
