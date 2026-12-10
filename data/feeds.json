@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-10T19:03:11.776Z",
+  "generated": "2026-12-10T22:07:14.716Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Mozzies like you more if you drink beer and party hard, study suggests",
-      "link": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058",
-      "date": "Thu, 10 Dec 2026 19:00:00 +0000"
-    },
-    {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Abiodun backs Remo Smart Farm City, pledges 50 hectares of land, takeoff grant",
-      "link": "https://www.premiumtimesng.com/promoted/931591-abiodun-backs-remo-smart-farm-city-pledges-50-hectares-of-land-takeoff-grant.html",
-      "date": "Thu, 10 Dec 2026 18:57:30 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Parents reflect on quick-fire labour that led to surprise home birth",
-      "link": "https://www.abc.net.au/news/2026-12-11/parents-reunite-with-paramedics-after-surprise-home-birth/107479650",
-      "date": "Thu, 10 Dec 2026 18:54:54 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Going to America: Should Tinubu trust Trump? By Yushau A. Shuaib",
-      "link": "https://www.premiumtimesng.com/opinion/931589-going-to-america-should-tinubu-trust-trump-by-yushau-a-shuaib.html",
-      "date": "Thu, 10 Dec 2026 18:54:53 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Dean Winter's made another big gamble — will it pay off this time?",
-      "link": "https://www.abc.net.au/news/2026-12-11/tas-labor-dean-winter-gamble-hobart-stadium-analysis/107485030",
-      "date": "Thu, 10 Dec 2026 18:53:17 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "‘My govt spent N33bn on projects in Birnin Magaji LGA,’ Lawal reveals during APC campaign",
-      "link": "https://www.premiumtimesng.com/promoted/931581-my-govt-spent-n33bn-on-projects-in-birnin-magaji-lga-lawal-reveals-during-apc-campaign.html",
-      "date": "Thu, 10 Dec 2026 18:51:41 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Murió Mónica Vives Saravia, joven diseñadora, en trágico accidente de tránsito en La Guajira: presidente y personalidades lamentaron su fallecimiento",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/murio-monica-vives-saravia-joven-disenadora-en-tragico-accidente-de-transito-en-la-guajira-presidente-y-personalidades-lamentaron-su-fallecimiento-3608425",
-      "date": "2026-12-10T13:50:31-05:00"
+      "title": "Abiodun expands Ogun poultry capacity to 120,000 birds, targets 5,000 chickens daily processing",
+      "link": "https://www.premiumtimesng.com/promoted/931638-abiodun-expands-ogun-poultry-capacity-to-120000-birds-targets-5000-chickens-daily-processing.html",
+      "date": "Thu, 10 Dec 2026 22:04:14 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Trump’s cyber pick defends Pentagon audit pause amid China spying concerns",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377649/trumps-cyber-pick-defends-pentagon-audit-pause-amid-china-spying-concerns",
-      "date": "Thu, 10 Dec 2026 18:49:41 +0000"
+      "title": "China, US unlikely to reach Miami consensus on military crisis communication, sources say",
+      "link": "https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say",
+      "date": "Thu, 10 Dec 2026 22:00:13 +0000"
     },
     {
-      "fuente": "RNZ",
+      "fuente": "Lowy Interpreter",
       "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Fire, floods as winds linger as homes destroyed in Canterbury and Hawke's Bay",
-      "link": "https://www.rnz.co.nz/news/weather/3159099/live-fire-floods-as-winds-linger-as-homes-destroyed-in-canterbury-and-hawke-s-bay",
-      "date": "Fri, 11 Dec 2026 07:49:09 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
-      "link": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 18:48:30 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Winning Hearts Beyond the Road: inDrive’s growing impact in Nigeria",
-      "link": "https://www.premiumtimesng.com/promoted/931579-winning-hearts-beyond-the-road-indrives-growing-impact-in-nigeria.html",
-      "date": "Thu, 10 Dec 2026 18:47:04 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
-      "link": "https://www.al-monitor.com/originals/2026/12/un-delay-poll-next-leader-britain-holds-firm-against-uae-candidate-sources-say",
-      "date": "2026-12-10T13:46:31-0500"
+      "title": "AI is burning a hole in Trump’s tariff agenda",
+      "link": "https://www.lowyinstitute.org/the-interpreter/ai-is-burning-a-hole-in-trump-s-tariff-agenda",
+      "date": "Fri, 11 Dec 2026 09:00:00 +1100"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "How China cracked the 'quasi cartel' of the world's most powerful chips",
-      "link": "https://www.abc.net.au/news/2026-12-11/how-chinese-buyers-obtain-american-chips/107478614",
-      "date": "Thu, 10 Dec 2026 18:46:02 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Calls for 'a system rethink' to address Pacific mental health needs",
-      "link": "https://www.rnz.co.nz/news/pacific/3160025/calls-for-a-system-rethink-to-address-pacific-mental-health-needs",
-      "date": "Fri, 11 Dec 2026 07:43:46 +1300"
+      "title": "Alleged stair-pushing assault on police officers condemned",
+      "link": "https://www.abc.net.au/news/2026-12-11/police-assault-fitzroy-crossing-condemned/107485888",
+      "date": "Thu, 10 Dec 2026 21:59:33 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Saudi Arabia's $1 trillion  US investment pledge clashes with war and liquidity crunch",
-      "link": "https://www.middleeasteye.net/news/saudi-arabia-1-trillion-us-investment-pledge-clashes-with-war-liquidity-crunch",
-      "date": "Thu, 10 Dec 2026 18:42:17 +0000"
+      "title": "Palestinian-led Joint List leader says Arab citizens’ historic vote made change possible",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-led-joint-list-leader-says-arab-citizens-historic-vote-made",
+      "date": "Thu, 10 Dec 2026 21:59:22 +0000"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Bunnings hit by cyber attack, 70,000 customers affected",
-      "link": "https://www.rnz.co.nz/news/business/3158461/bunnings-hit-by-cyber-attack-70-000-customers-affected",
-      "date": "Fri, 11 Dec 2026 07:41:03 +1300"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "La Plaza de Wein regresa a Medellín con más de 400 marcas, clases abiertas de yoga o pilates y un programa de formación para emprendedores",
-      "link": "https://www.eltiempo.com/colombia/medellin/la-plaza-de-wein-regresa-a-medellin-con-mas-de-400-marcas-clases-abiertas-de-yoga-o-pilates-y-un-programa-de-formacion-para-emprendedores-3608427",
-      "date": "2026-12-10T13:41:01-05:00"
+      "title": "'American Pie' singer Don McLean dies at age 81",
+      "link": "https://www.rnz.co.nz/life/music/american-pie-singer-don-mclean-has-died-aged-81",
+      "date": "Fri, 11 Dec 2026 10:54:57 +1300"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "'The scale is extraordinary': NZ filmmaker documents extent of violence against women in PNG",
-      "link": "https://www.rnz.co.nz/news/pacific/3160026/the-scale-is-extraordinary-nz-filmmaker-documents-extent-of-violence-against-women-in-png",
-      "date": "Fri, 11 Dec 2026 07:40:28 +1300"
+      "title": "Woolworths' online closure 'could cost it $145 million'",
+      "link": "https://www.rnz.co.nz/news/business/3162815/woolworths-online-closure-could-cost-it-145-million",
+      "date": "Fri, 11 Dec 2026 10:52:21 +1300"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Spain seeks 28 years for man accused of letting stranger rape unconscious partner",
-      "link": "https://www.scmp.com/news/world/europe/article/3377648/spain-seeks-28-years-man-accused-letting-stranger-rape-unconscious-partner",
-      "date": "Thu, 10 Dec 2026 18:37:17 +0000"
+      "title": "Breaking: Don McLean, American Pie singer, dies aged 81",
+      "link": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700",
+      "date": "Thu, 10 Dec 2026 21:51:17 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Olympic champion Khelif considered quitting boxing amid gender row",
+      "link": "https://www.abc.net.au/news/2026-12-11/olympic-champion-khelif-considered-quitting-boxing-gender-row/107487550",
+      "date": "Thu, 10 Dec 2026 21:50:57 +0000"
     },
     {
       "fuente": "Al-Monitor",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "US ending deportation protections for Lebanese nationals",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-ending-deportation-protections-lebanese-nationals",
-      "date": "2026-12-10T13:30:35-0500"
+      "title": "Black Sea transit deal \"not rocket science\", needs political will, UN says",
+      "link": "https://www.al-monitor.com/originals/2026/12/black-sea-transit-deal-not-rocket-science-needs-political-will-un-says",
+      "date": "2026-12-10T16:46:29-0500"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "An affordability agenda must empower working people",
-      "link": "https://thehill.com/opinion/congress-blog/labor/6270762-congress-fixing-labor-laws/",
-      "date": "Thu, 10 Dec 2026 18:30:00 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "RNZ",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-      "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 18:26:24 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Africa: AUDA-NEPAD Signs MoU With the Spix Foundation to Support Member States in Delivering Quality Digital Learning to Every African Learner",
-      "link": "https://allafrica.com/stories/202612100683.html",
-      "date": "Thu, 10 Dec 2026 18:25:56 GMT"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump Cabinet members violated Hatch Act with Mamdani criticism: Watchdog",
-      "link": "https://thehill.com/homenews/administration/6272320-trump-cabinet-hatch-act-violations-mamdani/",
-      "date": "Thu, 10 Dec 2026 18:25:21 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
-      "link": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 18:20:23 +0000"
-    },
-    {
-      "fuente": "Novastan",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Eight Rooms of Memory",
-      "link": "https://novastan.org/en/tajikistan/eight-rooms-of-memory-munira-shahidi/",
-      "date": "Thu, 10 Dec 2026 18:16:15 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "What happens if the UN is left without a leader?",
-      "link": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 18:15:28 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Tras 10 días de miedo, más de 300 campesinos regresan a sus hogares en el Norte de Antioquia bajo custodia del Ejército",
-      "link": "https://www.eltiempo.com/colombia/medellin/tras-10-dias-de-miedo-mas-de-300-campesinos-regresan-a-sus-hogares-en-el-norte-de-antioquia-bajo-custodia-del-ejercito-3608419",
-      "date": "2026-12-10T13:10:43-05:00"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump gives Ocasio-Cortez 'a lot of credit' amid Senate run",
-      "link": "https://thehill.com/homenews/campaign/6272341-trump-credits-ocasio-cortez-senate-bid/",
-      "date": "Thu, 10 Dec 2026 18:06:23 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Gaza officials say Israeli fire kills two people, including three-year-old",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-officials-say-israeli-fire-kills-two-people-including-3-year-old",
-      "date": "Thu, 10 Dec 2026 18:05:07 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Napoleon’s battle sword on his path to French emperor sells for US$3.4 million in Paris",
-      "link": "https://www.scmp.com/news/world/europe/article/3377647/napoleons-battle-sword-his-path-french-emperor-sells-us34-million-paris",
-      "date": "Thu, 10 Dec 2026 18:03:23 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "A presidential pardon doesn't guarantee a clean slate",
-      "link": "https://thehill.com/opinion/criminal-justice/6270603-a-presidential-pardon-doesnt-guarantee-a-clean-slate-heres-why/",
-      "date": "Thu, 10 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Critical minerals in focus as India, US launch energy security alliance",
-      "link": "https://www.business-standard.com/economy/news/critical-minerals-in-focus-as-india-us-launch-energy-security-alliance-126121001355_1.html",
-      "date": "Thu, 10 Dec 2026 23:25:10 +0530"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "UN water conference draws billions in financing plans, but focus turns to delivery",
-      "link": "https://www.al-monitor.com/originals/2026/12/un-water-conference-draws-billions-financing-plans-focus-turns-delivery",
-      "date": "2026-12-10T12:46:30-0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Exclusive: Albania’s Rama purchased Israeli weapons to stifle protests threatening his rule",
-      "link": "https://www.middleeasteye.net/news/albanias-rama-purchased-israeli-weapons-stifle-protests-threaten-rule",
-      "date": "Thu, 10 Dec 2026 17:31:03 +0000"
+      "title": "Allegation of fraud at Pukekohe North School",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3161215/allegation-of-fraud-at-pukekohe-north-school",
+      "date": "Fri, 11 Dec 2026 10:43:46 +1300"
     },
     {
       "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "The Shrimp Maximizer Problem",
-      "link": "https://www.thebulwark.com/p/the-shrimp-maximizer-problem-effective-altruism-ai",
-      "date": "Thu, 10 Dec 2026 17:30:50 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "The Haunting True Story Behind ‘The Murder Of JonBenét Ramsey’—Why Is The Case Still Unsolved?",
-      "link": "https://www.forbes.com/sites/monicamercuri/2026/12/10/the-haunting-true-story-behind-the-murder-of-jonbent-ramsey-why-is-the-case-still-unsolved/",
-      "date": "Thu, 10 Dec 2026 12:30:06 -0500"
+      "title": "Jane Coaston: Whatever, Major Loser",
+      "link": "https://www.thebulwark.com/p/jane-coaston-whatever-major-loser",
+      "date": "Thu, 10 Dec 2026 21:41:49 GMT"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "FBI jobs portal hack compromised personal data of over 100,000 people, lawmaker says",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says",
-      "date": "Thu, 10 Dec 2026 17:29:20 +0000"
+      "title": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
+      "link": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+      "date": "Thu, 10 Dec 2026 21:37:27 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
-      "date": "Thu, 10 Dec 2026 17:20:47 +0000"
+      "title": "Netanyahu is the master of the political comeback. Will this time be different?",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-master-political-comeback-will-time-be-different",
+      "date": "Thu, 10 Dec 2026 21:37:20 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "He lost his family, then his new love - how do you continue to climb?",
+      "link": "https://www.rnz.co.nz/life/people/he-lost-his-family-then-his-new-love-how-do-you-continue-to-climb",
+      "date": "Fri, 11 Dec 2026 10:35:50 +1300"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Shapiro 'most formidable' Democrat: Gingrich",
+      "link": "https://thehill.com/homenews/campaign/6272782-newt-gingrich-josh-shapiro-formidable-2028/",
+      "date": "Thu, 10 Dec 2026 21:32:51 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man survives two tiger snake bites while cleaning chook pen",
+      "link": "https://www.abc.net.au/news/2026-12-11/snake-bite-safety-warning-increase-ambulance-victoria/107372062",
+      "date": "Thu, 10 Dec 2026 21:31:42 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Netanyahu, Israel's polarising political survivor, ousted by newcomer",
+      "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-israels-polarising-political-survivor-ousted-newcomer",
+      "date": "2026-12-10T16:30:35-0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Is Kim leaning towards Deng Xiaoping-style reforms in North Korea?",
+      "link": "https://www.scmp.com/opinion/asia-opinion/article/3377188/kim-leaning-towards-deng-xiaoping-style-reforms-north-korea",
+      "date": "Thu, 10 Dec 2026 21:30:07 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel's Eisenkot enters prime minister's office",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-enters-prime-ministers-office",
+      "date": "Thu, 10 Dec 2026 21:29:27 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "HURIWA urges NASS to make election rigging punishable by death",
+      "link": "https://www.premiumtimesng.com/news/more-news/931636-huriwa-urges-nass-to-make-election-rigging-punishable-by-death.html",
+      "date": "Thu, 10 Dec 2026 21:28:25 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Lawmakers air concerns over AI, export controls heading into 2027: 4 takeaways",
+      "link": "https://thehill.com/policy/technology/6272863-ai-summit-export-controls-data-centers/",
+      "date": "Thu, 10 Dec 2026 21:26:09 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Live updates: House votes down NDAA rule, advances farm bill as Senate weighs ‘skinny’ stopgap",
+      "link": "https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/",
+      "date": "Thu, 10 Dec 2026 21:24:20 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "France’s Marine Le Pen says she will not speak English if she wins presidency",
+      "link": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency",
+      "date": "Thu, 10 Dec 2026 21:24:15 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 21:23:28 +0000"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Trump Calls For Life Sentences For Juveniles After NYC Subway Beating Death",
-      "link": "https://www.forbes.com/sites/saradorn/2026/12/10/trump-calls-for-life-sentences-for-juveniles-after-nyc-subway-beating-death/",
-      "date": "Thu, 10 Dec 2026 12:18:16 -0500"
+      "title": "Your Holiday Guide To Box Sets From Tom Petty, Bob Dylan And More",
+      "link": "https://www.forbes.com/sites/matthewleimkuehler/2026/12/10/your-holiday-guide-to-box-sets-from-tom-petty-bob-dylan-and-more/",
+      "date": "Thu, 10 Dec 2026 16:22:22 -0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "CBN targets $1.5bn monthly remittances by mid-2027 – Cardoso",
+      "link": "https://www.premiumtimesng.com/news/top-news/931635-cbn-targets-1-5bn-monthly-remittances-by-mid-2027-cardoso.html",
+      "date": "Thu, 10 Dec 2026 21:20:53 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "EU Commission president congratulates Eisenkot",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eu-commision-president-congratulates-eisenkot",
+      "date": "Thu, 10 Dec 2026 21:17:47 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Newsom's former chief of staff sentenced to 2 years for stealing campaign funds",
+      "link": "https://thehill.com/homenews/state-watch/6273061-dana-williamson-sentenced-campaign-fraud/",
+      "date": "Thu, 10 Dec 2026 21:17:45 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "El 10 de agosto Pereira tenía apenas 30 bomberos de turno y 43 días antes dejó vencer convenio con otros 60: dudas sobre su capacidad de respuesta",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-10-de-agosto-pereira-tenia-apenas-30-bomberos-de-turno-y-43-dias-antes-dejo-vencer-convenio-con-otros-60-dudas-sobre-su-capacidad-de-respuesta-3608438",
+      "date": "2026-12-10T16:16:48-05:00"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "I’m proud of being bricklayer, conductor before becoming governor – Nwifuru",
+      "link": "https://www.premiumtimesng.com/news/top-news/931632-im-proud-of-being-bricklayer-conductor-before-becoming-governor-nwifuru.html",
+      "date": "Thu, 10 Dec 2026 21:14:34 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 21:08:34 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Se devolvió solo para matarlo: implicado en el brutal asesinato de un investigador del CTI en el centro de Cali, tras las rejas",
+      "link": "https://www.eltiempo.com/colombia/cali/se-devolvio-solo-para-matarlo-implicado-en-el-brutal-asesinato-de-un-investigador-del-cti-en-el-centro-de-cali-tras-las-rejas-3608457",
+      "date": "2026-12-10T15:48:03-05:00"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-parliament-begins-vote-eisenkot-government-netanyahus-fate",
+      "date": "2026-12-10T15:46:32-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israel's Netanyahu loses power, faces uncertain future",
+      "link": "https://www.al-monitor.com/originals/2026/12/israels-netanyahu-loses-power-faces-uncertain-future",
+      "date": "2026-12-10T15:46:32-0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "ADN, testimonios y memoria: el cierre de la Ruta Buscadora en los 30.809 casos de desaparecidos en Antioquia",
+      "link": "https://www.eltiempo.com/colombia/medellin/adn-testimonios-y-memoria-el-cierre-de-la-ruta-buscadora-en-los-30-809-casos-de-desaparecidos-en-antioquia-3608454",
+      "date": "2026-12-10T15:44:02-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Sindarov beats Gukesh to become world chess champion",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 20:42:20 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "La fiebre leoparda también se hornea: prepararán la réplica más grande del estadio Américo Montanini en torta y cupcakes para la final de fútbol",
+      "link": "https://www.eltiempo.com/colombia/santander/la-fiebre-leoparda-tambien-se-hornea-prepararan-la-replica-mas-grande-del-estadio-americo-montanini-en-torta-y-cupcakes-para-la-final-de-futbol-3608458",
+      "date": "2026-12-10T15:41:07-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 20:22:42 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Vikings’ Fans Have A Brutal New Historical Epic To Look Forward To This January",
+      "link": "https://www.forbes.com/sites/erikkain/2026/12/10/bloodaxe-trailer-release-date-cast-vikings-prime-video/",
+      "date": "Thu, 10 Dec 2026 15:21:36 -0500"
     }
   ],
   "feeds_status": [
@@ -512,8 +512,8 @@
     },
     {
       "fuente": "Dawn",
-      "error": "HTTP 403",
-      "n": 0
+      "error": null,
+      "n": 4
     },
     {
       "fuente": "Rappler",
