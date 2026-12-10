@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T07:34:20.116Z",
+  "generated": "2026-12-10T10:38:46.710Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
@@ -7,145 +7,65 @@
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Hong Kong education chief warns of ‘algorithmic anxiety’ amid AI pressures on youth",
-      "link": "https://www.scmp.com/news/hong-kong/education/article/3377563/hong-kong-education-chief-warns-algorithmic-anxiety-amid-ai-pressures-youth",
-      "date": "Thu, 10 Dec 2026 07:25:31 +0000"
+      "title": "Vietnam showcases its weapons at international expo while maintaining non-alignment",
+      "link": "https://www.scmp.com/week-asia/politics/article/3377609/vietnam-showcases-its-weapons-international-expo-while-maintaining-non-alignment",
+      "date": "Thu, 10 Dec 2026 10:33:07 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "K-pop stars denounce chef Jacky Liang’s killing, anti-Asian violence",
-      "link": "https://www.scmp.com/news/asia/east-asia/article/3377562/k-pop-stars-denounce-chef-jacky-liangs-killing-anti-asian-violence",
-      "date": "Thu, 10 Dec 2026 07:24:07 +0000"
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Eisenkot, unassuming Israeli ex-general ready to unseat Netanyahu",
+      "link": "https://www.al-monitor.com/originals/2026/12/eisenkot-unassuming-israeli-ex-general-ready-unseat-netanyahu",
+      "date": "2026-12-10T05:30:23-0500"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Aucklanders get say on general rates as mayor's long-term plan proposal passes through debate",
-      "link": "https://www.rnz.co.nz/news/regions_auckland/3149065/aucklanders-get-say-on-general-rates-as-mayor-s-long-term-plan-proposal-passes-through-debate",
-      "date": "Thu, 10 Dec 2026 20:13:39 +1300"
+      "title": "Sultan, CAN President condemn Plateau killings, seek urgent intervention",
+      "link": "https://www.premiumtimesng.com/news/top-news/931431-sultan-can-president-condemn-plateau-killings-seek-urgent-intervention.html",
+      "date": "Thu, 10 Dec 2026 10:28:34 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Foreign Truck Transit Generates Revenue for Kazakhstan’s Economy",
+      "link": "https://astanatimes.com/2026/12/foreign-truck-transit-generates-revenue-for-kazakhstans-economy/",
+      "date": "2026-12-10T10:28:16Z"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Ahead of Modi's visit, Sikh leader urges Canada to ensure safety of over 100 activists 'facing threats'",
-      "link": "https://www.dawn.com/news/2050300/ahead-of-modis-visit-sikh-leader-urges-canada-to-ensure-safety-of-over-100-activists-facing-threats",
-      "date": "Thu, 10 Dec 2026 12:11:02 +0500"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Africa: All of Africa Today - December 10, 2026",
-      "link": "https://allafrica.com/stories/202612100173.html",
-      "date": "Thu, 10 Dec 2026 07:09:28 GMT"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "More rain set to come for parts of South Island",
-      "link": "https://www.rnz.co.nz/news/weather/3149024/more-rain-set-to-come-for-parts-of-south-island",
-      "date": "Thu, 10 Dec 2026 20:07:29 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 07:06:52 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "NT minister opens up about personal experience of coercive control",
-      "link": "https://www.abc.net.au/news/2026-12-10/nt-coercive-control-campaign-standalone-dv-offence/107484370",
-      "date": "Thu, 10 Dec 2026 07:06:39 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US tourist held over fatal Manila stabbing claims dispute with American government",
-      "link": "https://www.scmp.com/week-asia/people/article/3377557/us-tourist-held-over-fatal-manila-stabbing-claims-dispute-american-government",
-      "date": "Thu, 10 Dec 2026 07:04:45 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Best heads to Eels and Turbo brothers re-sign with Manly",
-      "link": "https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220",
-      "date": "Thu, 10 Dec 2026 07:03:09 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'Godfather' of AI issues stark warning after swathe of cyber attacks",
-      "link": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
-      "date": "Thu, 10 Dec 2026 07:02:33 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Jean Wong, pioneering Hong Kong dance teacher and ballerina, dies aged 89",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3377555/pioneering-hong-kong-dance-teacher-and-ballerina-jean-wong-dies-aged-89",
-      "date": "Thu, 10 Dec 2026 07:02:17 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Annie Crummer recovering after serious fall at Auckland show on Sunday",
-      "link": "https://www.rnz.co.nz/life/music/annie-crummer-recovering-from-injuries-after-falling-at-show-landing-on-her-head",
-      "date": "Thu, 10 Dec 2026 19:53:54 +1300"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "UK announces £550 mn in Indian investment amid Scotch whisky dispute",
-      "link": "https://www.business-standard.com/economy/news/uk-announces-550-mn-euros-in-indian-investment-amid-scotch-whisky-dispute-126121000390_1.html",
-      "date": "Thu, 10 Dec 2026 12:23:52 +0530"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "When Israeli raids in occupied West Bank homes kill",
-      "link": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 06:52:41 +0000"
+      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+      "link": "https://www.dawn.com/news/2050316/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away",
+      "date": "Thu, 10 Dec 2026 15:25:20 +0500"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Stock market reforms beaten by ‘unprecedented’ government corruption",
-      "link": "https://www.rappler.com/newsbreak/inside-track/philippine-stock-market-reforms-unprecedented-government-corruption/",
-      "date": "Thu, 10 Dec 2026 14:51:23 +0800"
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "date": "Thu, 10 Dec 2026 18:19:27 +0800"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Cyberattacks against Australia’s retailers expand",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 06:50:32 +0000"
+      "title": "‘School-suspension companions’ rise in China as teens pause studies for mental health",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377606/school-suspension-companions-rise-china-teens-pause-studies-mental-health",
+      "date": "Thu, 10 Dec 2026 10:17:38 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "The 'Australia-first' Ferrari lover set to buy ailing steelworks",
-      "link": "https://www.abc.net.au/news/2026-12-10/who-is-matt-latimore-whyalla-steelworks-bidder/107483104",
-      "date": "Thu, 10 Dec 2026 06:44:23 +0000"
+      "title": "Nigeria pursues cybercrime case against two radio journalists",
+      "link": "https://www.premiumtimesng.com/news/top-news/931440-nigeria-pursues-cybercrime-case-against-two-radio-journalists.html",
+      "date": "Thu, 10 Dec 2026 10:17:12 +0000"
     },
     {
       "fuente": "RNZ",
@@ -153,175 +73,255 @@
       "tipo": "noticia",
       "title": "Fire and Emergency launches national response to fires across the country",
       "link": "https://www.rnz.co.nz/news/emergencies_national/3148881/fire-and-emergency-launches-national-response-to-fires-across-the-country",
-      "date": "Thu, 10 Dec 2026 19:43:59 +1300"
+      "date": "Thu, 10 Dec 2026 23:15:18 +1300"
     },
     {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan, EU Explore New Opportunities to Expand Middle Corridor",
-      "link": "https://astanatimes.com/2026/12/kazakhstan-eu-explore-new-opportunities-to-expand-middle-corridor/",
-      "date": "2026-12-10T06:42:30Z"
+      "fuente": "lavoce.info",
+      "region": "Italia",
+      "tipo": "opinion",
+      "title": "Stipendi bassi, stagnanti e iper tassati: soluzioni?",
+      "link": "https://lavoce.info/archives/116374/stipendi-bassi-stagnanti-e-iper-tassati-soluzioni/",
+      "date": "Thu, 10 Dec 2026 10:13:08 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Nvidia Warns It Could Lose Classified U.S. Government Contracts Amid Jensen Huang Scandal",
-      "link": "https://www.forbes.com/sites/siladityaray/2026/12/10/nvidia-warns-it-could-lose-classified-us-government-contracts-amid-jensen-huang-scandal/",
-      "date": "Thu, 10 Dec 2026 01:41:23 -0500"
+      "fuente": "lavoce.info",
+      "region": "Italia",
+      "tipo": "opinion",
+      "title": "Perché non si ferma lo spopolamento delle aree interne",
+      "link": "https://lavoce.info/archives/116586/perche-non-si-ferma-lo-spopolamento-delle-aree-interne/",
+      "date": "Thu, 10 Dec 2026 10:12:57 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-      "link": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-      "date": "Thu, 10 Dec 2026 06:39:53 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Kogi School Attack - Police Confirm 25 Students Abducted",
-      "link": "https://allafrica.com/stories/202612100170.html",
-      "date": "Thu, 10 Dec 2026 06:29:49 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "HURIWA impressed with Uba Sani’s scorecard, says achievements should determine votes",
-      "link": "https://www.premiumtimesng.com/promoted/931391-huriwa-impressed-with-uba-sanis-scorecard-says-achievements-should-determine-votes.html",
-      "date": "Thu, 10 Dec 2026 06:28:27 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "China flexes military muscle at air show as US rivalry intensifies",
-      "link": "https://www.rappler.com/world/asia-pacific/china-flexes-military-muscle-at-air-show-as-us-rivalry-intensifies/",
-      "date": "Thu, 10 Dec 2026 14:25:12 +0800"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "'El fútbol también tiene el poder de transformar vidas': Cali recibe $ 3.571 millones del duelo Colombia–Chile para las víctimas del terremoto",
-      "link": "https://www.eltiempo.com/colombia/cali/el-futbol-tambien-tiene-el-poder-de-transformar-vidas-cali-recibe-3-571-millones-del-duelo-colombia-chile-para-las-victimas-del-terremoto-3608300",
-      "date": "2026-12-10T01:24:28-05:00"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Sudan: South Sudan Presidential Hopeful Asks to Pay Election Fee in Cattle",
-      "link": "https://allafrica.com/stories/202612100161.html",
-      "date": "Thu, 10 Dec 2026 06:17:57 GMT"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Data breaches and accountability",
-      "link": "https://www.spectator.com.au/2026/12/data-breaches-and-accountability/",
-      "date": "Thu, 10 Dec 2026 06:09:03 +0000"
-    },
-    {
-      "fuente": "Social Europe",
-      "region": "Europa",
-      "tipo": "opinion",
-      "title": "Brussels Fast-Tracks Fossil Fuel Importers While Heat Victims Wait",
-      "link": "https://www.socialeurope.eu/brussels-fast-tracks-fossil-fuel-importers-while-heat-victims-wait",
-      "date": "Thu, 10 Dec 2026 06:00:00 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan, Vietnam Seek to Double Trade Turnover to $2 Billion",
-      "link": "https://astanatimes.com/2026/12/kazakhstan-vietnam-seek-to-double-trade-turnover-to-2-billion/",
-      "date": "2026-12-10T05:58:34Z"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Las claves del video publicado por el presidente De La Espriella con las reuniones previas de los asaltantes del Éxito Cartagena",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/las-claves-del-video-publicado-por-el-presidente-de-la-espriella-con-las-reuniones-previas-de-los-asaltantes-del-exito-cartagena-3608299",
-      "date": "2026-12-10T00:56:10-05:00"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "FACT CHECK: No ICC order summoning Marcos to Duterte trial",
-      "link": "https://www.rappler.com/newsbreak/fact-check/no-icc-order-summoning-ferdinand-marcos-rodrigo-duterte-trial/",
-      "date": "Thu, 10 Dec 2026 13:50:31 +0800"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Three people killed in Edo road accident",
-      "link": "https://www.premiumtimesng.com/news/top-news/931389-three-people-killed-in-edo-road-accident.html",
-      "date": "Thu, 10 Dec 2026 05:49:51 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
-      "link": "https://www.al-monitor.com/originals/2026/12/israeli-parliament-vote-new-government-pushing-netanyahu-office",
-      "date": "2026-12-10T00:46:31-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Explainer-The challenges awaiting Israel's Eisenkot if he ousts Netanyahu",
-      "link": "https://www.al-monitor.com/originals/2026/12/explainer-challenges-awaiting-israels-eisenkot-if-he-ousts-netanyahu",
-      "date": "2026-12-10T00:46:31-0500"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Africa: South Africa Marks 30 Years of Its Constitution - South African News Briefs - December 10, 2026",
-      "link": "https://allafrica.com/stories/202612100135.html",
-      "date": "Thu, 10 Dec 2026 05:40:53 GMT"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Something Is Changing in One of America’s Reddest States (w/ Kayla Young)",
-      "link": "https://www.thebulwark.com/p/something-is-changing-in-one-of-americas",
-      "date": "Thu, 10 Dec 2026 05:40:28 GMT"
+      "title": "UK social media ban: child protection or surveillance?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 10:12:26 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
-      "link": "https://www.dawn.com/news/2050299/nipah-virus-death-toll-in-southern-india-rises-to-5-states-step-up-surveillance",
-      "date": "Thu, 10 Dec 2026 10:39:05 +0500"
+      "title": "How to apply for or renew your CNIC — a step-by-step guide",
+      "link": "https://www.dawn.com/news/2048540/how-to-apply-for-or-renew-your-cnic-a-step-by-step-guide",
+      "date": "Thu, 10 Dec 2026 15:12:10 +0500"
     },
     {
-      "fuente": "Astana Times",
-      "region": "Asia central",
+      "fuente": "lavoce.info",
+      "region": "Italia",
+      "tipo": "opinion",
+      "title": "Dove va il Parlamento? L’IA “misura” il dibattito politico italiano",
+      "link": "https://lavoce.info/archives/116585/dove-va-il-parlamento-lia-misura-il-dibattito-politico-italiano/",
+      "date": "Thu, 10 Dec 2026 10:11:58 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Nobel laureate Economist Mokyr: AI Has Infinite Patience So Institutions Must Learn to Keep Up",
-      "link": "https://astanatimes.com/2026/12/nobel-laureate-economist-mokyr-ai-has-infinite-patience-so-institutions-must-learn-to-keep-up/",
-      "date": "2026-12-10T05:34:47Z"
+      "title": "Mozambique: Food Insecurity Affects About 1.8 Million People in Central and Southern Mozambique",
+      "link": "https://allafrica.com/stories/202612100296.html",
+      "date": "Thu, 10 Dec 2026 10:09:35 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Two children among four killed as storms batter Gaza buildings hit by Israel",
+      "link": "https://www.middleeasteye.net/news/palestinian-child-elderly-woman-killed-collapsing-structures-gaza-city",
+      "date": "Thu, 10 Dec 2026 10:09:27 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Nvidia slashes CEO Huang's salary to $1 as chipmaker details mounting legal woes",
+      "link": "https://www.dawn.com/news/2050290/nvidia-slashes-ceo-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes",
+      "date": "Thu, 10 Dec 2026 15:09:03 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Quick hits: Rookie Rocchiccioli denied first wicket, then denies Fox",
+      "link": "https://www.abc.net.au/news/2026-12-10/australia-new-zealand-test-cricket-first-test-day-two-quick-hits/107484058",
+      "date": "Thu, 10 Dec 2026 10:08:49 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Exclusive: ICC states thwart ‘appeasement’ push by US allies at annual assembly",
+      "link": "https://www.middleeasteye.net/news/exclusive-icc-states-thwart-appeasement-push-us-allies-assembly-states-parties",
+      "date": "Thu, 10 Dec 2026 10:07:28 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 10:07:26 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Lagos earns more than 31 states combined, yet residents lack reliable public water – Doherty",
+      "link": "https://www.premiumtimesng.com/news/top-news/931438-lagos-earns-more-than-31-states-combined-yet-residents-lack-reliable-public-water-doherty.html",
+      "date": "Thu, 10 Dec 2026 10:06:57 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Russian Nuclear Plant Blast Killed Scientists Behind Experimental Military Project – Reuters",
+      "link": "https://www.themoscowtimes.com/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-a812496",
+      "date": "Thu, 10 Dec 2026 10:03:48 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Russia strikes another mall in Ukraine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 10:03:45 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+      "link": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+      "date": "Thu, 10 Dec 2026 15:02:52 +0500"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Senate approves P7.2-trillion 2027 budget, cuts flagged projects, pork funds",
-      "link": "https://www.rappler.com/philippines/senate-2027-budget-third-reading-passage/",
-      "date": "Thu, 10 Dec 2026 13:24:22 +0800"
+      "title": "Things to know about barrierless tollway pilot testing",
+      "link": "https://www.rappler.com/philippines/barrierless-toll-pilot-testing-things-to-know/",
+      "date": "Thu, 10 Dec 2026 18:00:51 +0800"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "How do you stop a drone swarm? Arms makers in Zhuhai offer answers to a modern threat",
+      "link": "https://www.scmp.com/news/china/military/article/3377540/how-do-you-stop-drone-swarm-arms-makers-zhuhai-offer-answers-modern-threat",
+      "date": "Thu, 10 Dec 2026 10:00:12 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[READOUT] How businesses should plan around BSP’s rate path in 2027",
+      "link": "https://www.rappler.com/voices/newsletters/readout-plan-business-bangko-sentral-pilipinas-2027-rate/",
+      "date": "Thu, 10 Dec 2026 18:00:00 +0800"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Mayor reprimanded for questioning councillor's day off",
+      "link": "https://www.abc.net.au/news/2026-12-10/mayor-reprimanded-or-questioning-councillors-leave/107486734",
+      "date": "Thu, 10 Dec 2026 09:59:35 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "What you need to know about the Women’s World Cup draw in Brazil",
+      "link": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
+      "date": "Thu, 10 Dec 2026 09:58:38 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Detty December: GoodGirl LA, BBNaija stars attend Smirnoff Ice launch in Lagos",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/931432-detty-december-goodgirl-la-bbnaija-stars-attend-smirnoff-ice-launch-in-lagos.html",
+      "date": "Thu, 10 Dec 2026 09:55:26 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "South Korea impeaches chief justice over martial law cases",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases",
+      "date": "Thu, 10 Dec 2026 09:50:51 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Rainstorm kills three, including a child, in Gaza as floods wash away tents of displaced families",
+      "link": "https://www.al-monitor.com/originals/2026/12/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced",
+      "date": "2026-12-10T04:46:31-0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Miliband must stand firm against the UAE's attempted UN power grab",
+      "link": "https://www.middleeasteye.net/opinion/nusseibeh-miliband-stand-firm-uae-attempted-coup-un",
+      "date": "Thu, 10 Dec 2026 09:40:06 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Former Foxconn Engineer Becomes Billionaire As Chinese Optics Firm Soars Almost 400%",
+      "link": "https://www.forbes.com/sites/ywang/2026/12/10/former-foxconn-engineer-becomes-billionaire-as-chinese-optics-firm-soars-380/",
+      "date": "Thu, 10 Dec 2026 04:19:21 -0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Filipino photojournalist Vincent Go is 5th witness in Duterte’s ICC trial",
+      "link": "https://www.rappler.com/philippines/filipino-photojournalist-vincent-go-5th-witness-rodrigo-duterte-icc-case/",
+      "date": "Thu, 10 Dec 2026 17:16:26 +0800"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Bank CenterCredit Expands Access to International Financing",
+      "link": "https://astanatimes.com/2026/12/bank-centercredit-expands-access-to-international-financing/",
+      "date": "2026-12-10T09:09:55Z"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Trailblazing Liberal MP Sharman Stone remembered",
+      "link": "https://www.abc.net.au/news/2026-12-10/sharman-stone-state-memorial-liberal-party-mp-shepparton/107483664",
+      "date": "Thu, 10 Dec 2026 09:08:14 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Fire Erupts at Moscow Warehouse",
+      "link": "https://www.themoscowtimes.com/2026/12/10/fire-erupts-at-moscow-warehouse-a812495",
+      "date": "Thu, 10 Dec 2026 09:02:01 GMT"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan Seeks Higher-Quality Investment Through Stronger OECD Ties",
+      "link": "https://astanatimes.com/2026/12/kazakhstan-seeks-higher-quality-investment-through-stronger-oecd-ties/",
+      "date": "2026-12-10T09:01:28Z"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Brock Lesnar Was Cut By The Minnesota Vikings 4 Years Before He Won The UFC Heavyweight Title",
+      "link": "https://www.forbes.com/sites/brianmazique/2026/12/10/brock-lesnar-was-cut-by-the-minnesota-vikings-4-years-before-he-won-the-ufc-heavyweight-title/",
+      "date": "Thu, 10 Dec 2026 03:58:23 -0500"
     }
   ],
   "feeds_status": [
