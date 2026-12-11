@@ -1,111 +1,183 @@
 {
-  "generated": "2026-12-11T16:23:42.054Z",
+  "generated": "2026-12-11T19:00:07.351Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Live updates: House passes farm bill; Senate faces procedural vote to avoid shutdown",
-      "link": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
-      "date": "Fri, 11 Dec 2026 16:12:12 +0000"
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+      "date": "Fri, 11 Dec 2026 18:59:20 +0000"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Audience applauds '48' chant while Rubio receives Fox News award",
-      "link": "https://thehill.com/homenews/campaign/fight-for-2028/6274881-rubio-dismisses-presidential-run/",
-      "date": "Fri, 11 Dec 2026 16:06:25 +0000"
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Why do Australians get better floating home loan rates? - Ask Susan",
+      "link": "https://www.rnz.co.nz/news/personal-finance/3171359/why-do-australians-get-better-floating-home-loan-rates-ask-susan",
+      "date": "Sat, 12 Dec 2026 07:57:06 +1300"
     },
     {
-      "fuente": "The Hill",
+      "fuente": "National Review",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Lawler on UN ambassador speculation: 'Certainly something in my wheelhouse'",
-      "link": "https://thehill.com/homenews/administration/6274713-lawler-trump-un-ambassador/",
-      "date": "Fri, 11 Dec 2026 16:02:04 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "How the war on DEI has undermined US tech talent",
-      "link": "https://thehill.com/opinion/education/6273242-stem-diversity-funding-cuts-impact/",
-      "date": "Fri, 11 Dec 2026 16:00:00 +0000"
+      "title": "The Battle to Protect Nigeria’s Christians Is Not Won",
+      "link": "https://www.nationalreview.com/article/the-battle-to-protect-nigeria-s-christians-is-not-won",
+      "date": "Fri, 11 Dec 2026 18:55:17 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Chinese doctors help Pakistani woman deliver twins after premature labour at Guangzhou airport: report",
-      "link": "https://www.dawn.com/news/2050582/chinese-doctors-help-pakistani-woman-deliver-twins-after-premature-labour-at-guangzhou-airport-report",
-      "date": "Fri, 11 Dec 2026 20:59:43 +0500"
+      "title": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
+      "link": "https://www.dawn.com/news/2050600/ali-twins-strike-double-gold-as-pakistan-finish-runners-up-at-asian-mma-championships",
+      "date": "Fri, 11 Dec 2026 23:54:42 +0500"
     },
     {
-      "fuente": "AllAfrica",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Sick and tired' of inquiries, First Nations leaders want action on racism",
+      "link": "https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430",
+      "date": "Fri, 11 Dec 2026 18:53:32 +0000"
+    },
+    {
+      "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships",
-      "link": "https://allafrica.com/stories/202612110437.html",
-      "date": "Fri, 11 Dec 2026 15:56:43 GMT"
+      "title": "Rich countries spend over 300 times more on healthcare than poor countries – WHO",
+      "link": "https://www.premiumtimesng.com/health/health-news/931830-rich-countries-spend-over-300-times-more-on-healthcare-than-poor-countries-who.html",
+      "date": "Fri, 11 Dec 2026 18:50:44 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts",
-      "link": "https://www.forbes.com/sites/saradorn/2026/12/11/anthropics-tom-brown-gifts-company-stock-to-20-million-kids-trump-accounts/",
-      "date": "Fri, 11 Dec 2026 10:56:00 -0500"
+      "title": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-launching-more-100-strikes-civilian-areas",
+      "date": "Fri, 11 Dec 2026 18:50:01 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Mets Acquire Dodgers’ Castoff Amid Francisco Alvarez Injury Concerns",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/11/mets-acquire-dodgers-castoff-amid-francisco-alvarez-injury-concerns/",
-      "date": "Fri, 11 Dec 2026 10:54:44 -0500"
+      "title": "Saudi air strikes on detention centre kill 28 people in Yemen's Saada, report says",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-detention-centre-kill-28-people-yemens-saada-report",
+      "date": "Fri, 11 Dec 2026 18:48:15 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Fox News Names Rubio Its ‘Patriot Of The Year’ Amid Presidential Buzz",
-      "link": "https://www.forbes.com/sites/saradorn/2026/12/11/fox-news-names-rubio-its-patriot-of-the-year-amid-presidential-buzz/",
-      "date": "Fri, 11 Dec 2026 10:53:48 -0500"
+      "title": "‘You left too soon’ — Francis Duru’s wife mourns as actor is buried",
+      "link": "https://www.premiumtimesng.com/entertainment/nollywood/931843-you-left-too-soon-francis-durus-wife-mourns-as-actor-is-buried.html",
+      "date": "Fri, 11 Dec 2026 18:48:10 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Ominous global warnings as AI cracks security foundations of the internet",
+      "link": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864",
+      "date": "Fri, 11 Dec 2026 18:32:42 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+      "link": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 18:31:54 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Are the UK’s border policies making small boat crossings deadlier?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 18:31:37 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "PPP irked after Khawaja Asif accuses party of 'blackmailing' govt",
-      "link": "https://www.dawn.com/news/2050575/ppp-irked-after-khawaja-asif-accuses-party-of-blackmailing-govt",
-      "date": "Fri, 11 Dec 2026 20:53:33 +0500"
+      "title": "SBCA directs immediate suspension of operations at Karachi building site after ground collapses under crane",
+      "link": "https://www.dawn.com/news/2050594/sbca-directs-immediate-suspension-of-operations-at-karachi-building-site-after-ground-collapses-under-crane",
+      "date": "Fri, 11 Dec 2026 23:31:23 +0500"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "How RAYE Bet On Herself, Partnered With Dyson And Audemars Piguet And Made 2026 Her Year With 11 Grammy Nominations",
-      "link": "https://www.forbes.com/sites/katehardcastle/2026/12/11/how-raye-bet-on-herself-partnered-with-dyson-and-audemars-piguet-and-made-2026-her-year-with-11-grammy-nominations/",
-      "date": "Fri, 11 Dec 2026 10:53:21 -0500"
+      "title": "Santa's little helpers hit the road on motorbikes for kids in need",
+      "link": "https://www.abc.net.au/news/2026-12-12/ulysses-toy-run-santas-little-helpers-hit-the-road/107438292",
+      "date": "Fri, 11 Dec 2026 18:30:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Why everything looks different at the NGV",
+      "link": "https://www.abc.net.au/news/2026-12-12/ngv-triennial-exhibition-2026/107484408",
+      "date": "Fri, 11 Dec 2026 18:30:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Kazakhstan and the US: 35 years of trust and a new era of opportunity",
+      "link": "https://thehill.com/opinion/international/6264529-kazakhstan-us-relations-35-years/",
+      "date": "Fri, 11 Dec 2026 18:30:00 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+      "link": "https://www.dawn.com/news/2050591/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+      "date": "Fri, 11 Dec 2026 23:28:47 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+      "link": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 18:23:22 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Kelsey Grammer tells struggling Americans to get second job; out of touch!",
+      "link": "https://thehill.com/opinion/lindseys-lens/6275371-trump-administration-affordability-record/",
+      "date": "Fri, 11 Dec 2026 18:19:42 +0000"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "¿Quién era Hugo Francisco Riascos, referente de la música en Pasto? Fue la segunda víctima del atentado contra el presidente Abelardo De La Espriella",
-      "link": "https://www.eltiempo.com/colombia/cali/quien-era-hugo-francisco-riascos-referente-de-la-musica-en-pasto-fue-la-segunda-victima-del-atentado-contra-el-presidente-de-la-espriella-3608641",
-      "date": "2026-12-11T10:48:43-05:00"
+      "title": "Conductor que atropelló a dos jóvenes que iban en bicicleta a Suesca en la noche de velitas y murieron, quedó libre: lo acusan de ser un ‘tomador’",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/conductor-que-atropello-a-dos-jovenes-que-iban-en-bicicleta-a-suesca-en-la-noche-de-velitas-y-murieron-quedo-libre-lo-acusan-de-ser-un-tomador-3608703",
+      "date": "2026-12-11T13:18:59-05:00"
     },
     {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Trump invites new Israel PM Eisenkot to White House",
+      "link": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+      "date": "Fri, 11 Dec 2026 18:17:55 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word",
-      "link": "https://www.al-monitor.com/originals/2026/12/home-ransacked-israeli-settlers-palestinian-hopes-eisenkot-will-be-good-his-word",
-      "date": "2026-12-11T10:46:31-0500"
+      "title": "Mamdani: 'No plans' for 2028 White House bid",
+      "link": "https://thehill.com/homenews/campaign/6275118-mamdani-no-plans-white-house-run/",
+      "date": "Fri, 11 Dec 2026 18:13:46 +0000"
     },
     {
       "fuente": "RNZ",
@@ -113,215 +185,143 @@
       "tipo": "noticia",
       "title": "Civil servant accused of being 'risk to national security' no longer employed by Public Service Commission",
       "link": "https://www.rnz.co.nz/news/political/3168933/civil-servant-accused-of-being-risk-to-national-security-no-longer-employed-by-public-service-commission",
-      "date": "Sat, 12 Dec 2026 04:44:24 +1300"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Turkey reinstates two Kurdish mayors after years of state-appointed administration",
-      "link": "https://www.middleeasteye.net/news/turkey-reinstates-two-kurdish-mayors-after-years-state-appointed-administration",
-      "date": "Fri, 11 Dec 2026 15:41:48 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "En plena temporada decembrina y turística, decretan alerta roja en Los Santos por sequía: el embalse que abastece líquido no tiene agua",
-      "link": "https://www.eltiempo.com/colombia/santander/en-plena-temporada-decembrina-y-turistica-decretan-alerta-roja-en-los-santos-por-sequia-el-embalse-que-abastece-liquido-no-tiene-agua-3608642",
-      "date": "2026-12-11T10:39:31-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Atención: murió el maestro Hugo Francisco Riascos, la segunda víctima del atentado con un dron que lanzó explosivo en su casa en Pasto",
-      "link": "https://www.eltiempo.com/colombia/cali/atencion-murio-el-maestro-hugo-francisco-riascos-referente-de-la-musica-de-trios-en-narino-y-segunda-victima-del-atentado-en-pasto-3608628",
-      "date": "2026-12-11T10:37:52-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Ofensiva contra ‘Los del Freseo’ deja dos capturados en Barranquilla: alias ‘La Gorda’ y alias ‘Pinky’ cayeron con cerca de 3.300 dosis de droga",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/ofensiva-contra-los-del-freseo-deja-dos-capturados-en-barranquilla-alias-la-gorda-y-alias-pinky-cayeron-con-cerca-de-3-300-dosis-de-droga-3608653",
-      "date": "2026-12-11T10:35:00-05:00"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel must stop treating Arab political participation as an existential threat - opinion",
-      "link": "https://www.jpost.com/opinion/article-917754",
-      "date": "Fri, 11 Dec 2026 15:34:53 GMT"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "New Israel government reinstates military detention for violent West Bank settlers",
-      "link": "https://www.dawn.com/news/2050581/new-israel-government-reinstates-military-detention-for-violent-west-bank-settlers",
-      "date": "Fri, 11 Dec 2026 20:33:56 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "3 workers die after coal mine collapse in Turkey",
-      "link": "https://www.scmp.com/news/world/europe/article/3377801/3-workers-die-after-coal-mine-collapse-turkey",
-      "date": "Fri, 11 Dec 2026 15:31:41 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-      "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 15:29:14 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Crayon seeks forgiveness from Don Jazzy, Rema after royalty dispute",
-      "link": "https://www.premiumtimesng.com/entertainment/music/931809-crayon-seeks-forgiveness-from-don-jazzy-rema-after-royalty-dispute.html",
-      "date": "Fri, 11 Dec 2026 15:26:27 +0000"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Russia Launches Military Satellites From Northern Spaceport",
-      "link": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
-      "date": "Fri, 11 Dec 2026 15:11:37 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Joshua’s fury: A boxing principality comes full circle in Cardiff, By Omotayo Suleiman",
-      "link": "https://www.premiumtimesng.com/opinion/931794-joshuas-fury-a-boxing-principality-comes-full-circle-in-cardiff-by-omotayo-suleiman.html",
-      "date": "Fri, 11 Dec 2026 15:10:30 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UK prepared to block UAE’s Lana Nusseibeh over Manchester City and Sudan",
-      "link": "https://www.middleeasteye.net/news/uk-prepared-block-uae-lana-nusseibeh-over-manchester-city-sudan-war",
-      "date": "Fri, 11 Dec 2026 15:09:22 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 15:03:03 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-      "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 15:02:33 +0000"
+      "date": "Sat, 12 Dec 2026 07:13:17 +1300"
     },
     {
       "fuente": "Business Standard",
       "region": "India",
       "tipo": "noticia",
-      "title": "India ready to build on economic foundation of last decade, says Vaishnaw",
-      "link": "https://www.business-standard.com/economy/news/india-ready-to-build-on-economic-foundation-of-last-decade-says-vaishnaw-126121101230_1.html",
-      "date": "Fri, 11 Dec 2026 20:30:02 +0530"
+      "title": "India, Canada sign series of agreements ahead of Modi's visit",
+      "link": "https://www.business-standard.com/economy/news/india-canada-sign-series-of-agreements-ahead-of-modi-s-visit-126121101135_1.html",
+      "date": "Fri, 11 Dec 2026 23:42:38 +0530"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "Michelin’s Turkey guide prompts ridicule after picking two shuttered restaurants",
-      "link": "https://www.middleeasteye.net/news/michelins-turkey-guide-picks-two-restaurants-where-you-cant-eat",
-      "date": "Fri, 11 Dec 2026 14:59:59 +0000"
+      "title": "La dura realidad de los defensores de DD. HH. en Antioquia: 202 agresiones y 26 homicidios en 2026 bajo señal de alerta institucional",
+      "link": "https://www.eltiempo.com/colombia/medellin/la-dura-realidad-de-los-defensores-de-dd-hh-en-antioquia-202-agresiones-y-26-homicidios-en-2026-bajo-senal-de-alerta-institucional-3608684",
+      "date": "2026-12-11T13:08:19-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Capturan a alias Pedrinchi, presunto responsable del carro bomba que destruyó el peaje Cano Bajo en Nariño: disidentes están implicados",
+      "link": "https://www.eltiempo.com/colombia/cali/capturan-a-alias-pedrinchi-presunto-responsable-del-carro-bomba-que-destruyo-el-peaje-cano-bajo-en-narino-3608702",
+      "date": "2026-12-11T13:07:18-05:00"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Tinubu commends US renewed commitment to support Nigeria’s fight against terrorism",
-      "link": "https://www.premiumtimesng.com/news/top-news/931799-tinubu-commends-us-renewed-commitment-to-support-nigerias-fight-against-terrorism.html",
-      "date": "Fri, 11 Dec 2026 14:59:38 +0000"
+      "title": "Lawal’s govt spends N115bn on 42 projects in Tsafe LGA, Zamfara State",
+      "link": "https://www.premiumtimesng.com/promoted/931833-lawals-govt-spends-n115bn-on-42-projects-in-tsafe-lga-zamfara-state.html",
+      "date": "Fri, 11 Dec 2026 18:07:09 +0000"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "Business Standard",
+      "region": "India",
       "tipo": "noticia",
-      "title": "'Mana' of mānuka tree key to new honey trademark, after trans-Tasman tussle",
-      "link": "https://www.rnz.co.nz/news/environment/3117943/mana-of-manuka-tree-key-to-new-honey-trademark-after-trans-tasman-tussle",
-      "date": "Sat, 12 Dec 2026 03:57:33 +1300"
+      "title": "PM Narendra Modi's Canada visit: Critical minerals, energy in focus",
+      "link": "https://www.business-standard.com/economy/news/pm-narendra-modi-s-canada-visit-critical-minerals-energy-in-focus-126121101430_1.html",
+      "date": "Fri, 11 Dec 2026 23:34:25 +0530"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "AllAfrica",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Hong Kong’s proposed HK$54.7b water network upgrade to fix 570km of ageing mains",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains",
-      "date": "Fri, 11 Dec 2026 14:56:17 +0000"
+      "title": "Africa: IOM Urges World Leaders to Rethink Approach to Migration",
+      "link": "https://allafrica.com/stories/202612110680.html",
+      "date": "Fri, 11 Dec 2026 17:58:09 GMT"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Trump Says Putin Has Agreed to a Holiday Ceasefire",
+      "link": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
+      "date": "Fri, 11 Dec 2026 17:53:04 GMT"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "‘The era of colonial domination is over’ says Ghana’s president",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 14:55:38 +0000"
+      "title": "Putin appears to forget Russian national anthem on live television",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 17:51:00 +0000"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "AllAfrica",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Irish-backed pay day for Alliance's farmers",
-      "link": "https://www.rnz.co.nz/news/business/3167505/irish-backed-pay-day-for-alliance-s-farmers",
-      "date": "Sat, 12 Dec 2026 03:41:39 +1300"
+      "title": "Africa: Dakar Fashion Week Gives Emerging Designers a Stage of Their Own",
+      "link": "https://allafrica.com/stories/202612110662.html",
+      "date": "Fri, 11 Dec 2026 17:49:56 GMT"
     },
     {
-      "fuente": "The Bulwark",
+      "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Republicans Who Live in Glass Houses…",
-      "link": "https://www.thebulwark.com/p/republicans-who-live-in-glass-houses-huang-naive-kennedy-moolenaar-rubio-trump-cuba",
-      "date": "Fri, 11 Dec 2026 14:39:06 GMT"
+      "title": "Jeffries says defense bill is dead this year without tough Iran limits",
+      "link": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+      "date": "Fri, 11 Dec 2026 17:49:32 +0000"
     },
     {
-      "fuente": "Astana Times",
-      "region": "Asia central",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Kazakhstan’s Investment Appeal Extends Beyond Natural Resources, Citi Executive Says",
-      "link": "https://astanatimes.com/2026/12/kazakhstans-investment-appeal-extends-beyond-natural-resources-citi-executive-says/",
-      "date": "2026-12-11T14:32:47Z"
+      "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+      "date": "Fri, 11 Dec 2026 17:44:48 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hezbollah escalates as Amal closes ranks, upending Beirut’s bet on its isolation",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-escalates-amal-closes-ranks-upending-beiruts-bet-its-isolation",
+      "date": "Fri, 11 Dec 2026 17:44:28 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "J.K. Rowling To Skip ‘Harry Potter’ TV Series Premiere",
+      "link": "https://www.forbes.com/sites/timlammers/2026/12/11/jk-rowling-to-skip-harry-potter-tv-series-premiere/",
+      "date": "Fri, 11 Dec 2026 12:44:20 -0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli ambassador to Washington resigns after change of government",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-washington-resigns-after-change-government",
+      "date": "Fri, 11 Dec 2026 17:39:15 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Africa: How Everyday Shopping Choices Can Support Africa's Fashion Industry",
+      "link": "https://allafrica.com/stories/202612110648.html",
+      "date": "Fri, 11 Dec 2026 17:37:05 GMT"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Short-term inflation clocks in at 9.78pc",
-      "link": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
-      "date": "Fri, 11 Dec 2026 19:32:32 +0500"
+      "title": "IMF board to take up Pakistan's loan programmes",
+      "link": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+      "date": "Fri, 11 Dec 2026 22:34:28 +0500"
     },
     {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Iran students protest move to online classes as universities shut: reports",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-students-protest-move-online-classes-universities-shut-reports",
-      "date": "2026-12-11T09:30:28-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Iran declares fresh public holiday to save energy",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-declares-fresh-public-holiday-save-energy",
-      "date": "2026-12-11T09:30:28-0500"
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Trump Says Putin Agrees To ‘Holiday Ceasefire’",
+      "link": "https://www.forbes.com/sites/saradorn/2026/12/11/trump-says-putin-agrees-to-holiday-ceasefire/",
+      "date": "Fri, 11 Dec 2026 12:33:02 -0500"
     }
   ],
   "feeds_status": [
