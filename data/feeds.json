@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-11T13:12:56.400Z",
+  "generated": "2026-12-11T16:23:42.054Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
-      "date": "Fri, 11 Dec 2026 13:02:54 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Food meant for malnourished children still sold in Katsina markets – Officials",
-      "link": "https://www.premiumtimesng.com/health/health-news/931758-food-meant-for-malnourished-children-still-sold-in-katsina-markets-officials.html",
-      "date": "Fri, 11 Dec 2026 13:02:40 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
-      "link": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 13:00:14 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
-      "date": "Fri, 11 Dec 2026 13:00:13 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
-      "link": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
-      "date": "Fri, 11 Dec 2026 13:00:10 +0000"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Live updates: House passes farm bill; Senate faces procedural vote to avoid shutdown",
+      "link": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+      "date": "Fri, 11 Dec 2026 16:12:12 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Trump wanted a disruptor at the Fed — instead, he got Jay Powell 2.0.",
-      "link": "https://thehill.com/opinion/finance/6273025-fed-chair-warsh-hike/",
-      "date": "Fri, 11 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Pak-Afghan border crossings to remain closed until security improves, minister tells Senate",
-      "link": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
-      "date": "Fri, 11 Dec 2026 17:58:37 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-      "link": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 12:58:21 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan’s Life Expectancy Climbs to Nearly 76 Years",
-      "link": "https://astanatimes.com/2026/12/kazakhstans-life-expectancy-climbs-to-nearly-76-years/",
-      "date": "2026-12-11T12:53:51Z"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israel did not commit genocide alone: Complicity demands consequences",
-      "link": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 12:53:23 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "CPS ‘manipulated court process’ to secure terror sentences in Palestine Action case, court hears",
-      "link": "https://www.middleeasteye.net/news/cps-manipulated-court-process-secure-terror-sentences-palestine-action-case-court-hears",
-      "date": "Fri, 11 Dec 2026 12:53:11 +0000"
+      "title": "Audience applauds '48' chant while Rubio receives Fox News award",
+      "link": "https://thehill.com/homenews/campaign/fight-for-2028/6274881-rubio-dismisses-presidential-run/",
+      "date": "Fri, 11 Dec 2026 16:06:25 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "China’s Xi to attend G20 in Miami",
-      "link": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
-      "date": "Fri, 11 Dec 2026 12:50:43 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
-      "date": "Fri, 11 Dec 2026 12:49:26 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "'I regret nothing,' says 80-year-old who slapped French billionaire",
-      "link": "https://www.dawn.com/news/2050571/i-regret-nothing-says-80-year-old-who-slapped-french-billionaire",
-      "date": "Fri, 11 Dec 2026 17:46:18 +0500"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "UN Warns of Persistent Terrorist Threats to Central Asia From Afghanistan",
-      "link": "https://timesca.com/un-warns-of-persistent-terrorist-threats-to-central-asia-from-afghanistan/",
-      "date": "Fri, 11 Dec 2026 12:43:39 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel's new coalition rose to power on broken promises and political deception - opinion",
-      "link": "https://www.jpost.com/opinion/article-917804",
-      "date": "Fri, 11 Dec 2026 12:43:10 GMT"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "From broken promises to national unity: What Israel's new government must deliver - opinion",
-      "link": "https://www.jpost.com/opinion/article-917732",
-      "date": "Fri, 11 Dec 2026 12:37:19 GMT"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "GUF to invest ₹2,700 crore in Hyderabad research university and hospital",
-      "link": "https://www.business-standard.com/economy/news/guf-to-invest-2-700-crore-in-hyderabad-research-university-and-hospital-126121100959_1.html",
-      "date": "Fri, 11 Dec 2026 18:07:19 +0530"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "State Duma Speaker Meets With European Lawmakers in Moscow to Discuss Macron-Burnham Call",
-      "link": "https://www.themoscowtimes.com/2026/12/11/state-duma-speaker-meets-with-european-lawmakers-in-moscow-to-discuss-macron-a812505",
-      "date": "Fri, 11 Dec 2026 12:35:39 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Uba Sani flags off Kwoi-Kafanchan Road project, harps on FG-States synergy",
-      "link": "https://www.premiumtimesng.com/promoted/931755-uba-sani-flags-off-kwoi-kafanchan-road-project-harps-on-fg-states-synergy.html",
-      "date": "Fri, 11 Dec 2026 12:34:34 +0000"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Poverty Falls in Kyrgyzstan but More People Face Extreme Poverty",
-      "link": "https://timesca.com/poverty-falls-in-kyrgyzstan-but-more-people-face-extreme-poverty/",
-      "date": "Fri, 11 Dec 2026 12:32:06 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-      "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-      "date": "Fri, 11 Dec 2026 12:30:11 +0000"
+      "title": "Lawler on UN ambassador speculation: 'Certainly something in my wheelhouse'",
+      "link": "https://thehill.com/homenews/administration/6274713-lawler-trump-un-ambassador/",
+      "date": "Fri, 11 Dec 2026 16:02:04 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Banks have a lot of explaining to do after de-banking law-abiding customers",
-      "link": "https://thehill.com/opinion/finance/6272553-banks-viewpoint-discrimination-audit/",
-      "date": "Fri, 11 Dec 2026 12:30:00 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Fiscalía alerta que bandas criminales estarían financiando campañas en el Atlántico antes de las elecciones locales de 2027",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/fiscalia-alerta-que-bandas-criminales-estarian-financiando-campanas-en-el-atlantico-antes-de-las-elecciones-locales-de-3608560",
-      "date": "2026-12-11T07:28:41-05:00"
+      "title": "How the war on DEI has undermined US tech talent",
+      "link": "https://thehill.com/opinion/education/6273242-stem-diversity-funding-cuts-impact/",
+      "date": "Fri, 11 Dec 2026 16:00:00 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Gul Plaza fire case: 4 suspects flee after Karachi court denies bail",
-      "link": "https://www.dawn.com/news/2050543/gul-plaza-fire-case-4-suspects-flee-after-karachi-court-denies-bail",
-      "date": "Fri, 11 Dec 2026 17:27:53 +0500"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Tajikistan’s IT Sector Seeks Access to Asian Markets",
-      "link": "https://timesca.com/tajikistans-it-sector-seeks-access-to-asian-markets/",
-      "date": "Fri, 11 Dec 2026 12:17:50 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Central Asia Must Turn AI Adoption Into Lasting Economic Gains, Study Finds",
-      "link": "https://astanatimes.com/2026/12/central-asia-must-turn-ai-adoption-into-lasting-economic-gains-study-finds/",
-      "date": "2026-12-11T12:16:26Z"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Lagos students win N4.4m in digital innovation competition",
-      "link": "https://www.premiumtimesng.com/news/more-news/931750-lagos-students-win-n4-4m-in-digital-innovation-competition.html",
-      "date": "Fri, 11 Dec 2026 12:15:12 +0000"
+      "title": "Chinese doctors help Pakistani woman deliver twins after premature labour at Guangzhou airport: report",
+      "link": "https://www.dawn.com/news/2050582/chinese-doctors-help-pakistani-woman-deliver-twins-after-premature-labour-at-guangzhou-airport-report",
+      "date": "Fri, 11 Dec 2026 20:59:43 +0500"
     },
     {
       "fuente": "AllAfrica",
       "region": "África",
       "tipo": "noticia",
-      "title": "Nigeria: Plateau - U.S. Vows to Help Nigeria Stop Attacks On Christians",
-      "link": "https://allafrica.com/stories/202612110324.html",
-      "date": "Fri, 11 Dec 2026 12:13:38 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Tres personas murieron tras ser alcanzadas por un rayo durante una tormenta en el municipio de Piendamó, Cauca: un niño de tres años sobrevivió",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/tres-personas-murieron-tras-ser-alcanzadas-por-un-rayo-durante-una-tormenta-en-el-municipio-de-piendamo-cauca-un-nino-de-tres-anos-sobrevivio-3608393",
-      "date": "2026-12-11T07:11:27-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "War, far right wins and more hell for Palestinians. Goodbye to a dismal 2026",
-      "link": "https://www.middleeasteye.net/opinion/war-far-right-victories-and-more-hell-palestinians-goodbye-dismal-2026",
-      "date": "Fri, 11 Dec 2026 12:11:23 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Johnson’s roller-coaster final act isn’t over yet",
-      "link": "https://thehill.com/newsletters/morning-report/6273931-mike-johnson-speaker-finale-eisenkot-netanyahu-israel-trump-administration/",
-      "date": "Fri, 11 Dec 2026 12:10:57 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "The real question",
-      "link": "https://www.dawn.com/news/2050452/the-real-question",
-      "date": "Fri, 11 Dec 2026 17:08:50 +0500"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Congo-Kinshasa: DR Congo's Worst Ebola Outbreak Surpasses 13,000 Confirmed Cases",
-      "link": "https://allafrica.com/stories/202612110323.html",
-      "date": "Fri, 11 Dec 2026 12:06:29 GMT"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Environmentalists Report Renewed Gold Mining in Kyrgyzstan’s UNESCO-Listed Nature Reserve",
-      "link": "https://timesca.com/environmentalists-report-renewed-gold-mining-in-kyrgyzstans-unesco-listed-nature-reserve/",
-      "date": "Fri, 11 Dec 2026 12:05:06 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Make America Shrink Again",
-      "link": "https://www.thebulwark.com/p/trump-is-making-america-smaller-again",
-      "date": "Fri, 11 Dec 2026 12:02:03 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Guinea Bissau: Guinea-Bissau Needs More Than Elections to Break Its Cycle of Instability",
-      "link": "https://allafrica.com/stories/202612110321.html",
-      "date": "Fri, 11 Dec 2026 12:01:59 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Africa: Ethekwini Approves Up to 50 Percent Debt Write-Off for Customers",
-      "link": "https://allafrica.com/stories/202612110319.html",
-      "date": "Fri, 11 Dec 2026 12:01:26 GMT"
+      "title": "Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships",
+      "link": "https://allafrica.com/stories/202612110437.html",
+      "date": "Fri, 11 Dec 2026 15:56:43 GMT"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Pelicans' Plans For Michael Porter Jr. Will Decide Fate Of Trey Murphy III Trade",
-      "link": "https://www.forbes.com/sites/bryantoporek/2026/12/11/pelicans-plans-for-michael-porter-jr-will-decide-fate-of-trey-murphy-iii-trade/",
-      "date": "Fri, 11 Dec 2026 07:00:17 -0500"
+      "title": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts",
+      "link": "https://www.forbes.com/sites/saradorn/2026/12/11/anthropics-tom-brown-gifts-company-stock-to-20-million-kids-trump-accounts/",
+      "date": "Fri, 11 Dec 2026 10:56:00 -0500"
     },
     {
-      "fuente": "The Narwhal",
-      "region": "Canadá",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Journeying through Canada’s little-known oil country, where life — and identity — depends on drilling",
-      "link": "https://thenarwhal.ca/manitoba-oil-country/?utm_source=rss",
-      "date": "Fri, 11 Dec 2026 12:00:00 +0000"
+      "title": "Mets Acquire Dodgers’ Castoff Amid Francisco Alvarez Injury Concerns",
+      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/11/mets-acquire-dodgers-castoff-amid-francisco-alvarez-injury-concerns/",
+      "date": "Fri, 11 Dec 2026 10:54:44 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Fox News Names Rubio Its ‘Patriot Of The Year’ Amid Presidential Buzz",
+      "link": "https://www.forbes.com/sites/saradorn/2026/12/11/fox-news-names-rubio-its-patriot-of-the-year-amid-presidential-buzz/",
+      "date": "Fri, 11 Dec 2026 10:53:48 -0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "PPP irked after Khawaja Asif accuses party of 'blackmailing' govt",
+      "link": "https://www.dawn.com/news/2050575/ppp-irked-after-khawaja-asif-accuses-party-of-blackmailing-govt",
+      "date": "Fri, 11 Dec 2026 20:53:33 +0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "How RAYE Bet On Herself, Partnered With Dyson And Audemars Piguet And Made 2026 Her Year With 11 Grammy Nominations",
+      "link": "https://www.forbes.com/sites/katehardcastle/2026/12/11/how-raye-bet-on-herself-partnered-with-dyson-and-audemars-piguet-and-made-2026-her-year-with-11-grammy-nominations/",
+      "date": "Fri, 11 Dec 2026 10:53:21 -0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¿Quién era Hugo Francisco Riascos, referente de la música en Pasto? Fue la segunda víctima del atentado contra el presidente Abelardo De La Espriella",
+      "link": "https://www.eltiempo.com/colombia/cali/quien-era-hugo-francisco-riascos-referente-de-la-musica-en-pasto-fue-la-segunda-victima-del-atentado-contra-el-presidente-de-la-espriella-3608641",
+      "date": "2026-12-11T10:48:43-05:00"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word",
+      "link": "https://www.al-monitor.com/originals/2026/12/home-ransacked-israeli-settlers-palestinian-hopes-eisenkot-will-be-good-his-word",
+      "date": "2026-12-11T10:46:31-0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Civil servant accused of being 'risk to national security' no longer employed by Public Service Commission",
+      "link": "https://www.rnz.co.nz/news/political/3168933/civil-servant-accused-of-being-risk-to-national-security-no-longer-employed-by-public-service-commission",
+      "date": "Sat, 12 Dec 2026 04:44:24 +1300"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Turkey reinstates two Kurdish mayors after years of state-appointed administration",
+      "link": "https://www.middleeasteye.net/news/turkey-reinstates-two-kurdish-mayors-after-years-state-appointed-administration",
+      "date": "Fri, 11 Dec 2026 15:41:48 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "En plena temporada decembrina y turística, decretan alerta roja en Los Santos por sequía: el embalse que abastece líquido no tiene agua",
+      "link": "https://www.eltiempo.com/colombia/santander/en-plena-temporada-decembrina-y-turistica-decretan-alerta-roja-en-los-santos-por-sequia-el-embalse-que-abastece-liquido-no-tiene-agua-3608642",
+      "date": "2026-12-11T10:39:31-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Atención: murió el maestro Hugo Francisco Riascos, la segunda víctima del atentado con un dron que lanzó explosivo en su casa en Pasto",
+      "link": "https://www.eltiempo.com/colombia/cali/atencion-murio-el-maestro-hugo-francisco-riascos-referente-de-la-musica-de-trios-en-narino-y-segunda-victima-del-atentado-en-pasto-3608628",
+      "date": "2026-12-11T10:37:52-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Ofensiva contra ‘Los del Freseo’ deja dos capturados en Barranquilla: alias ‘La Gorda’ y alias ‘Pinky’ cayeron con cerca de 3.300 dosis de droga",
+      "link": "https://www.eltiempo.com/colombia/barranquilla/ofensiva-contra-los-del-freseo-deja-dos-capturados-en-barranquilla-alias-la-gorda-y-alias-pinky-cayeron-con-cerca-de-3-300-dosis-de-droga-3608653",
+      "date": "2026-12-11T10:35:00-05:00"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israel must stop treating Arab political participation as an existential threat - opinion",
+      "link": "https://www.jpost.com/opinion/article-917754",
+      "date": "Fri, 11 Dec 2026 15:34:53 GMT"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "New Israel government reinstates military detention for violent West Bank settlers",
+      "link": "https://www.dawn.com/news/2050581/new-israel-government-reinstates-military-detention-for-violent-west-bank-settlers",
+      "date": "Fri, 11 Dec 2026 20:33:56 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "3 workers die after coal mine collapse in Turkey",
+      "link": "https://www.scmp.com/news/world/europe/article/3377801/3-workers-die-after-coal-mine-collapse-turkey",
+      "date": "Fri, 11 Dec 2026 15:31:41 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
+      "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 15:29:14 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Crayon seeks forgiveness from Don Jazzy, Rema after royalty dispute",
+      "link": "https://www.premiumtimesng.com/entertainment/music/931809-crayon-seeks-forgiveness-from-don-jazzy-rema-after-royalty-dispute.html",
+      "date": "Fri, 11 Dec 2026 15:26:27 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Russia Launches Military Satellites From Northern Spaceport",
+      "link": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+      "date": "Fri, 11 Dec 2026 15:11:37 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Joshua’s fury: A boxing principality comes full circle in Cardiff, By Omotayo Suleiman",
+      "link": "https://www.premiumtimesng.com/opinion/931794-joshuas-fury-a-boxing-principality-comes-full-circle-in-cardiff-by-omotayo-suleiman.html",
+      "date": "Fri, 11 Dec 2026 15:10:30 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UK prepared to block UAE’s Lana Nusseibeh over Manchester City and Sudan",
+      "link": "https://www.middleeasteye.net/news/uk-prepared-block-uae-lana-nusseibeh-over-manchester-city-sudan-war",
+      "date": "Fri, 11 Dec 2026 15:09:22 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 15:03:03 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+      "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 15:02:33 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India ready to build on economic foundation of last decade, says Vaishnaw",
+      "link": "https://www.business-standard.com/economy/news/india-ready-to-build-on-economic-foundation-of-last-decade-says-vaishnaw-126121101230_1.html",
+      "date": "Fri, 11 Dec 2026 20:30:02 +0530"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Michelin’s Turkey guide prompts ridicule after picking two shuttered restaurants",
+      "link": "https://www.middleeasteye.net/news/michelins-turkey-guide-picks-two-restaurants-where-you-cant-eat",
+      "date": "Fri, 11 Dec 2026 14:59:59 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Tinubu commends US renewed commitment to support Nigeria’s fight against terrorism",
+      "link": "https://www.premiumtimesng.com/news/top-news/931799-tinubu-commends-us-renewed-commitment-to-support-nigerias-fight-against-terrorism.html",
+      "date": "Fri, 11 Dec 2026 14:59:38 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Mana' of mānuka tree key to new honey trademark, after trans-Tasman tussle",
+      "link": "https://www.rnz.co.nz/news/environment/3117943/mana-of-manuka-tree-key-to-new-honey-trademark-after-trans-tasman-tussle",
+      "date": "Sat, 12 Dec 2026 03:57:33 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong’s proposed HK$54.7b water network upgrade to fix 570km of ageing mains",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains",
+      "date": "Fri, 11 Dec 2026 14:56:17 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "‘The era of colonial domination is over’ says Ghana’s president",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
+      "date": "Fri, 11 Dec 2026 14:55:38 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Irish-backed pay day for Alliance's farmers",
+      "link": "https://www.rnz.co.nz/news/business/3167505/irish-backed-pay-day-for-alliance-s-farmers",
+      "date": "Sat, 12 Dec 2026 03:41:39 +1300"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Republicans Who Live in Glass Houses…",
+      "link": "https://www.thebulwark.com/p/republicans-who-live-in-glass-houses-huang-naive-kennedy-moolenaar-rubio-trump-cuba",
+      "date": "Fri, 11 Dec 2026 14:39:06 GMT"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan’s Investment Appeal Extends Beyond Natural Resources, Citi Executive Says",
+      "link": "https://astanatimes.com/2026/12/kazakhstans-investment-appeal-extends-beyond-natural-resources-citi-executive-says/",
+      "date": "2026-12-11T14:32:47Z"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Short-term inflation clocks in at 9.78pc",
+      "link": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
+      "date": "Fri, 11 Dec 2026 19:32:32 +0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iran students protest move to online classes as universities shut: reports",
+      "link": "https://www.al-monitor.com/originals/2026/12/iran-students-protest-move-online-classes-universities-shut-reports",
+      "date": "2026-12-11T09:30:28-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iran declares fresh public holiday to save energy",
+      "link": "https://www.al-monitor.com/originals/2026/12/iran-declares-fresh-public-holiday-save-energy",
+      "date": "2026-12-11T09:30:28-0500"
     }
   ],
   "feeds_status": [
