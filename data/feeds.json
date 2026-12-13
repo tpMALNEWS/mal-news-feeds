@@ -1,39 +1,279 @@
 {
-  "generated": "2026-12-13T10:17:47.598Z",
+  "generated": "2026-12-13T12:57:02.588Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "Prince William, new asset for UK diplomacy",
-      "link": "https://www.dawn.com/news/2050961/prince-william-new-asset-for-uk-diplomacy",
-      "date": "Sun, 13 Dec 2026 15:12:02 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
-      "link": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
-      "date": "Sun, 13 Dec 2026 10:02:17 +0000"
+      "title": "¿Quiénes eran los seis militares que cayeron asesinados en ataque en Ábrego, Norte de Santander?: 'Este crimen no quedará impune', dijo Presidente",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/quienes-eran-los-seis-militares-que-cayeron-asesinados-en-ataque-en-abrego-norte-de-santander-este-crimen-no-quedara-impune-dijo-presidente-3609009",
+      "date": "2026-12-13T07:55:37-05:00"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Karachi's National Stadium to be 'more beautiful' than Lahore's Gaddafi after upgrade: PCB chief",
-      "link": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief",
-      "date": "Sun, 13 Dec 2026 15:01:24 +0500"
+      "title": "'ACC should exist only if it serves a purpose': Naqvi casts doubt on Asian cricket body's future",
+      "link": "https://www.dawn.com/news/2050965/acc-should-exist-only-if-it-serves-a-purpose-naqvi-casts-doubt-on-asian-cricket-bodys-future",
+      "date": "Sun, 13 Dec 2026 17:54:50 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Reconciliation with bandits does not mean condoning wrongdoing – Governor",
+      "link": "https://www.premiumtimesng.com/news/more-news/932127-reconciliation-with-bandits-does-not-mean-condoning-wrongdoing-governor.html",
+      "date": "Sun, 13 Dec 2026 12:51:48 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "China single mums hire ‘shared dads’ for male role models, sparking fatherhood debate",
-      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377863/china-single-mums-hire-shared-dads-male-role-models-sparking-fatherhood-debate",
-      "date": "Sun, 13 Dec 2026 10:00:10 +0000"
+      "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
+      "link": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
+      "date": "Sun, 13 Dec 2026 12:51:08 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "How war is reshaping business, trade and the economy in Sudan",
+      "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 12:37:55 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "2027 Politics Watch: Barricades in Rivers, polling-agent shortfalls, APC’s coalition limits",
+      "link": "https://www.premiumtimesng.com/news/headlines/932123-2027-politics-watch-barricades-in-rivers-polling-agent-shortfalls-apcs-coalition-limits.html",
+      "date": "Sun, 13 Dec 2026 12:37:10 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Was the Industrial Revolution good for ordinary people? It depends",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
+      "date": "Sun, 13 Dec 2026 12:30:06 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 12:25:50 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+      "link": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 12:25:07 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China must divert water from the Tibetan Plateau to the northwest: lead scientist",
+      "link": "https://www.scmp.com/news/china/science/article/3377502/china-must-divert-water-tibetan-plateau-northwest-lead-scientist",
+      "date": "Sun, 13 Dec 2026 12:18:03 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Nigerian presidential candidate survives assassination attempt, party says",
+      "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 12:12:04 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Enugu Air: The audacity of vision and the triumph of enterprise, By Dan Nwomeh",
+      "link": "https://www.premiumtimesng.com/promoted/932060-enugu-air-the-audacity-of-vision-and-the-triumph-of-enterprise-by-dan-nwomeh.html",
+      "date": "Sun, 13 Dec 2026 12:05:26 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Death toll in Serbia explosives factory blast rises to 13",
+      "link": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+      "date": "Sun, 13 Dec 2026 11:58:43 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Nigeria must never become a euphemism for misfortune, By Chinedu Moghalu",
+      "link": "https://www.premiumtimesng.com/opinion/932114-nigeria-must-never-become-a-euphemism-for-misfortune-by-chinedu-moghalu.html",
+      "date": "Sun, 13 Dec 2026 11:48:03 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+      "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence",
+      "date": "2026-12-13T06:46:30-0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Phillies Acquire Hated Rival’s Castoff After Noted Competition",
+      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/13/phillies-acquire-hated-rivals-castoff-after-noted-competition/",
+      "date": "Sun, 13 Dec 2026 06:30:00 -0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "From Zelensky to Modi: Prince William emerges as key diplomatic asset for Britain",
+      "link": "https://www.dawn.com/news/2050961/from-zelensky-to-modi-prince-william-emerges-as-key-diplomatic-asset-for-britain",
+      "date": "Sun, 13 Dec 2026 16:19:00 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "CM Bugti says govt aiming to strengthen education, health to restore trust among Balochistan's youth",
+      "link": "https://www.dawn.com/news/2050956/cm-bugti-says-govt-aiming-to-strengthen-education-health-to-restore-trust-among-balochistans-youth",
+      "date": "Sun, 13 Dec 2026 16:05:20 +0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
+      "link": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government",
+      "date": "Sun, 13 Dec 2026 11:04:30 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "AI Takes Another Step Toward Dystopia",
+      "link": "https://www.nationalreview.com/article/ai-takes-another-step-toward-dystopia",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Russia Is Climbing the Escalation Ladder",
+      "link": "https://www.nationalreview.com/article/russia-is-climbing-the-escalation-ladder",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Incredible Vanishing Moral Crusade",
+      "link": "https://www.nationalreview.com/article/the-incredible-vanishing-moral-crusade",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Notre-Dame’s New Windows Stain the Cathedral",
+      "link": "https://www.nationalreview.com/article/notre-dame-s-new-windows-stain-the-cathedral",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
+      "link": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Progressives face reckoning after string of political setbacks",
+      "link": "https://thehill.com/homenews/house/6276283-progressives-face-setbacks-ocasio-cortez-van-hollen/",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Why Democrats walked away from a bigger year-end spending deal",
+      "link": "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Blue Jays’ Jazz Chisholm Jr Raises Injury Concerns In Lockout Update",
+      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/13/blue-jays-jazz-chisholm-jr-raises-injury-concerns-in-lockout-update/",
+      "date": "Sun, 13 Dec 2026 06:00:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Trump's Energy Sunset Order Is Stalling. Here's How To Fix It",
+      "link": "https://www.forbes.com/sites/jamesbroughel/2026/12/13/trumps-energy-sunset-order-is-stalling-heres-how-to-fix-it/",
+      "date": "Sun, 13 Dec 2026 06:00:00 -0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "At Milan roadshow, Privatisation Commission seeks interest in outsourcing of Islamabad International Airport",
+      "link": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
+      "date": "Sun, 13 Dec 2026 15:58:53 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Bacolod’s iconic blind broadcaster Joe Gabuat dies at 84",
+      "link": "https://www.rappler.com/people/obituary/bacolod-blind-broadcaster-joe-gabuat-dies/",
+      "date": "Sun, 13 Dec 2026 18:57:20 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "It Seems No Middle East Country Wants Turkey’s Russian S-400 Missiles",
+      "link": "https://www.forbes.com/sites/pauliddon/2026/12/13/it-seems-no-middle-east-country-wants-turkeys-russian-s-400-missiles/",
+      "date": "Sun, 13 Dec 2026 05:54:21 -0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Ataque con drones acondicionados con explosivos en Ábrego, Norte de Santander, dejó seis militares muertos y otros cuatro uniformados heridos",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-acondicionados-con-explosivos-en-abrego-norte-de-santander-dejo-seis-militares-muertos-y-otros-cuatro-uniformados-heridos-3609003",
+      "date": "2026-12-13T05:46:03-05:00"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
+      "link": "https://www.business-standard.com/economy/news/india-canada-trade-deal-to-boost-exports-jobs-protect-farmers-bjp-126121300476_1.html",
+      "date": "Sun, 13 Dec 2026 15:59:44 +0530"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India-Canada CEPA may offer limited export gains; textiles to benefit: GTRI",
+      "link": "https://www.business-standard.com/economy/news/india-canada-cepa-may-offer-limited-export-gains-textiles-to-benefit-gtri-126121300456_1.html",
+      "date": "Sun, 13 Dec 2026 15:42:08 +0530"
     },
     {
       "fuente": "Latinoamérica21",
@@ -52,68 +292,12 @@
       "date": "Sun, 13 Dec 2026 18:00:00 +0800"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Serbia seeks cause of blasts at explosives plant, residents sift rubble",
-      "link": "https://www.dawn.com/news/2050960/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble",
-      "date": "Sun, 13 Dec 2026 14:58:37 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Escaped tiger captured in India's Tamil Nadu following over week-long frantic search",
-      "link": "https://www.dawn.com/news/2050958/escaped-tiger-captured-in-indias-tamil-nadu-following-over-week-long-frantic-search",
-      "date": "Sun, 13 Dec 2026 14:43:58 +0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "REPORTER’S DIARY: Hurdles, surprises, lessons of COP31 travels",
-      "link": "https://www.premiumtimesng.com/news/top-news/932062-reporters-diary-hurdles-surprises-lessons-of-cop31-travels.html",
-      "date": "Sun, 13 Dec 2026 09:39:02 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
-      "link": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 09:33:25 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Fountain Crisis: Church land sold for ₦420m, ₦300m remains in fixed deposit — Jimmy Odukoya",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932073-fountain-crisis-church-land-sold-for-%e2%82%a6420m-%e2%82%a6300m-remains-in-fixed-deposit-jimmy-odukoya.html",
-      "date": "Sun, 13 Dec 2026 09:33:12 +0000"
-    },
-    {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
       "title": "US rallies honour Chinese chef killed in NYC subway attack",
       "link": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
       "date": "Sun, 13 Dec 2026 09:26:21 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
-      "link": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 09:25:52 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Photos: Drought and war leave Darfur struggling for survival",
-      "link": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 09:22:37 +0000"
     },
     {
       "fuente": "The Moscow Times",
@@ -124,14 +308,6 @@
       "date": "Sun, 13 Dec 2026 09:19:32 GMT"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "NPFL: Enyimba, Rangers set for explosive derby; Aba giants battle slide",
-      "link": "https://www.premiumtimesng.com/news/top-news/932061-npfl-enyimba-rangers-set-for-explosive-derby-aba-giants-battle-slide.html",
-      "date": "Sun, 13 Dec 2026 09:18:20 +0000"
-    },
-    {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
@@ -140,188 +316,12 @@
       "date": "Sun, 13 Dec 2026 09:17:53 +0000"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Teen female driver targeting Formula 1 history",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 09:14:02 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
-      "date": "Sun, 13 Dec 2026 09:13:57 +0000"
-    },
-    {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
       "title": "Spinner Rocchiccioli's Test summer ends in injury heartbreak",
       "link": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548",
       "date": "Sun, 13 Dec 2026 09:11:48 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Alcaldía de Ipiales, Nariño, ofrece $10 millones de recompensa por responsables de atentado contra CAI del barrio Centenario",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/alcaldia-de-ipiales-narino-ofrece-10-millones-de-recompensa-por-responsables-de-atentado-contra-cai-del-barrio-centenario-3609001",
-      "date": "2026-12-13T04:04:11-05:00"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Quick hits: Carey's exploding bat and Cummins's 150",
-      "link": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-quick-hits/107494200",
-      "date": "Sun, 13 Dec 2026 09:02:04 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "AI in Healthcare Needs Proper Regulation",
-      "link": "https://astanatimes.com/2026/12/ai-in-healthcare-needs-proper-regulation/",
-      "date": "2026-12-13T08:58:34Z"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
-      "link": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
-      "date": "Sun, 13 Dec 2026 08:55:15 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Gadi Eisenkot is the antithesis of Benjamin Netanyahu",
-      "link": "https://www.spectator.com.au/2026/12/gadi-eisenkot-is-the-antithesis-of-benjamin-netanyahu/",
-      "date": "Sun, 13 Dec 2026 08:46:51 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire",
-      "date": "Sun, 13 Dec 2026 21:45:54 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Non-practising osteopath Charles Rodrigues, of New Plymouth, found to have committed professional misconduct",
-      "link": "https://www.rnz.co.nz/news/community/3189888/non-practising-osteopath-charles-rodrigues-of-new-plymouth-found-to-have-committed-professional-misconduct",
-      "date": "Sun, 13 Dec 2026 21:44:39 +1300"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "A Hong Kong university degree should not depend on future conduct",
-      "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct",
-      "date": "Sun, 13 Dec 2026 08:30:08 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Reportan ataques simultáneos contra dos instalaciones militares en el sur de Bolívar: se escucharon detonaciones y disparos",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-ataques-simultaneos-contra-dos-instalaciones-militares-en-el-sur-de-bolivar-se-escucharon-detonaciones-y-disparos-3609000",
-      "date": "2026-12-13T03:29:42-05:00"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Iran’s January massacre must never be erased from the nation’s memory - opinion",
-      "link": "https://www.jpost.com/opinion/article-917751",
-      "date": "Sun, 13 Dec 2026 08:27:24 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "NUJ demands justice for journalist stabbed in Abuja",
-      "link": "https://www.premiumtimesng.com/regional/north-central/932056-nuj-demands-justice-for-journalist-stabbed-in-abuja.html",
-      "date": "Sun, 13 Dec 2026 08:20:22 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Morning recap",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-180",
-      "date": "Sun, 13 Dec 2026 07:59:24 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Three people found dead after house fire in Hamilton",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
-      "date": "Sun, 13 Dec 2026 20:48:40 +1300"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India secures Canada FDI commitment significantly above EFTA's $100 billion",
-      "link": "https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html",
-      "date": "Sun, 13 Dec 2026 13:16:46 +0530"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "PAWS files animal cruelty complaint against Malabon priest over Easter dove ritual",
-      "link": "https://www.rappler.com/philippines/paws-animal-cruelty-complaint-malabon-priest-easter-dove-ritual/",
-      "date": "Sun, 13 Dec 2026 15:42:30 +0800"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Can the Pope’s blessing keep Rome’s football rivalry friendly?",
-      "link": "https://www.spectator.com.au/2026/12/can-the-popes-blessing-keep-romes-football-rivalry-friendly/",
-      "date": "Sun, 13 Dec 2026 07:40:49 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "PA ready to discuss security, stability with Eisenkot government, official says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/pa-ready-discuss-security-stability-eisenkot-government-official-says",
-      "date": "Sun, 13 Dec 2026 07:38:19 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iraqi PM and US special envoy Tom Barrack discuss regional developments",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-pm-and-us-special-envoy-tom-barrack-discuss-regional-developments",
-      "date": "Sun, 13 Dec 2026 07:24:28 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "The man who changed how the world viewed Scotland",
-      "link": "https://www.spectator.com.au/2026/12/the-man-who-changed-how-the-world-viewed-scotland/",
-      "date": "Sun, 13 Dec 2026 07:14:22 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "How Tagaytay City Oval became a shared community hub",
-      "link": "https://www.rappler.com/people/human-interest/tagaytay-city-oval-shared-community-hub/",
-      "date": "Sun, 13 Dec 2026 15:00:00 +0800"
     }
   ],
   "feeds_status": [
