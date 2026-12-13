@@ -1,15 +1,79 @@
 {
-  "generated": "2026-12-13T12:57:02.588Z",
+  "generated": "2026-12-13T15:54:34.304Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Attack on streets of Austrian capital leaves 4 injured",
+      "link": "https://www.scmp.com/news/world/europe/article/3377909/attack-streets-austrian-capital-leaves-4-injured",
+      "date": "Sun, 13 Dec 2026 15:52:11 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Statsguru: Human Development Index milestone masks widening spending gap",
+      "link": "https://www.business-standard.com/economy/news/statsguru-human-development-index-milestone-masks-widening-spending-gap-126121300822_1.html",
+      "date": "Sun, 13 Dec 2026 21:17:36 +0530"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Okrika, Egini and Udu greatness: Echoes of a hero’s journey, By Justice Iyasere",
+      "link": "https://www.premiumtimesng.com/opinion/932128-okrika-egini-and-udu-greatness-echoes-of-a-heros-journey-by-justice-iyasere.html",
+      "date": "Sun, 13 Dec 2026 15:44:34 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Indian board tells players, coaches to comment only on 'cricketing matters' after Gambhir's outburst",
+      "link": "https://www.dawn.com/news/2050975/indian-board-tells-players-coaches-to-comment-only-on-cricketing-matters-after-gambhirs-outburst",
+      "date": "Sun, 13 Dec 2026 20:41:30 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "2 Karachi cops arrested, 3 questioned over junk dealer's killing, allegedly for refusing to pay extortion",
+      "link": "https://www.dawn.com/news/2050974/2-karachi-cops-arrested-3-questioned-over-junk-dealers-killing-allegedly-for-refusing-to-pay-extortion",
+      "date": "Sun, 13 Dec 2026 20:39:33 +0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Kaine says it would be 'hard for me' to push back on defense bill without Iran assurances",
+      "link": "https://thehill.com/homenews/senate/6277274-kaine-defense-bill-iran/",
+      "date": "Sun, 13 Dec 2026 15:36:17 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Qatar hosts Hamas leaders while accusing its critics of serving foreign interests - opinion",
+      "link": "https://www.jpost.com/opinion/article-917746",
+      "date": "Sun, 13 Dec 2026 15:35:23 GMT"
+    },
+    {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "¿Quiénes eran los seis militares que cayeron asesinados en ataque en Ábrego, Norte de Santander?: 'Este crimen no quedará impune', dijo Presidente",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/quienes-eran-los-seis-militares-que-cayeron-asesinados-en-ataque-en-abrego-norte-de-santander-este-crimen-no-quedara-impune-dijo-presidente-3609009",
-      "date": "2026-12-13T07:55:37-05:00"
+      "title": "Ataques con drones dejan seis militares muertos y 52 heridos en 5 departamentos en menos de 48 horas: ellos son los cabecillas detrás del terrorismo",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025",
+      "date": "2026-12-13T10:32:37-05:00"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Who are the Palestinians? What October 7 revealed about their attitudes toward Israel - opinion",
+      "link": "https://www.jpost.com/opinion/article-917613",
+      "date": "Sun, 13 Dec 2026 15:32:15 GMT"
     },
     {
       "fuente": "Dawn",
@@ -17,311 +81,247 @@
       "tipo": "noticia",
       "title": "'ACC should exist only if it serves a purpose': Naqvi casts doubt on Asian cricket body's future",
       "link": "https://www.dawn.com/news/2050965/acc-should-exist-only-if-it-serves-a-purpose-naqvi-casts-doubt-on-asian-cricket-bodys-future",
-      "date": "Sun, 13 Dec 2026 17:54:50 +0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Reconciliation with bandits does not mean condoning wrongdoing – Governor",
-      "link": "https://www.premiumtimesng.com/news/more-news/932127-reconciliation-with-bandits-does-not-mean-condoning-wrongdoing-governor.html",
-      "date": "Sun, 13 Dec 2026 12:51:48 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
-      "link": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
-      "date": "Sun, 13 Dec 2026 12:51:08 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "How war is reshaping business, trade and the economy in Sudan",
-      "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 12:37:55 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "2027 Politics Watch: Barricades in Rivers, polling-agent shortfalls, APC’s coalition limits",
-      "link": "https://www.premiumtimesng.com/news/headlines/932123-2027-politics-watch-barricades-in-rivers-polling-agent-shortfalls-apcs-coalition-limits.html",
-      "date": "Sun, 13 Dec 2026 12:37:10 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Was the Industrial Revolution good for ordinary people? It depends",
-      "link": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
-      "date": "Sun, 13 Dec 2026 12:30:06 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
-      "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 12:25:50 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
-      "link": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 12:25:07 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China must divert water from the Tibetan Plateau to the northwest: lead scientist",
-      "link": "https://www.scmp.com/news/china/science/article/3377502/china-must-divert-water-tibetan-plateau-northwest-lead-scientist",
-      "date": "Sun, 13 Dec 2026 12:18:03 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Nigerian presidential candidate survives assassination attempt, party says",
-      "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 12:12:04 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Enugu Air: The audacity of vision and the triumph of enterprise, By Dan Nwomeh",
-      "link": "https://www.premiumtimesng.com/promoted/932060-enugu-air-the-audacity-of-vision-and-the-triumph-of-enterprise-by-dan-nwomeh.html",
-      "date": "Sun, 13 Dec 2026 12:05:26 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Death toll in Serbia explosives factory blast rises to 13",
-      "link": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
-      "date": "Sun, 13 Dec 2026 11:58:43 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria must never become a euphemism for misfortune, By Chinedu Moghalu",
-      "link": "https://www.premiumtimesng.com/opinion/932114-nigeria-must-never-become-a-euphemism-for-misfortune-by-chinedu-moghalu.html",
-      "date": "Sun, 13 Dec 2026 11:48:03 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
-      "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence",
-      "date": "2026-12-13T06:46:30-0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Phillies Acquire Hated Rival’s Castoff After Noted Competition",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/13/phillies-acquire-hated-rivals-castoff-after-noted-competition/",
-      "date": "Sun, 13 Dec 2026 06:30:00 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "From Zelensky to Modi: Prince William emerges as key diplomatic asset for Britain",
-      "link": "https://www.dawn.com/news/2050961/from-zelensky-to-modi-prince-william-emerges-as-key-diplomatic-asset-for-britain",
-      "date": "Sun, 13 Dec 2026 16:19:00 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "CM Bugti says govt aiming to strengthen education, health to restore trust among Balochistan's youth",
-      "link": "https://www.dawn.com/news/2050956/cm-bugti-says-govt-aiming-to-strengthen-education-health-to-restore-trust-among-balochistans-youth",
-      "date": "Sun, 13 Dec 2026 16:05:20 +0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
-      "link": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government",
-      "date": "Sun, 13 Dec 2026 11:04:30 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "AI Takes Another Step Toward Dystopia",
-      "link": "https://www.nationalreview.com/article/ai-takes-another-step-toward-dystopia",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Russia Is Climbing the Escalation Ladder",
-      "link": "https://www.nationalreview.com/article/russia-is-climbing-the-escalation-ladder",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "The Incredible Vanishing Moral Crusade",
-      "link": "https://www.nationalreview.com/article/the-incredible-vanishing-moral-crusade",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Notre-Dame’s New Windows Stain the Cathedral",
-      "link": "https://www.nationalreview.com/article/notre-dame-s-new-windows-stain-the-cathedral",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
-      "link": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Progressives face reckoning after string of political setbacks",
-      "link": "https://thehill.com/homenews/house/6276283-progressives-face-setbacks-ocasio-cortez-van-hollen/",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Why Democrats walked away from a bigger year-end spending deal",
-      "link": "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Blue Jays’ Jazz Chisholm Jr Raises Injury Concerns In Lockout Update",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/13/blue-jays-jazz-chisholm-jr-raises-injury-concerns-in-lockout-update/",
-      "date": "Sun, 13 Dec 2026 06:00:00 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Trump's Energy Sunset Order Is Stalling. Here's How To Fix It",
-      "link": "https://www.forbes.com/sites/jamesbroughel/2026/12/13/trumps-energy-sunset-order-is-stalling-heres-how-to-fix-it/",
-      "date": "Sun, 13 Dec 2026 06:00:00 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "At Milan roadshow, Privatisation Commission seeks interest in outsourcing of Islamabad International Airport",
-      "link": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
-      "date": "Sun, 13 Dec 2026 15:58:53 +0500"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Bacolod’s iconic blind broadcaster Joe Gabuat dies at 84",
-      "link": "https://www.rappler.com/people/obituary/bacolod-blind-broadcaster-joe-gabuat-dies/",
-      "date": "Sun, 13 Dec 2026 18:57:20 +0800"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "It Seems No Middle East Country Wants Turkey’s Russian S-400 Missiles",
-      "link": "https://www.forbes.com/sites/pauliddon/2026/12/13/it-seems-no-middle-east-country-wants-turkeys-russian-s-400-missiles/",
-      "date": "Sun, 13 Dec 2026 05:54:21 -0500"
+      "date": "Sun, 13 Dec 2026 20:31:31 +0500"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Ataque con drones acondicionados con explosivos en Ábrego, Norte de Santander, dejó seis militares muertos y otros cuatro uniformados heridos",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-acondicionados-con-explosivos-en-abrego-norte-de-santander-dejo-seis-militares-muertos-y-otros-cuatro-uniformados-heridos-3609003",
-      "date": "2026-12-13T05:46:03-05:00"
+      "title": "¿Quiénes eran los seis militares que cayeron asesinados en ataque en Ábrego, Norte de Santander?: 'Este crimen no quedará impune', dijo Presidente",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/quienes-eran-los-seis-militares-que-cayeron-asesinados-en-ataque-en-abrego-norte-de-santander-este-crimen-no-quedara-impune-dijo-presidente-3609009",
+      "date": "2026-12-13T10:21:17-05:00"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
-      "link": "https://www.business-standard.com/economy/news/india-canada-trade-deal-to-boost-exports-jobs-protect-farmers-bjp-126121300476_1.html",
-      "date": "Sun, 13 Dec 2026 15:59:44 +0530"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India-Canada CEPA may offer limited export gains; textiles to benefit: GTRI",
-      "link": "https://www.business-standard.com/economy/news/india-canada-cepa-may-offer-limited-export-gains-textiles-to-benefit-gtri-126121300456_1.html",
-      "date": "Sun, 13 Dec 2026 15:42:08 +0530"
-    },
-    {
-      "fuente": "Latinoamérica21",
+      "fuente": "El Tiempo",
       "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Con uniformes pixelados del Ejército y falsos retenes, ‘los Sprinter’ sembraban el terror entre Cauca y Nariño",
+      "link": "https://www.eltiempo.com/colombia/cali/con-uniformes-pixelados-del-ejercito-y-falsos-retenes-los-sprinter-sembraban-el-terror-entre-cauca-y-narino-3609030",
+      "date": "2026-12-13T10:14:56-05:00"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "¿Hay religiones más democráticas que otras?",
-      "link": "https://latinoamerica21.com/es/hay-religiones-mas-democraticas-que-otras/",
-      "date": "Sun, 13 Dec 2026 10:00:00 +0000"
+      "title": "Pelosi reveals she kept Trump's torn State of the Union speech",
+      "link": "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/",
+      "date": "Sun, 13 Dec 2026 15:13:00 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 15:12:09 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Cinco militares heridos deja nuevo ataque del Eln con drones explosivos en Santa Rosa del Sur en el departamento de Bolívar",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/cinco-militares-heridos-deja-nuevo-ataque-con-drones-del-eln-con-explosivos-en-santa-rosa-del-sur-en-el-departamento-de-bolivar-3609015",
+      "date": "2026-12-13T10:12:09-05:00"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Changing the rules of the game: leading equal opportunity together",
+      "link": "https://www.jpost.com/opinion/article-918034",
+      "date": "Sun, 13 Dec 2026 15:09:31 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Anti-Semitic banners and shouts of ‘Mussolini’ mar Lazio vs Roma derby",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 15:06:06 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Man City’s appeal over breaches of financial rules to begin on Monday",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 15:05:12 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Trade and trade-offs: Australia’s EU dilemma",
+      "link": "https://www.spectator.com.au/2026/12/trade-and-trade-offs-australias-eu-dilemma/",
+      "date": "Sun, 13 Dec 2026 15:00:24 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Chinese orbital weapons test increases the possibility of a space war",
+      "link": "https://thehill.com/opinion/national-security/6275469-china-space-weapon-test/",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Ariana Grande Breaks Her Historic Tie With Justin Bieber And Rihanna",
+      "link": "https://www.forbes.com/sites/hughmcintyre/2026/12/13/ariana-grande-breaks-her-historic-tie-with-justin-bieber-and-rihanna/",
+      "date": "Sun, 13 Dec 2026 10:00:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "It’s Warsh’s Turn To Carry The Burden Of Milton Friedman’s Monetarism",
+      "link": "https://www.forbes.com/sites/johntamny/2026/12/13/its-kevin-warshs-turn-to-carry-the-heavy-burden-of-milton-friedman/",
+      "date": "Sun, 13 Dec 2026 10:00:00 -0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "2 CTD constables martyred by armed assailants in KP's Shangla",
+      "link": "https://www.dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla",
+      "date": "Sun, 13 Dec 2026 19:58:23 +0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties",
+      "link": "https://www.al-monitor.com/originals/2026/12/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-reset-ties",
+      "date": "2026-12-13T09:46:30-0500"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India, Canada agree on annual summits, sign pacts for CEPA implementation",
+      "link": "https://www.business-standard.com/economy/news/india-canada-agree-on-annual-summits-sign-pacts-for-cepa-implementation-126121300752_1.html",
+      "date": "Sun, 13 Dec 2026 20:15:00 +0530"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "A phobia toward common sense",
+      "link": "https://www.spectator.com.au/2026/12/a-phobia-toward-common-sense/",
+      "date": "Sun, 13 Dec 2026 14:43:31 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Judge Block’s Trump’s Planned Closure Of D.C. Golf Course",
+      "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/13/judge-blocks-trumps-planned-closure-of-dc-golf-course/",
+      "date": "Sun, 13 Dec 2026 09:41:26 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 14:41:10 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "10 restaurants in Hong Kong’s Chai Wan prosecuted amid rat hepatitis E fears",
+      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3377907/10-restaurants-hong-kongs-chai-wan-prosecuted-amid-rat-hepatitis-e-fears",
+      "date": "Sun, 13 Dec 2026 14:38:22 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+      "link": "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
+      "date": "Sun, 13 Dec 2026 20:03:09 +0530"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Human suffering is not a weapon': Israel's new foreign minsiter wants a reset",
+      "link": "https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684",
+      "date": "Sun, 13 Dec 2026 14:30:05 +0000"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "[Inside the Newsroom] When Sara Duterte faced the impeachment court",
-      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-sara-duterte-impeachment-court/",
-      "date": "Sun, 13 Dec 2026 18:00:00 +0800"
+      "title": "In remembering Basti Roque, loved ones speak of his brilliance, genuine care",
+      "link": "https://www.rappler.com/people/obituary/remembering-nico-sebastian-roque-alleged-hazing-victim/",
+      "date": "Sun, 13 Dec 2026 22:25:00 +0800"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "US rallies honour Chinese chef killed in NYC subway attack",
-      "link": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
-      "date": "Sun, 13 Dec 2026 09:26:21 +0000"
+      "title": "NNPC secures NERC licence for 500MW Abuja power plant",
+      "link": "https://www.premiumtimesng.com/business/business-news/932150-nnpc-secures-nerc-licence-for-500mw-abuja-power-plant.html",
+      "date": "Sun, 13 Dec 2026 14:21:10 +0000"
     },
     {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
-      "link": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
-      "date": "Sun, 13 Dec 2026 09:19:32 GMT"
+      "title": "Gas Prices Are Falling, But Your Electric Bill Is Going Up",
+      "link": "https://www.forbes.com/sites/rrapier/2026/12/13/gas-prices-are-falling-but-your-electric-bill-is-going-up/",
+      "date": "Sun, 13 Dec 2026 09:18:33 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Local resolution honoring Haley Stevens taken off agenda after public outcry",
+      "link": "https://thehill.com/homenews/house/6277223-ferndale-removes-stevens-resolution/",
+      "date": "Sun, 13 Dec 2026 14:15:39 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Despite Israeli settler attacks, Palestinian Christians refuse to be driven from their homeland",
-      "link": "https://www.middleeasteye.net/opinion/israeli-settler-attacks-palestinian-christians-taybeh-homeland",
-      "date": "Sun, 13 Dec 2026 09:17:53 +0000"
+      "title": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift",
+      "link": "https://www.middleeasteye.net/news/macron-secretly-met-uaes-lana-nusseibeh-frances-support-un-bid-sparks-diplomatic-rift",
+      "date": "Sun, 13 Dec 2026 14:08:42 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Spinner Rocchiccioli's Test summer ends in injury heartbreak",
-      "link": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548",
-      "date": "Sun, 13 Dec 2026 09:11:48 +0000"
+      "title": "‘Our Jollof is best, but Nigerians beat us in filmmaking’ — Ghanaian president, Mahama",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932146-our-jollof-is-best-but-nigerians-beat-us-in-filmmaking-ghanaian-president-mahama.html",
+      "date": "Sun, 13 Dec 2026 14:06:21 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "How will China’s navy balance Sichuan’s role as drone carrier and amphibious landing ship?",
+      "link": "https://www.scmp.com/news/china/military/article/3377885/how-will-chinas-navy-balance-sichuans-role-drone-carrier-and-amphibious-landing-ship",
+      "date": "Sun, 13 Dec 2026 14:00:06 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Raffle ticket deterrence",
+      "link": "https://www.spectator.com.au/2026/12/raffle-ticket-deterrence/",
+      "date": "Sun, 13 Dec 2026 14:00:01 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Dangote, BUA, others flout Electoral Act with billions in donations to Kano governor",
+      "link": "https://www.premiumtimesng.com/news/headlines/932144-dangote-bua-others-flout-electoral-act-with-billions-in-donations-to-kano-governor.html",
+      "date": "Sun, 13 Dec 2026 13:53:07 +0000"
     }
   ],
   "feeds_status": [
