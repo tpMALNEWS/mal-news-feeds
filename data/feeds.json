@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T07:42:29.678Z",
+  "generated": "2026-12-13T10:17:47.598Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
@@ -7,9 +7,289 @@
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Americans show solidarity with Muslims as Milwaukee mosque shooting, rising threats compound fears",
-      "link": "https://www.dawn.com/news/2050938/americans-show-solidarity-with-muslims-as-milwaukee-mosque-shooting-rising-threats-compound-fears",
-      "date": "Sun, 13 Dec 2026 12:38:44 +0500"
+      "title": "Prince William, new asset for UK diplomacy",
+      "link": "https://www.dawn.com/news/2050961/prince-william-new-asset-for-uk-diplomacy",
+      "date": "Sun, 13 Dec 2026 15:12:02 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+      "link": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
+      "date": "Sun, 13 Dec 2026 10:02:17 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Karachi's National Stadium to be 'more beautiful' than Lahore's Gaddafi after upgrade: PCB chief",
+      "link": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief",
+      "date": "Sun, 13 Dec 2026 15:01:24 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China single mums hire ‘shared dads’ for male role models, sparking fatherhood debate",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377863/china-single-mums-hire-shared-dads-male-role-models-sparking-fatherhood-debate",
+      "date": "Sun, 13 Dec 2026 10:00:10 +0000"
+    },
+    {
+      "fuente": "Latinoamérica21",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "¿Hay religiones más democráticas que otras?",
+      "link": "https://latinoamerica21.com/es/hay-religiones-mas-democraticas-que-otras/",
+      "date": "Sun, 13 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[Inside the Newsroom] When Sara Duterte faced the impeachment court",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-sara-duterte-impeachment-court/",
+      "date": "Sun, 13 Dec 2026 18:00:00 +0800"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Serbia seeks cause of blasts at explosives plant, residents sift rubble",
+      "link": "https://www.dawn.com/news/2050960/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble",
+      "date": "Sun, 13 Dec 2026 14:58:37 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Escaped tiger captured in India's Tamil Nadu following over week-long frantic search",
+      "link": "https://www.dawn.com/news/2050958/escaped-tiger-captured-in-indias-tamil-nadu-following-over-week-long-frantic-search",
+      "date": "Sun, 13 Dec 2026 14:43:58 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "REPORTER’S DIARY: Hurdles, surprises, lessons of COP31 travels",
+      "link": "https://www.premiumtimesng.com/news/top-news/932062-reporters-diary-hurdles-surprises-lessons-of-cop31-travels.html",
+      "date": "Sun, 13 Dec 2026 09:39:02 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 09:33:25 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Fountain Crisis: Church land sold for ₦420m, ₦300m remains in fixed deposit — Jimmy Odukoya",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932073-fountain-crisis-church-land-sold-for-%e2%82%a6420m-%e2%82%a6300m-remains-in-fixed-deposit-jimmy-odukoya.html",
+      "date": "Sun, 13 Dec 2026 09:33:12 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "US rallies honour Chinese chef killed in NYC subway attack",
+      "link": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
+      "date": "Sun, 13 Dec 2026 09:26:21 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
+      "link": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 09:25:52 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Photos: Drought and war leave Darfur struggling for survival",
+      "link": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 09:22:37 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
+      "link": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
+      "date": "Sun, 13 Dec 2026 09:19:32 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "NPFL: Enyimba, Rangers set for explosive derby; Aba giants battle slide",
+      "link": "https://www.premiumtimesng.com/news/top-news/932061-npfl-enyimba-rangers-set-for-explosive-derby-aba-giants-battle-slide.html",
+      "date": "Sun, 13 Dec 2026 09:18:20 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Despite Israeli settler attacks, Palestinian Christians refuse to be driven from their homeland",
+      "link": "https://www.middleeasteye.net/opinion/israeli-settler-attacks-palestinian-christians-taybeh-homeland",
+      "date": "Sun, 13 Dec 2026 09:17:53 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Teen female driver targeting Formula 1 history",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
+      "date": "Sun, 13 Dec 2026 09:14:02 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
+      "date": "Sun, 13 Dec 2026 09:13:57 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Spinner Rocchiccioli's Test summer ends in injury heartbreak",
+      "link": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548",
+      "date": "Sun, 13 Dec 2026 09:11:48 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Alcaldía de Ipiales, Nariño, ofrece $10 millones de recompensa por responsables de atentado contra CAI del barrio Centenario",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/alcaldia-de-ipiales-narino-ofrece-10-millones-de-recompensa-por-responsables-de-atentado-contra-cai-del-barrio-centenario-3609001",
+      "date": "2026-12-13T04:04:11-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Quick hits: Carey's exploding bat and Cummins's 150",
+      "link": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-quick-hits/107494200",
+      "date": "Sun, 13 Dec 2026 09:02:04 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "AI in Healthcare Needs Proper Regulation",
+      "link": "https://astanatimes.com/2026/12/ai-in-healthcare-needs-proper-regulation/",
+      "date": "2026-12-13T08:58:34Z"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
+      "link": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
+      "date": "Sun, 13 Dec 2026 08:55:15 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Gadi Eisenkot is the antithesis of Benjamin Netanyahu",
+      "link": "https://www.spectator.com.au/2026/12/gadi-eisenkot-is-the-antithesis-of-benjamin-netanyahu/",
+      "date": "Sun, 13 Dec 2026 08:46:51 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire",
+      "date": "Sun, 13 Dec 2026 21:45:54 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Non-practising osteopath Charles Rodrigues, of New Plymouth, found to have committed professional misconduct",
+      "link": "https://www.rnz.co.nz/news/community/3189888/non-practising-osteopath-charles-rodrigues-of-new-plymouth-found-to-have-committed-professional-misconduct",
+      "date": "Sun, 13 Dec 2026 21:44:39 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "A Hong Kong university degree should not depend on future conduct",
+      "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct",
+      "date": "Sun, 13 Dec 2026 08:30:08 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Reportan ataques simultáneos contra dos instalaciones militares en el sur de Bolívar: se escucharon detonaciones y disparos",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-ataques-simultaneos-contra-dos-instalaciones-militares-en-el-sur-de-bolivar-se-escucharon-detonaciones-y-disparos-3609000",
+      "date": "2026-12-13T03:29:42-05:00"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iran’s January massacre must never be erased from the nation’s memory - opinion",
+      "link": "https://www.jpost.com/opinion/article-917751",
+      "date": "Sun, 13 Dec 2026 08:27:24 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "NUJ demands justice for journalist stabbed in Abuja",
+      "link": "https://www.premiumtimesng.com/regional/north-central/932056-nuj-demands-justice-for-journalist-stabbed-in-abuja.html",
+      "date": "Sun, 13 Dec 2026 08:20:22 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Morning recap",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-180",
+      "date": "Sun, 13 Dec 2026 07:59:24 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Three people found dead after house fire in Hamilton",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
+      "date": "Sun, 13 Dec 2026 20:48:40 +1300"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India secures Canada FDI commitment significantly above EFTA's $100 billion",
+      "link": "https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html",
+      "date": "Sun, 13 Dec 2026 13:16:46 +0530"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "PAWS files animal cruelty complaint against Malabon priest over Easter dove ritual",
+      "link": "https://www.rappler.com/philippines/paws-animal-cruelty-complaint-malabon-priest-easter-dove-ritual/",
+      "date": "Sun, 13 Dec 2026 15:42:30 +0800"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Can the Pope’s blessing keep Rome’s football rivalry friendly?",
+      "link": "https://www.spectator.com.au/2026/12/can-the-popes-blessing-keep-romes-football-rivalry-friendly/",
+      "date": "Sun, 13 Dec 2026 07:40:49 +0000"
     },
     {
       "fuente": "Middle East Eye",
@@ -28,68 +308,12 @@
       "date": "Sun, 13 Dec 2026 07:24:28 +0000"
     },
     {
-      "fuente": "RNZ",
+      "fuente": "The Spectator Australia",
       "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire",
-      "date": "Sun, 13 Dec 2026 20:24:14 +1300"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems",
-      "link": "https://www.scmp.com/news/china/military/article/3377880/burkina-faso-expands-chinese-made-arsenal-rocket-and-air-defence-systems",
-      "date": "Sun, 13 Dec 2026 07:19:32 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Afrinvest predicts single-digit inflation by 2028",
-      "link": "https://www.premiumtimesng.com/business/business-news/932051-afrinvest-predicts-single-digit-inflation-by-2028.html",
-      "date": "Sun, 13 Dec 2026 07:18:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Palestinian injured in Israeli gunfire in Gaza succumbs",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-israeli-gunfire-gaza-succumbs",
-      "date": "Sun, 13 Dec 2026 07:12:18 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Paul Chan vows budget funding for 5-year plan as consultation opens",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377879/paul-chan-vows-budget-funding-5-year-plan-consultation-opens",
-      "date": "Sun, 13 Dec 2026 07:04:37 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Mitchell Marsh retires from IPL, confirms move to PSL",
-      "link": "https://www.dawn.com/news/2050944/mitchell-marsh-retires-from-ipl-confirms-move-to-psl",
-      "date": "Sun, 13 Dec 2026 12:01:33 +0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-palestinian-gaza-eight-detained-west-bank",
-      "date": "Sun, 13 Dec 2026 07:01:20 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Central Asian, African firms look to Hong Kong for modular building know-how",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3377873/central-asian-african-firms-look-hong-kong-modular-building-know-how",
-      "date": "Sun, 13 Dec 2026 07:00:07 +0000"
+      "tipo": "opinion",
+      "title": "The man who changed how the world viewed Scotland",
+      "link": "https://www.spectator.com.au/2026/12/the-man-who-changed-how-the-world-viewed-scotland/",
+      "date": "Sun, 13 Dec 2026 07:14:22 +0000"
     },
     {
       "fuente": "Rappler",
@@ -98,230 +322,6 @@
       "title": "How Tagaytay City Oval became a shared community hub",
       "link": "https://www.rappler.com/people/human-interest/tagaytay-city-oval-shared-community-hub/",
       "date": "Sun, 13 Dec 2026 15:00:00 +0800"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Escaped tiger captured in India after eight-day search",
-      "link": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 06:59:45 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv",
-      "link": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
-      "date": "Sun, 13 Dec 2026 06:57:15 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "West Indies women beat Pakistan by three wickets to clinch T20I series 2-1",
-      "link": "https://www.dawn.com/news/2050946/west-indies-women-beat-pakistan-by-three-wickets-to-clinch-t20i-series-2-1",
-      "date": "Sun, 13 Dec 2026 11:50:49 +0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Marseille Coach Genesio hails Super Eagles’ Nnadi as Ligue 1 best midfielder",
-      "link": "https://www.premiumtimesng.com/sports/football/932046-marseille-coach-genesio-hails-super-eagles-nnadi-as-ligue-1-best-midfielder.html",
-      "date": "Sun, 13 Dec 2026 06:38:15 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "US Senator displays bomb casing decorated for Christmas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 06:34:03 +0000"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "Edgardo Lander y el tecnoautoritarismo",
-      "link": "https://confidencial.digital/opinion/edgardo-lander-y-el-tecnoautoritarismo/",
-      "date": "Sun, 13 Dec 2026 06:30:00 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Baguio’s Iñigo Anton makes history, wins Formula 4 championship in Malaysia",
-      "link": "https://www.rappler.com/people/athletes/inigo-anton-history-formula-4-championship-malaysia-2026/",
-      "date": "Sun, 13 Dec 2026 14:28:48 +0800"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "What the Houthis really want",
-      "link": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 06:28:21 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Three people found dead after house fire in Hamilton",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
-      "date": "Sun, 13 Dec 2026 19:25:39 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-      "date": "Sun, 13 Dec 2026 06:25:30 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Asked To Remove His Pride Pin, Kevin Aymoz Kept It On And Won Bronze In China",
-      "link": "https://www.forbes.com/sites/carolineprice/2026/12/13/asked-to-remove-his-pride-pin-kevin-aymoz-kept-it-on-and-won-bronze-in-china/",
-      "date": "Sun, 13 Dec 2026 01:17:49 -0500"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "LIVESTREAM: Bicam deliberations on 2027 budget — Day 2",
-      "link": "https://www.rappler.com/philippines/bicameral-conference-committee-deliberations-2027-budget-livestream-december-13-2026/",
-      "date": "Sun, 13 Dec 2026 14:15:47 +0800"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Dr Richard Montgomery to replace Jane Marriott as British envoy to Pakistan",
-      "link": "https://www.dawn.com/news/2050939/dr-richard-montgomery-to-replace-jane-marriott-as-british-envoy-to-pakistan",
-      "date": "Sun, 13 Dec 2026 11:10:58 +0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3189127/bike-rider-dies-after-crash-at-manfeild-stadium-in-manawatu",
-      "date": "Sun, 13 Dec 2026 19:06:05 +1300"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Defensoría del Pueblo suspende labores humanitarias en el Catatumbo por hechos que comprometen la seguridad de sus equipos en Norte de Santander",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/defensoria-del-pueblo-suspende-labores-humanitarias-en-el-catatumbo-por-hechos-que-comprometen-la-seguridad-de-sus-equipos-en-norte-de-santander-3608999",
-      "date": "2026-12-13T01:02:45-05:00"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US court nixes Trump’s plan to turn Washington park into elite golf course",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377875/us-court-nixes-trumps-plan-turn-washington-park-elite-golf-course",
-      "date": "Sun, 13 Dec 2026 06:02:15 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "[Tech Thoughts] Ambiguity, contradictions as Dario Amodei made Time’s Person of the Year",
-      "link": "https://www.rappler.com/technology/features/tech-thoughts-anthropic-dario-amodei-time-person-year-2026/",
-      "date": "Sun, 13 Dec 2026 14:00:00 +0800"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Police unaware of fatal attack on Atiku’s entourage – Official",
-      "link": "https://www.premiumtimesng.com/news/headlines/932044-police-unaware-of-fatal-attack-on-atikus-entourage-official.html",
-      "date": "Sun, 13 Dec 2026 05:55:59 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Sultan tests the waters: Turkey's Ottoman ambitions are returning to Lebanon, and beyond - opinion",
-      "link": "https://www.jpost.com/opinion/article-917735",
-      "date": "Sun, 13 Dec 2026 05:45:49 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Diego Lopes Knocked Out Charles Oliveira, And He's Already Been Called Out By A Former BMF Champ",
-      "link": "https://www.forbes.com/sites/brianmazique/2026/12/13/diego-lopes-knocked-out-charles-oliveira-and-hes-already-been-called-out-by-a-former-bmf-champ/",
-      "date": "Sun, 13 Dec 2026 00:38:42 -0500"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI",
-      "link": "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html",
-      "date": "Sun, 13 Dec 2026 11:06:32 +0530"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "NFL Week 14 Monday Night Football Best Player Props—Jaguars Vs. Steelers",
-      "link": "https://www.forbes.com/sites/joshshepardson/2026/12/13/nfl-week-14-monday-night-football-best-player-props-jaguars-vs-steelers/",
-      "date": "Sun, 13 Dec 2026 00:33:57 -0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Too hot, too damp, too cold - summer's 'triple burden' afflicting low-income households",
-      "link": "https://www.rnz.co.nz/news/environment/3189388/too-hot-too-damp-too-cold-summer-s-triple-burden-afflicting-low-income-households",
-      "date": "Sun, 13 Dec 2026 18:30:32 +1300"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Edo REC honoured, urges active participation in 2027 elections",
-      "link": "https://www.premiumtimesng.com/regional/south-south-regional/932038-edo-rec-honoured-urges-active-participation-in-2027-elections.html",
-      "date": "Sun, 13 Dec 2026 05:29:19 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India, Canada build frameworks to speed up CEPA rollout in 2027: MEA",
-      "link": "https://www.business-standard.com/economy/news/india-canada-build-frameworks-to-speed-up-cepa-rollout-in-2027-mea-126121300182_1.html",
-      "date": "Sun, 13 Dec 2026 10:42:21 +0530"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "COP31 Did Not Fail. It Showed The World As It Is.",
-      "link": "https://www.forbes.com/sites/scottmontgomery/2026/12/12/cop31-did-not-fail-it-showed-the-world-as-it-is/",
-      "date": "Sat, 12 Dec 2026 23:51:11 -0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'We belong': Australia's youngest MP promises to be a voice for youth",
-      "link": "https://www.abc.net.au/news/2026-12-13/maryam-nasim-broadmeadows-youngest-mp-elected-in-australia/107493900",
-      "date": "Sun, 13 Dec 2026 04:34:02 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Escaped tiger from Indian zoo caught after massive search",
-      "link": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
-      "date": "Sun, 13 Dec 2026 04:30:37 +0000"
     }
   ],
   "feeds_status": [
