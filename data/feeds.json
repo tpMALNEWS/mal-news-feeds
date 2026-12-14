@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-14T10:44:53.450Z",
+  "generated": "2026-12-14T13:35:45.848Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
       "tipo": "noticia",
-      "title": "Central bank keeps policy rate unchanged at 12pc",
-      "link": "https://www.dawn.com/news/2051174/central-bank-keeps-policy-rate-unchanged-at-12pc",
-      "date": "Mon, 14 Dec 2026 15:42:17 +0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "'Like an obsession': Sanctioned ICC judge says US campaign cost her ICJ seat",
-      "link": "https://www.middleeasteye.net/news/obsession-sanctioned-icc-judge-says-us-campaign-cost-her-icj-seat",
-      "date": "Mon, 14 Dec 2026 10:41:43 +0000"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kyrgyzstan and Spain Revive Cultural Ties Through the Legacy of Chingiz Aitmatov",
-      "link": "https://timesca.com/kyrgyzstan-and-spain-revive-cultural-ties-through-the-legacy-of-chingiz-aitmatov/",
-      "date": "Mon, 14 Dec 2026 10:41:27 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Somalia: Somalia Launches National Strategy to Promote Clean Cooking Energy",
-      "link": "https://allafrica.com/stories/202612140298.html",
-      "date": "Mon, 14 Dec 2026 10:41:04 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen",
-      "link": "https://allafrica.com/stories/202612140297.html",
-      "date": "Mon, 14 Dec 2026 10:40:51 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Kenya: UN Reviews Kenya's Counter-Terrorism Capacity in Week-Long Assessment",
-      "link": "https://allafrica.com/stories/202612140294.html",
-      "date": "Mon, 14 Dec 2026 10:40:07 GMT"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "PM Shehbaz addresses apex committee meeting in Peshawar",
-      "link": "https://www.dawn.com/news/2051170/pm-shehbaz-addresses-apex-committee-meeting-in-peshawar",
-      "date": "Mon, 14 Dec 2026 15:37:05 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Tiger’s escape in India after fatal attacks exposes wildlife conservation-human clash",
-      "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378025/tigers-escape-india-after-fatal-attacks-exposes-wildlife-conservation-human-clash",
-      "date": "Mon, 14 Dec 2026 10:35:27 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Retail inflation rises to 6.17% in November as food inflation hits 9.04%",
-      "link": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
-      "date": "Mon, 14 Dec 2026 16:03:52 +0530"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "'It's not possible without them': Nightmare of Afghanistan with no women doctors looms",
-      "link": "https://www.dawn.com/news/2051169/its-not-possible-without-them-nightmare-of-afghanistan-with-no-women-doctors-looms",
-      "date": "Mon, 14 Dec 2026 15:33:36 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "PPP to challenge non-party-based Punjab LG elections in court, rules out alliance with PML-N, PTI",
-      "link": "https://www.dawn.com/news/2051164/ppp-to-challenge-non-party-based-punjab-lg-elections-in-court-rules-out-alliance-with-pml-n-pti",
-      "date": "Mon, 14 Dec 2026 15:28:57 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Xi Jinping gets red-carpet welcome in Miami while other G20 leaders make low-key arrivals",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377983/xi-jinping-gets-red-carpet-welcome-miami-while-other-g20-leaders-make-low-key-arrivals",
-      "date": "Mon, 14 Dec 2026 10:26:31 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Elena Rybakina Named World Tennis Champion for 2026 Season",
-      "link": "https://astanatimes.com/2026/12/elena-rybakina-named-world-tennis-champion-for-2026-season/",
-      "date": "2026-12-14T10:21:55Z"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India's November merchandise trade deficit widens to $49.63 billion",
-      "link": "https://www.business-standard.com/economy/news/india-s-november-merchandise-trade-deficit-widens-to-49-63-billion-126121400757_1.html",
-      "date": "Mon, 14 Dec 2026 15:49:52 +0530"
+      "title": "Kremlin Awaits U.S. Response to Proposal for Joint Ukraine Reconstruction Fund",
+      "link": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
+      "date": "Mon, 14 Dec 2026 13:30:15 GMT"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "6 reasons your electricity bill could stay high in 2027",
-      "link": "https://www.rappler.com/business/high-electricity-bill-2027/",
-      "date": "Mon, 14 Dec 2026 18:17:09 +0800"
+      "title": "Top 3 Duterte ICC trial moments: December 7 to 10, 2026",
+      "link": "https://www.rappler.com/philippines/top-moments-duterte-icc-trial-december-7-10-2026/",
+      "date": "Mon, 14 Dec 2026 21:29:57 +0800"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "2027: Journalist emerges NDC’s South-east campaign spokesperson",
-      "link": "https://www.premiumtimesng.com/regional/ssouth-east/932352-2027-journalist-emerges-ndcs-south-east-campaign-spokesperson.html",
-      "date": "Mon, 14 Dec 2026 10:15:37 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Breaking: Ferrari F1 boss Fred Vasseur quits with immediate effect",
-      "link": "https://www.abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346",
-      "date": "Mon, 14 Dec 2026 10:13:55 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Sterling Bank positions OmniX for live-quote corporate treasury trading and instant settlement",
-      "link": "https://www.premiumtimesng.com/promoted/932348-sterling-bank-positions-omnix-for-live-quote-corporate-treasury-trading-and-instant-settlement.html",
-      "date": "Mon, 14 Dec 2026 10:08:29 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Africa: The Inspector-General of Intelligence's Fight for Survival, and Our Fight Against Secrecy",
-      "link": "https://allafrica.com/stories/202612140264.html",
-      "date": "Mon, 14 Dec 2026 10:07:56 GMT"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Basti Roque’s frat batchmates declined to undergo physical exam — police",
-      "link": "https://www.rappler.com/people/crimes/nico-sebastian-roque-fraternity-batchmates-decline-physical-exam/",
-      "date": "Mon, 14 Dec 2026 18:05:19 +0800"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Firefighters responding to large forest fire in North Canterbury",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3211030/firefighters-responding-to-large-forest-fire-in-north-canterbury",
-      "date": "Mon, 14 Dec 2026 23:04:54 +1300"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Merriam-Webster declares 'agency' word of the year",
+      "link": "https://thehill.com/blogs/in-the-know/6278147-merriam-webster-agency-word-of-year-2026/",
+      "date": "Mon, 14 Dec 2026 13:23:33 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Jacky Liang’s son attends New York subway vigil in weekend of global protest",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378011/jacky-liangs-son-attends-new-york-subway-vigil-weekend-global-protest",
-      "date": "Mon, 14 Dec 2026 10:00:13 +0000"
+      "title": "EU sanctions Iran cyber unit over France fridge sabotage",
+      "link": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
+      "date": "Mon, 14 Dec 2026 13:22:11 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears",
-      "link": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears",
-      "date": "Mon, 14 Dec 2026 10:00:10 +0000"
+      "title": "China signals stronger support for stock market through ‘national team’ of buyers",
+      "link": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers",
+      "date": "Mon, 14 Dec 2026 13:20:24 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Why The Proposed Film And TV Tax Credit Excludes Content Creators",
-      "link": "https://www.forbes.com/sites/legalentertainment/2026/12/14/why-the-film-and-tv-tax-credit-proposal-excludes-content-creators/",
-      "date": "Mon, 14 Dec 2026 05:00:00 -0500"
+      "title": "2 polio workers shot dead in KP’s Bajaur as district’s vaccination drive comes under attack again",
+      "link": "https://www.dawn.com/news/2051172/2-polio-workers-shot-dead-in-kps-bajaur-as-districts-vaccination-drive-comes-under-attack-again",
+      "date": "Mon, 14 Dec 2026 18:15:28 +0500"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "[Rappler’s Best] Follow the money",
-      "link": "https://www.rappler.com/voices/newsletters/best-senate-house-representatives-bicameral-meetings-national-budget-shadow-pork-2027/",
-      "date": "Mon, 14 Dec 2026 18:00:00 +0800"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UK accuses Russia of cyberattack on energy sector this summer",
-      "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 09:54:45 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-      "link": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 09:53:22 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-      "link": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 09:46:51 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure",
-      "link": "https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214",
-      "date": "Mon, 14 Dec 2026 09:46:07 +0000"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump says he may veto any defense spending bill with Iran restrictions",
+      "link": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
+      "date": "Mon, 14 Dec 2026 13:14:29 +0000"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Gobernador del Cauca pidió fortalecer la inteligencia para anticipar hechos de violencia tras atentado en la vía Panamericana",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-del-cauca-pidio-fortalecer-la-inteligencia-para-anticipar-hechos-de-violencia-tras-atentado-en-la-via-panamericana-3609116",
-      "date": "2026-12-14T04:46:02-05:00"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
-      "link": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517",
-      "date": "Mon, 14 Dec 2026 09:45:27 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "China, Japan and South Korea bring competing interests to G20",
-      "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 09:41:33 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "TEP as Game Changer: Model delivers excellence in the downstream sector, By Adeyemi Adegbola",
-      "link": "https://www.premiumtimesng.com/promoted/932341-tep-as-game-changer-model-delivers-excellence-in-the-downstream-sector-by-adeyemi-adegbola.html",
-      "date": "Mon, 14 Dec 2026 09:39:44 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Fernandez celebrates as Rangers end three-year trophy wait with League Cup win",
-      "link": "https://www.premiumtimesng.com/sports/football/932337-fernandez-celebrates-as-rangers-end-three-year-trophy-wait-with-league-cup-win.html",
-      "date": "Mon, 14 Dec 2026 09:34:14 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Vietnam Confirms Approval Of $920 Million Trump Tower Ahead Of U.S. Trade Deal Signing",
-      "link": "https://www.forbes.com/sites/siladityaray/2026/12/14/vietnam-confirms-approval-of-920-million-trump-tower-ahead-of-us-trade-deal-signing/",
-      "date": "Mon, 14 Dec 2026 04:31:50 -0500"
-    },
-    {
-      "fuente": "lavoce.info",
-      "region": "Italia",
-      "tipo": "opinion",
-      "title": "Trump e Warsh: la luna di miele è finita, l’inflazione no",
-      "link": "https://lavoce.info/archives/116685/trump-e-warsh-la-luna-di-miele-e-finita-linflazione-no/",
-      "date": "Mon, 14 Dec 2026 09:30:35 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Nurses and midwives rally as pay negotiations continue with NT government",
-      "link": "https://www.abc.net.au/news/2026-12-14/nurse-midwife-health-union-rally-nt-government-pay-negotiations/107498800",
-      "date": "Mon, 14 Dec 2026 09:28:17 +0000"
+      "title": "Presidente Abelardo De La Espriella se pronunció sobre masacre en Padilla, Cauca, que deja al menos 13 personas muertas: 'Llegaron en dos camionetas'",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/presidente-abelardo-de-la-espriella-se-pronuncio-sobre-masacre-en-padilla-cauca-que-deja-al-menos-13-personas-muertas-llegaron-en-dos-camionetas-3609140",
+      "date": "2026-12-14T08:14:12-05:00"
     },
     {
       "fuente": "Astana Times",
       "region": "Asia central",
       "tipo": "noticia",
-      "title": "Kazakhstan Signs $50 Million Venture Fund Deal, Expands Tech Cooperation With US Companies",
-      "link": "https://astanatimes.com/2026/12/kazakhstan-signs-50-million-venture-fund-deal-expands-tech-cooperation-with-us-companies/",
-      "date": "2026-12-14T09:21:27Z"
+      "title": "Azerbaijan Seeks Stronger Position in Global Tech Landscape at GITEX Global 2026",
+      "link": "https://astanatimes.com/2026/12/azerbaijan-seeks-stronger-position-in-global-tech-landscape-at-gitex-global-2026/",
+      "date": "2026-12-14T13:06:54Z"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Israel's new government launches inquiry into Oct 7 security lapses",
+      "link": "https://www.dawn.com/news/2051192/israels-new-government-launches-inquiry-into-oct-7-security-lapses",
+      "date": "Mon, 14 Dec 2026 18:06:15 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "PROFILE: Jigawa governor presents staff of office to Emir of Gumel",
+      "link": "https://www.premiumtimesng.com/regional/nwest/932367-profile-jigawa-governor-presents-staff-of-office-to-emir-of-gumel.html",
+      "date": "Mon, 14 Dec 2026 13:03:25 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Global Oil Surplus to Narrow by 34% in 2027, IEA Report Shows",
+      "link": "https://astanatimes.com/2026/12/global-oil-surplus-to-narrow-by-34-in-2027-iea-report-shows/",
+      "date": "2026-12-14T13:02:31Z"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
+      "link": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
+      "date": "Mon, 14 Dec 2026 13:00:08 +0000"
+    },
+    {
+      "fuente": "The Narwhal",
+      "region": "Canadá",
+      "tipo": "noticia",
+      "title": "Two opposition bills could make solar power systems accessible to Ontarians",
+      "link": "https://thenarwhal.ca/ontario-plug-in-solar-panels/?utm_source=rss",
+      "date": "Mon, 14 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "A worthy legacy for Sen. Chuck Schumer",
+      "link": "https://thehill.com/opinion/energy-environment/6275705-schumer-retirement-legacy/",
+      "date": "Mon, 14 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "LOOK BACK: Incumbent senators who also sat in Corona trial all convicted him",
+      "link": "https://www.rappler.com/philippines/look-back-sara-duterte-trial-senator-judges-voted-convict-corona/",
+      "date": "Mon, 14 Dec 2026 21:00:00 +0800"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Abiodun says oil discovery, deep seaport would trigger economic boom in Ogun East",
+      "link": "https://www.premiumtimesng.com/promoted/932376-abiodun-says-oil-discovery-deep-seaport-would-trigger-economic-boom-in-ogun-east.html",
+      "date": "Mon, 14 Dec 2026 12:56:47 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Tinubu constitutes governing boards of Nigerian Council for Social Work, Women Development Centre",
+      "link": "https://www.premiumtimesng.com/news/more-news/932374-tinubu-constitutes-governing-boards-of-nigerian-council-for-social-work-women-development-centre.html",
+      "date": "Mon, 14 Dec 2026 12:53:48 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India's gem, jewellery exports fall 11% to $2.25 bn in Nov: GJEPC",
+      "link": "https://www.business-standard.com/economy/news/india-s-gem-jewellery-exports-fall-11-to-2-25-bn-in-nov-gjepc-126121401045_1.html",
+      "date": "Mon, 14 Dec 2026 18:22:04 +0530"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
+      "link": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar",
+      "date": "Mon, 14 Dec 2026 17:51:37 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Serbian rescuers search for victims as blast site still dangerous",
+      "link": "https://www.dawn.com/news/2051191/serbian-rescuers-search-for-victims-as-blast-site-still-dangerous",
+      "date": "Mon, 14 Dec 2026 17:50:12 +0500"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Rabbi Kobi Volk, CEO, Derech Ami In Memory of Lt. Col. Emmanuel Moreno",
+      "link": "https://www.jpost.com/opinion/article-918149",
+      "date": "Mon, 14 Dec 2026 12:49:20 GMT"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Greenwashing Lawsuit Threatens Cleaner Energy Innovation",
-      "link": "https://www.forbes.com/sites/daneberhart/2026/12/14/greenwashing-lawsuit-threatens-cleaner-energy-innovation/",
-      "date": "Mon, 14 Dec 2026 04:20:49 -0500"
+      "title": "Why Ozempic Could Take A $2 Billion Bite Out Of Holiday Grocery Sales",
+      "link": "https://www.forbes.com/sites/markfaithfull/2026/12/14/why-ozempic-could-take-a-2-billion-bite-out-of-holiday-grocery-sales/",
+      "date": "Mon, 14 Dec 2026 07:47:51 -0500"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Judge denies 14yo's bail bid, argues risk of release 'may be catastrophic'",
-      "link": "https://www.abc.net.au/news/2026-12-14/teenage-boy-charged-with-terror-offences-loses-bail-bid/107496712",
-      "date": "Mon, 14 Dec 2026 09:19:26 +0000"
+      "title": "Court orders Jimmy Odukoya, two others to jointly manage Fountain of Life Church accounts",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932370-just-in-court-orders-jimmy-odukoya-two-others-to-jointly-manage-fountain-of-life-church-accounts.html",
+      "date": "Mon, 14 Dec 2026 12:45:42 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hezbollah threatens to expand anti-government protests",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-threatens-expand-anti-government-protests",
+      "date": "Mon, 14 Dec 2026 12:42:39 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Ghana: GSA Introduces Digital System to Fight Fake Products",
+      "link": "https://allafrica.com/stories/202612140485.html",
+      "date": "Mon, 14 Dec 2026 12:39:54 GMT"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Seis militares heridos en ataque en el sur del Cauca: un suboficial y cinco soldados fueron evacuados a Popayán",
+      "link": "https://www.eltiempo.com/colombia/cali/seis-militares-heridos-en-ataque-en-el-sur-del-cauca-un-suboficial-y-cinco-soldados-fueron-evacuados-a-popayan-3609135",
+      "date": "2026-12-14T07:37:39-05:00"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Will Sara Duterte return to the Senate on impeachment verdict day?",
+      "link": "https://www.rappler.com/newsbreak/inside-track/sara-duterte-senate-appearance-impeachment-trial-verdict-day/",
+      "date": "Mon, 14 Dec 2026 20:36:18 +0800"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Aston Martin ends sponsorship with US military contractor over Israeli drone supplies",
+      "link": "https://www.middleeasteye.net/trending/aston-martin-ends-sponsorship-us-military-contractor-over-israeli-drone-supplies",
+      "date": "Mon, 14 Dec 2026 12:35:44 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Turkmenistan Expands Agricultural Research Amid Water Scarcity and Crop Losses",
+      "link": "https://timesca.com/turkmenistan-expands-agricultural-research-amid-water-scarcity-and-crop-losses/",
+      "date": "Mon, 14 Dec 2026 12:33:34 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India's imports jump 45% to $91.7 bn in Nov, driven by higher oil imports",
+      "link": "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html",
+      "date": "Mon, 14 Dec 2026 18:02:01 +0530"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Drought-hit districts in Rajasthan to get livestock aid, medical assistance",
+      "link": "https://www.business-standard.com/economy/news/drought-hit-districts-in-rajasthan-to-get-livestock-aid-medical-assistance-126121401009_1.html",
+      "date": "Mon, 14 Dec 2026 18:01:57 +0530"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "New Israel govt approves state inquiry into October 7 failures",
+      "link": "https://www.al-monitor.com/originals/2026/12/new-israel-govt-approves-state-inquiry-october-7-failures",
+      "date": "2026-12-14T07:30:23-0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Remember Jacky Liang – and honour the Asian-American experience",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3377868/remember-jacky-liang-and-honour-asian-american-experience",
+      "date": "Mon, 14 Dec 2026 12:30:05 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "A seismic shift in politics, or a mere tremor?",
+      "link": "https://thehill.com/opinion/6273821-democrats-control-house-foreshadows-shift/",
+      "date": "Mon, 14 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "WWE John Cena Classic 2026 Preview And Predictions",
+      "link": "https://www.forbes.com/sites/blakeoestriecher/2026/12/14/wwe-john-cena-classic-2026-preview-and-predictions/",
+      "date": "Mon, 14 Dec 2026 07:30:00 -0500"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry Persist - Report",
+      "link": "https://allafrica.com/stories/202612140431.html",
+      "date": "Mon, 14 Dec 2026 12:25:25 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Players attack referee at a Uganda match over a decision dispute",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+      "date": "Mon, 14 Dec 2026 12:23:52 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Indian Obsession Goes Global As The Olympics, Silicon Valley And Big Brands Bet On Cricket",
+      "link": "https://www.forbes.com/sites/simonchadwick/2026/12/14/indian-obsession-goes-global-as-the-olympics-silicon-valley-and-big-brands-bet-on-cricket/",
+      "date": "Mon, 14 Dec 2026 07:18:14 -0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Qatar condemns Iranian attack on Kuwait",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-kuwait",
+      "date": "Mon, 14 Dec 2026 12:17:58 +0000"
     }
   ],
   "feeds_status": [
