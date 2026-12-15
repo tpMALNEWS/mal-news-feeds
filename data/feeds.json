@@ -1,231 +1,183 @@
 {
-  "generated": "2026-12-14T21:51:32.528Z",
+  "generated": "2026-12-15T01:08:49.076Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "2027: ‘Stop hiding,’ NDC challenges Tinubu to live debate with Peter Obi",
-      "link": "https://www.premiumtimesng.com/news/top-news/932533-2027-stop-hiding-ndc-challenges-tinubu-to-live-debate-with-peter-obi.html",
-      "date": "Mon, 14 Dec 2026 21:49:19 +0000"
+      "title": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
+      "link": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use",
+      "date": "Tue, 15 Dec 2026 01:00:06 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Bullet hole reminds widow how cops killed her sleeping husband",
+      "link": "https://www.rappler.com/people/human-interest/widow-bullet-hole-reminder-husband-killed-drug-war-mandaue-cebu/",
+      "date": "Tue, 15 Dec 2026 09:00:00 +0800"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "House admits budget bill it passed had P318M in DPWH projects lacking docs",
+      "link": "https://www.rappler.com/philippines/house-admits-budget-bill-passed-contained-millions-dpwh-projects-lacking-documents/",
+      "date": "Tue, 15 Dec 2026 08:57:00 +0800"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "North Korea blames US, South Korea, Japan for nuclear posture reset",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset",
+      "date": "Tue, 15 Dec 2026 00:56:56 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "date": "Tue, 15 Dec 2026 08:52:23 +0800"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[Ask the Tax Whiz] Unexplained wealth: An impeachment verdict is not a tax clearance",
+      "link": "https://www.rappler.com/business/ask-the-tax-whiz-unexplained-wealth-impeachment-verdict-not-clearance/",
+      "date": "Tue, 15 Dec 2026 08:47:00 +0800"
     },
     {
       "fuente": "Al-Monitor",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Trump says Turkey wants to buy large number of F-35s, talks ongoing",
-      "link": "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-wants-buy-large-number-f-35s-talks-ongoing",
-      "date": "2026-12-14T16:46:29-0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Social media influencer shot dead during live stream in Mexico",
-      "link": "https://www.scmp.com/news/world/americas/article/3378070/social-media-influencer-shot-dead-during-live-stream-mexico",
-      "date": "Mon, 14 Dec 2026 21:45:30 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
-      "link": "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation",
-      "date": "Mon, 14 Dec 2026 21:38:52 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Live updates: G20 leaders push back against Putin; Trump signs India, Vietnam deals",
-      "link": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
-      "date": "Mon, 14 Dec 2026 21:35:15 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Demand for homelessness support surges ahead of festive season",
-      "link": "https://www.abc.net.au/news/2026-12-15/sa-hutt-street-homelessness-christmas-demand-surge/107497356",
-      "date": "Mon, 14 Dec 2026 21:33:23 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "G20 members fire back at Putin, Lavrov: 'You are not fighting Nazis'",
-      "link": "https://thehill.com/policy/international/6279745-g20-leaders-condemn-putin-war/",
-      "date": "Mon, 14 Dec 2026 21:32:18 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-      "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 21:30:34 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "How Cold War guardrails can help the US and China contain AI risks",
-      "link": "https://www.scmp.com/opinion/china-opinion/article/3377770/how-cold-war-guardrails-can-help-us-and-china-contain-ai-risks",
-      "date": "Mon, 14 Dec 2026 21:30:05 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
-      "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 21:27:46 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "How do the Houthis keep attacking Saudi Arabia?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 21:26:00 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "NFF visits injured Super Falcons captain Ajibade in Paris",
-      "link": "https://www.premiumtimesng.com/sports/football/932527-nff-visits-injured-super-falcons-captain-ajibade-in-paris.html",
-      "date": "Mon, 14 Dec 2026 21:21:44 +0000"
+      "title": "US asks secretive terrorism court to deport Iraqi man accused of al Qaeda ties",
+      "link": "https://www.al-monitor.com/originals/2026/12/us-asks-secretive-terrorism-court-deport-iraqi-man-accused-al-qaeda-ties",
+      "date": "2026-12-14T19:46:29-0500"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Search for missing fisherman Junlin Zhou paused while police work out where to look next",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3221511/search-for-missing-fisherman-junlin-zhou-paused-while-police-work-out-where-to-look-next",
-      "date": "Tue, 15 Dec 2026 10:21:34 +1300"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Oversight Democrats demand full investigation into Epstein network after new report",
-      "link": "https://thehill.com/homenews/house/6279782-house-oversight-epstein-network-probe/",
-      "date": "Mon, 14 Dec 2026 21:15:41 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump seeks oil deal with China",
-      "link": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
-      "date": "Mon, 14 Dec 2026 21:15:23 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Hasta 36 capturas acumulaban algunos de los 89 extranjeros expulsados tras operativos en Medellín y el Valle de Aburrá",
-      "link": "https://www.eltiempo.com/colombia/medellin/hasta-36-capturas-acumulaban-algunos-de-los-89-extranjeros-expulsados-tras-operativos-en-medellin-y-el-valle-de-aburra-3609316",
-      "date": "2026-12-14T16:14:42-05:00"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "The Inexplicable Security Clearance of a Top Trump Official at State",
-      "link": "https://www.thebulwark.com/p/the-inexplicable-security-clearance",
-      "date": "Mon, 14 Dec 2026 21:11:26 GMT"
+      "title": "Cyclone Yani brings destructive winds and damage to remote Cook Islands",
+      "link": "https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands",
+      "date": "Tue, 15 Dec 2026 13:44:57 +1300"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Finnish president warns of ‘AI catastrophe’ at G20",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-      "date": "Mon, 14 Dec 2026 21:09:00 +0000"
+      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+      "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+      "date": "Tue, 15 Dec 2026 00:41:35 +0000"
     },
     {
-      "fuente": "ABC News Australia",
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Bondi and the Australia I still believe in",
+      "link": "https://www.spectator.com.au/2026/12/bondi-and-the-australia-i-still-believe-in/",
+      "date": "Tue, 15 Dec 2026 00:40:18 +0000"
+    },
+    {
+      "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "NSW prospects take over AFLW draft as Swans and Giants cash in",
-      "link": "https://www.abc.net.au/news/2026-12-15/nsw-prospects-take-over-the-aflw-draft/107500044",
-      "date": "Mon, 14 Dec 2026 21:07:25 +0000"
+      "title": "Fijian PM makes major concessions in revised Constitution Bill",
+      "link": "https://www.rnz.co.nz/news/pacific/3222881/fijian-pm-makes-major-concessions-in-revised-constitution-bill",
+      "date": "Tue, 15 Dec 2026 13:36:38 +1300"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Crikey",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "US judge dismisses Justice Department’s latest prosecution of ex-FBI chief James Comey",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
-      "date": "Mon, 14 Dec 2026 21:04:50 +0000"
+      "title": "At the ABC, I reported on Cambodia more than 20 years ago. Today, it faces a serious problem of its own making",
+      "link": "https://www.crikey.com.au/2026/12/15/cambodia-thailand-border-conflict-ginny-stein/",
+      "date": "Tue, 15 Dec 2026 00:35:42 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "At G20, Xi drinks from his own flask again",
-      "link": "https://www.scmp.com/news/us/article/3378068/g20-xi-drinks-his-own-flask-again",
-      "date": "Mon, 14 Dec 2026 21:02:30 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "La Posada Alemana del exnarcotraficante Carlos Lehder tendría un nuevo uso: este es el proyecto que se tramita para el predio en Salento, Quindío",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/la-posada-alemana-del-exnarcotraficante-carlos-lehder-tendria-un-nuevo-uso-este-es-el-proyecto-que-se-tramita-para-el-predio-en-salento-quindio-3609276",
-      "date": "2026-12-14T15:58:03-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Barrancabermeja, a un paso de tener una reducción de aproximadamente 2.000 pesos por galón de gasolina desde enero de 2027",
-      "link": "https://www.eltiempo.com/colombia/santander/barrancabermeja-a-un-paso-de-tener-una-reduccion-de-aproximadamente-2-000-pesos-por-galon-de-gasolina-desde-enero-de-3609313",
-      "date": "2026-12-14T15:57:16-05:00"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Jensen Huang Planning To Attend Trump’s G20 Dinner Tonight, Report Says",
-      "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/14/jensen-huang-planning-to-attend-trumps-g20-dinner-tonight-report-says/",
-      "date": "Mon, 14 Dec 2026 15:55:25 -0500"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Bill Kristol: The G20 Is a Festival of Grift",
-      "link": "https://www.thebulwark.com/p/bill-kristol-the-g20-is-a-festival",
-      "date": "Mon, 14 Dec 2026 20:53:28 GMT"
-    },
-    {
-      "fuente": "Middle East Eye",
+      "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli strike kills two including child in Gaza",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-two-including-child-gaza",
-      "date": "Mon, 14 Dec 2026 20:51:34 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Doctors urge NT government to expedite air testing for carcinogens",
-      "link": "https://www.abc.net.au/news/2026-12-15/ama-nt-urges-government-to-fast-track-air-quality-testing-inpex/107493114",
-      "date": "Mon, 14 Dec 2026 20:51:28 +0000"
+      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+      "date": "Tue, 15 Dec 2026 00:33:48 +0000"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "'Moriré siendo abogado, pero nunca más volveré a los tribunales': mensaje del presidente Abelardo De La Espriella al recibir el honoris causa en Cali",
-      "link": "https://www.eltiempo.com/colombia/cali/morire-siendo-abogado-pero-nunca-mas-volvere-a-los-tribunales-mensaje-del-presidente-abelardo-de-la-espriella-al-recibir-el-honoris-causa-en-cali-3609298",
-      "date": "2026-12-14T15:47:52-05:00"
+      "title": "Masacre en Padilla, Cauca: el asesinato de un conductor, detonante de la tragedia que involucra a banda ‘los Chamizos’ y disidencia ‘Dagoberto Ramos’",
+      "link": "https://www.eltiempo.com/colombia/cali/masacre-en-padilla-cauca-el-asesinato-de-un-conductor-detonante-de-la-tragedia-que-involucra-a-banda-los-chamizos-y-al-frente-dagoberto-ramos-3609320",
+      "date": "2026-12-14T19:33:36-05:00"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Cleaner not solely to blame in toilet death, Hong Kong unionist and lawmaker say",
+      "link": "https://www.scmp.com/news/hong-kong/article/3378055/cleaner-not-solely-blame-toilet-death-hong-kong-unionist-and-lawmaker-say",
+      "date": "Tue, 15 Dec 2026 00:30:11 +0000"
+    },
+    {
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "Inclusion after ‘diversity’ ideology",
+      "link": "https://unherd.com/2026/12/inclusion-after-diversity-ideology/",
+      "date": "Tue, 15 Dec 2026 00:28:49 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Hostage negotiators called in before Kiwi woman found stabbed in burning San Francisco building",
+      "link": "https://www.rnz.co.nz/news/world/3222836/hostage-negotiators-called-in-before-kiwi-woman-found-stabbed-in-burning-san-francisco-building",
+      "date": "Tue, 15 Dec 2026 13:23:49 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "How much extra will tourists pay in Japan? Kyoto’s bus fare hike tests limits",
+      "link": "https://www.scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits",
+      "date": "Tue, 15 Dec 2026 00:17:43 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "US and India announce trade deal at G20",
+      "link": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
+      "date": "Tue, 15 Dec 2026 00:17:12 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "House passes healthcare package, sending it to Senate",
+      "link": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
+      "date": "Tue, 15 Dec 2026 00:14:49 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Riyadh under fire as America vacillates",
+      "link": "https://www.spectator.com.au/2026/12/riyadh-under-fire-as-america-vacillates/",
+      "date": "Tue, 15 Dec 2026 00:13:13 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Queensland stamp duty plummets by $2.5b",
+      "link": "https://www.abc.net.au/news/2026-12-15/qld-government-mid-year-economic-review/107500446",
+      "date": "Tue, 15 Dec 2026 00:10:14 +0000"
     },
     {
       "fuente": "RNZ",
@@ -233,95 +185,143 @@
       "tipo": "noticia",
       "title": "'Bad day': Fire crews battle large forest fire as high temperatures loom",
       "link": "https://www.rnz.co.nz/news/emergencies_local/3215671/bad-day-fire-crews-battle-large-forest-fire-as-high-temperatures-loom",
-      "date": "Tue, 15 Dec 2026 09:46:46 +1300"
+      "date": "Tue, 15 Dec 2026 13:08:48 +1300"
     },
     {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
       "tipo": "opinion",
-      "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says",
-      "date": "2026-12-14T15:46:28-0500"
+      "title": "JK Rowling and the curse of the deranged Potterheads",
+      "link": "https://unherd.com/2026/12/jk-rowling-and-the-curse-of-the-deranged-potterheads/",
+      "date": "Tue, 15 Dec 2026 00:04:51 +0000"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'",
-      "link": "https://www.middleeasteye.net/news/israels-incoming-ambassador-us-has-called-palestinians-bloodthirsty-animals",
-      "date": "Mon, 14 Dec 2026 20:42:37 +0000"
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "Warlords are coming for the West",
+      "link": "https://unherd.com/2026/12/warlords-are-coming-for-the-west/",
+      "date": "Tue, 15 Dec 2026 00:03:13 +0000"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Donald Trump says US, India will sign trade deal at G20 Summit",
-      "link": "https://www.business-standard.com/economy/news/donald-trump-says-us-india-will-sign-trade-deal-at-g20-summit-126121500045_1.html",
-      "date": "Tue, 15 Dec 2026 02:10:26 +0530"
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "How Russia punishes Crimean Tatars",
+      "link": "https://unherd.com/2026/12/how-russia-punishes-crimean-tatars/",
+      "date": "Tue, 15 Dec 2026 00:01:32 +0000"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "No more registration windscreen labels needed from March",
-      "link": "https://www.rnz.co.nz/news/personal-finance/3218339/no-more-registration-windscreen-labels-needed-from-march",
-      "date": "Tue, 15 Dec 2026 09:36:55 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Diversity spike expected in coming decades for South Island",
-      "link": "https://www.rnz.co.nz/news/community/3220413/diversity-spike-expected-in-coming-decades-for-south-island",
-      "date": "Tue, 15 Dec 2026 09:24:04 +1300"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Lagos, Nasarawa, Abia top other states in ease of doing business – PEBEC",
-      "link": "https://www.premiumtimesng.com/news/more-news/932521-lagos-nasarawa-abia-top-other-states-in-ease-of-doing-business-pebec.html",
-      "date": "Mon, 14 Dec 2026 20:22:59 +0000"
-    },
-    {
-      "fuente": "Crikey",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Anthony Albanese defends G20 attendance amid Bondi criticism",
-      "link": "https://www.crikey.com.au/2026/12/15/anthony-albanese-g20-donald-trump-vladimir-putin-bondi-attack-anniversary/",
-      "date": "Mon, 14 Dec 2026 20:20:53 +0000"
+      "title": "Masacre de 15 personas en Padilla: las inquietantes coincidencias con el crimen de ocho jóvenes en Samaniego, Nariño",
+      "link": "https://www.eltiempo.com/colombia/cali/masacre-de-15-personas-en-padilla-las-inquietantes-coincidencias-con-el-crimen-de-ocho-jovenes-en-samaniego-en-3609347",
+      "date": "2026-12-14T19:00:31-05:00"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Live: Woolworths says SE Qld, Adelaide grocery supply gaps",
-      "link": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290",
-      "date": "Mon, 14 Dec 2026 20:19:05 +0000"
+      "title": "Sacked 36ers coach defends team relationship amid 'disconnect' claim",
+      "link": "https://www.abc.net.au/news/2026-12-15/sacked-trevor-gleeson-defends-team-relationship/107500500",
+      "date": "Tue, 15 Dec 2026 00:00:00 +0000"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Ten years, billions recovered, zero protection: The unfinished story of Nigerian whistleblowing, By Godwin Onyeacholem",
-      "link": "https://www.premiumtimesng.com/opinion/932524-ten-years-billions-recovered-zero-protection-the-unfinished-story-of-nigerian-whistleblowing-by-godwin-onyeacholem.html",
-      "date": "Mon, 14 Dec 2026 20:15:43 +0000"
+      "fuente": "Lowy Interpreter",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "China’s WTO quarter-century: the exception has become the rule",
+      "link": "https://www.lowyinstitute.org/the-interpreter/china-s-wto-quarter-century-the-exception-has-become-the-rule",
+      "date": "Tue, 15 Dec 2026 11:00:00 +1100"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Uzbek Actor Mahmud Ismoilov Dies After Half-Century Career",
-      "link": "https://timesca.com/uzbek-actor-mahmud-ismoilov-dies-after-half-century-career/",
-      "date": "Mon, 14 Dec 2026 20:07:47 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
+      "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Iran not optimistic regarding US negotiations",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-not-optimistic-regarding-us-negotiations",
-      "date": "Mon, 14 Dec 2026 19:48:54 +0000"
+      "title": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+      "date": "Tue, 15 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Congress weighing public land sales commission",
+      "link": "https://thehill.com/newsletters/energy-environment/6280341-congress-weighing-public-land-sales/",
+      "date": "Mon, 14 Dec 2026 23:58:02 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Memo: Nithya Raman, ‘LA’s Mamdani,’ takes city’s reins with much to prove",
+      "link": "https://thehill.com/homenews/analysis/6280345-nithya-raman-sworn-la-mayor/",
+      "date": "Mon, 14 Dec 2026 23:52:14 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Apprentice bakers and butchers face wage subsidy cuts",
+      "link": "https://www.abc.net.au/news/2026-12-15/apprentice-bakers-butchers-cooks-age-subsidy-cut-hospitality-/107500488",
+      "date": "Mon, 14 Dec 2026 23:50:53 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The John Cena Classic Streams Live On Netflix. It's Actually A Special Edition Of Something Else",
+      "link": "https://www.forbes.com/sites/brianmazique/2026/12/14/the-john-cena-classic-streams-live-on-netflix-its-actually-a-special-edition-of-something-else/",
+      "date": "Mon, 14 Dec 2026 18:50:24 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man charged after allegedly biting and spitting at SA Police officers",
+      "link": "https://www.abc.net.au/news/2026-12-15/man-allegedly-assaulted-officers-adelaide-city-watch-house/107500630",
+      "date": "Mon, 14 Dec 2026 23:47:26 +0000"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "One Nation ate the hopes of right-wing minor parties in Victoria. NSW could be next",
+      "link": "https://www.crikey.com.au/2026/12/15/one-nation-right-wing-minor-parties-nsw-election-2027/",
+      "date": "Mon, 14 Dec 2026 23:46:53 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Saudi Arabia expected to host G20 summit in 2030, sources say",
+      "link": "https://www.al-monitor.com/originals/2026/12/saudi-arabia-expected-host-g20-summit-2030-sources-say",
+      "date": "2026-12-14T18:46:28-0500"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Maxine Waters: A Walking Billboard for Term Limits",
+      "link": "https://www.nationalreview.com/article/maxine-waters-a-walking-billboard-for-term-limits",
+      "date": "Mon, 14 Dec 2026 23:34:54 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+      "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+      "date": "Mon, 14 Dec 2026 23:33:57 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "George Conway & Ron Insana on Natalie Harp and Trump’s Alternate Reality",
+      "link": "https://www.thebulwark.com/p/george-conway-and-ron-insana-on-natalie",
+      "date": "Mon, 14 Dec 2026 23:24:20 GMT"
     }
   ],
   "feeds_status": [
@@ -518,7 +518,7 @@
     {
       "fuente": "Rappler",
       "error": null,
-      "n": 0
+      "n": 4
     }
   ]
 }
