@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-16T18:28:29.566Z",
+  "generated": "2026-12-16T21:28:54.710Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Promiseland Founder, Emmanuel Oloche, spreads Christmas cheer with 120 plots of Land, four months’ salary bonus for all staff",
-      "link": "https://www.premiumtimesng.com/promoted/932996-promiseland-founder-emmanuel-oloche-spreads-christmas-cheer-with-120-plots-of-land-four-months-salary-bonus-for-all-staff.html",
-      "date": "Wed, 16 Dec 2026 18:23:11 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "‘I love your country’: Meloni’s K-pop-loving daughter writes to Lee in Korean",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378380/i-love-your-country-melonis-k-pop-loving-daughter-writes-lee-korean",
-      "date": "Wed, 16 Dec 2026 18:18:36 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Nepal’s foreign minister speaks to Syrian, Israeli officials after UN attack",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-speaks-syrian-israeli-officials-after-un-attack",
-      "date": "Wed, 16 Dec 2026 18:18:09 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Flamingo, wood duck among species Tasmanian man allegedly handled illegally",
-      "link": "https://www.abc.net.au/news/2026-12-17/alleged-tasmanian-bird-egg-thief-hit-with-more-charges/107507734",
-      "date": "Wed, 16 Dec 2026 18:16:11 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah",
-      "link": "https://www.middleeasteye.net/news/israeli-far-right-group-submits-plans-new-israeli-settlement-sheikh-jarrah",
-      "date": "Wed, 16 Dec 2026 18:13:23 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India and EU ink 'mother of all deals', unlock $25 trillion market",
-      "link": "https://www.business-standard.com/economy/news/india-and-eu-ink-mother-of-all-deals-unlock-25-trillion-market-126121601546_1.html",
-      "date": "Wed, 16 Dec 2026 23:43:05 +0530"
-    },
-    {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Hopes fade to find survivors of deadly India coal mine blast",
-      "link": "https://www.rnz.co.nz/news/world/3243296/india-coal-mine-blast-toll-rises-to-18-hopes-of-survivors-fade",
-      "date": "Thu, 17 Dec 2026 07:12:37 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'Out of control': Goff condemns Auckland mayor over abuse of journalist",
-      "link": "https://www.rnz.co.nz/news/political/3243566/out-of-control-goff-condemns-auckland-mayor-over-abuse-of-journalist",
-      "date": "Thu, 17 Dec 2026 07:12:36 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Cyclone Yani loses strength but Nothern Cook Islands remain on alert",
-      "link": "https://www.rnz.co.nz/news/pacific/3243585/cyclone-yani-loses-strength-but-nothern-cook-islands-remain-on-alert",
-      "date": "Thu, 17 Dec 2026 07:08:33 +1300"
+      "title": "Lon Reti murder conviction quashed as Court of Appeal orders retrial",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3246257/lon-reti-murder-conviction-quashed-as-court-of-appeal-orders-retrial",
+      "date": "Thu, 17 Dec 2026 10:25:58 +1300"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "FIFA, don’t just normalise Nigerian football: reconstruct it, By Anthony Kojo Williams",
-      "link": "https://www.premiumtimesng.com/opinion/932989-fifa-dont-just-normalise-nigerian-football-reconstruct-it-by-anthony-kojo-williams.html",
-      "date": "Wed, 16 Dec 2026 18:07:05 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Sicily’s Corleone cracks down on mafia grave tourism: no selfies with the mob",
-      "link": "https://www.scmp.com/news/world/europe/article/3378379/sicilys-corleone-cracks-down-mafia-grave-tourism-no-selfies-mob",
-      "date": "Wed, 16 Dec 2026 18:06:50 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "One in 10 parents suspect child has been abused online, survey finds",
-      "link": "https://www.abc.net.au/news/2026-12-17/one-in-10-parents-suspect-their-children-have-been-abused-online/107501050",
-      "date": "Wed, 16 Dec 2026 18:05:56 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Un festival de última hora y dos visiones opuestas: el pulso por la tauromaquia en Cali antes de la prohibición definitiva",
-      "link": "https://www.eltiempo.com/colombia/cali/un-festival-de-ultima-hora-y-dos-visiones-opuestas-el-pulso-por-la-tauromaquia-en-cali-antes-de-la-prohibicion-definitiva-3609815",
-      "date": "2026-12-16T13:01:19-05:00"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Inside a secret chat with One Nation coordinators and a cult member",
-      "link": "https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488",
-      "date": "Wed, 16 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "After Victoria's election, we need to retire notion of marginal seats",
-      "link": "https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632",
-      "date": "Wed, 16 Dec 2026 18:00:00 +0000"
+      "title": "Iran’s foreign minister visits three African countries, seeks closer ties",
+      "link": "https://www.premiumtimesng.com/foreign/933031-irans-foreign-minister-visits-three-african-countries-seeks-closer-ties.html",
+      "date": "Wed, 16 Dec 2026 21:25:22 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Risk to whom? Interest rates tell a one-sided story",
-      "link": "https://thehill.com/opinion/finance/6283924-risks-credit-card-rate-limit/",
-      "date": "Wed, 16 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Imo gets new police commissioner",
-      "link": "https://www.premiumtimesng.com/regional/ssouth-east/932991-imo-gets-new-police-commissioner.html",
-      "date": "Wed, 16 Dec 2026 17:57:31 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "En promedio, cada día se imponen 481 comparendos y se inmovilizan 116 vehículos en las vías de Medellín: estas son las principales infracciones",
-      "link": "https://www.eltiempo.com/colombia/medellin/en-promedio-cada-dia-se-imponen-481-comparendos-y-se-inmovilizan-116-vehiculos-en-las-vias-de-medellin-estas-son-las-principales-infracciones-3609812",
-      "date": "2026-12-16T12:57:13-05:00"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-      "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 17:52:13 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Tim Walz rails against Trump for halting FEMA aid to Minnesota",
-      "link": "https://thehill.com/opinion/lindseys-lens/6285269-trump-halts-minnesota-fema-aid/",
-      "date": "Wed, 16 Dec 2026 17:50:40 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The end of a 16-year wait: Inside the Pike River tragedy",
-      "link": "https://www.rnz.co.nz/news/regional/3243158/the-end-of-a-16-year-wait-inside-the-pike-river-tragedy",
-      "date": "Thu, 17 Dec 2026 06:50:37 +1300"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
-      "link": "https://www.al-monitor.com/originals/2026/12/pope-leo-tells-israeli-president-his-concern-gaza-and-west-bank",
-      "date": "2026-12-16T12:46:28-0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "IRGC says four oil tankers exploded near Strait of Hormuz",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-oil-tankers-exploded-near-strait-hormuz",
-      "date": "Wed, 16 Dec 2026 17:45:36 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Denuncian trabas y demoras en pagos de las aseguradoras a copropiedades en el Eje Cafetero tras cuatro meses del terremoto en Colombia",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/denuncian-trabas-y-demoras-en-pagos-de-las-aseguradoras-a-copropiedades-en-el-eje-cafetero-tras-cuatro-meses-del-terremoto-en-colombia-3609805",
-      "date": "2026-12-16T12:43:51-05:00"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump runs down the clock on Epstein bill",
-      "link": "https://thehill.com/newsletters/1230-report/6285236-trump-runs-down-the-clock-on-epstein-bill/",
-      "date": "Wed, 16 Dec 2026 17:42:30 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria’s National Grid Collapses, Triggering Nationwide Blackout",
-      "link": "https://www.premiumtimesng.com/business/business-news/932985-nigerias-national-grid-collapses-triggering-nationwide-blackout.html",
-      "date": "Wed, 16 Dec 2026 17:41:54 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Mainstream media admits data center backlash is a foreign communist plot",
-      "link": "https://thehill.com/opinion/robbys-radar/6285221-ccp-guiding-data-center-revolt/",
-      "date": "Wed, 16 Dec 2026 17:39:19 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Interpol denies issuing Red Notice for Bahraini activist facing deportation from Lebanon",
-      "link": "https://www.middleeasteye.net/news/family-appeal-against-deportation-bahraini-activist-lebanon-over-fake-interpol-warrant",
-      "date": "Wed, 16 Dec 2026 17:37:25 +0000"
+      "title": "Dozens of House lawmakers push for joint AI committee with Senate",
+      "link": "https://thehill.com/policy/technology/6285363-house-democrats-push-ai-committee/",
+      "date": "Wed, 16 Dec 2026 21:19:22 +0000"
     },
     {
       "fuente": "National Review",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "What Would Cuba’s Transition Look Like?",
-      "link": "https://www.nationalreview.com/article/what-would-cuba-s-transition-look-like",
-      "date": "Wed, 16 Dec 2026 17:30:34 +0000"
+      "title": "It Gets Worse: DOJ Delayed Telling Court That Grand Jury Had Rejected Comey Charges",
+      "link": "https://www.nationalreview.com/article/it-gets-worse-doj-delayed-telling-court-that-grand-jury-had-rejected-comey-charges",
+      "date": "Wed, 16 Dec 2026 21:18:17 +0000"
     },
     {
-      "fuente": "Al-Monitor",
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US ends Sudan’s temporary protected status despite civil war",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-ends-sudans-temporary-protected-status-despite-civil-war",
-      "date": "2026-12-16T12:25:08-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US ends Sudan’s temporary protected status despite civil war",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-ends-sudans-temporary-protected-status-despite-civil-war",
-      "date": "2026-12-16T12:25:08-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US ends Sudan’s temporary protected status despite civil war",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-ends-sudans-temporary-protected-status-despite-civil-war",
-      "date": "2026-12-16T12:25:08-0500"
-    },
-    {
-      "fuente": "The Moscow Times Opinion",
-      "region": "Rusia",
-      "tipo": "opinion",
-      "title": "Borders Aren’t Up for Debate",
-      "link": "https://www.themoscowtimes.com/2026/12/16/borders-arent-up-for-debate-a812547",
-      "date": "Wed, 16 Dec 2026 17:23:44 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
       "tipo": "noticia",
-      "title": "¡Ojo con el recibo de EPM! Así le cobrarán de más si se pasa en agua y luz por el Fenómeno de El Niño",
-      "link": "https://www.eltiempo.com/colombia/medellin/ojo-con-el-recibo-de-epm-asi-le-cobraran-de-mas-si-se-pasa-en-agua-y-luz-por-el-fenomeno-de-el-nino-3609803",
-      "date": "2026-12-16T12:22:47-05:00"
+      "title": "UKMTO reports tanker struck near Iraq's port of Basra",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-tanker-struck-near-iraqs-port-basra",
+      "date": "Wed, 16 Dec 2026 21:17:43 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "RNZ",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "More ordinances pertaining to KP's administrative affairs tabled in NA amid opposition outcry",
-      "link": "https://www.dawn.com/news/2051681/more-ordinances-pertaining-to-kps-administrative-affairs-tabled-in-na-amid-opposition-outcry",
-      "date": "Wed, 16 Dec 2026 22:17:56 +0500"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
-      "link": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
-      "date": "Wed, 16 Dec 2026 17:16:46 GMT"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "5 die in Kenya after eating anthrax-infected hippo meat",
-      "link": "https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat",
-      "date": "Wed, 16 Dec 2026 17:16:40 +0000"
+      "title": "Explainer: Why is New Zealand weather always so lousy at Christmas?",
+      "link": "https://www.rnz.co.nz/news/weather/3246606/explainer-why-is-new-zealand-weather-always-so-lousy-at-christmas",
+      "date": "Thu, 17 Dec 2026 10:11:13 +1300"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Why Mauricio Pochettino’s Manchester United Job Is Harder Than Expected",
-      "link": "https://www.forbes.com/sites/chrisevans/2026/12/16/why-mauricio-pochettinos-manchester-united-job-is-harder-than-expected/",
-      "date": "Wed, 16 Dec 2026 12:05:56 -0500"
+      "title": "‘Beast Games: World Champions’ Gets A New Release Schedule For Season 3",
+      "link": "https://www.forbes.com/sites/monicamercuri/2026/12/16/beast-games-world-champions-gets-a-new-release-schedule-for-season-3/",
+      "date": "Wed, 16 Dec 2026 16:09:08 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Country boy with perfect ATAR says 'you don't need boarding school'",
+      "link": "https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090",
+      "date": "Wed, 16 Dec 2026 21:08:44 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Lagos begins construction of one-million-gallon water scheme for Island residents",
+      "link": "https://www.premiumtimesng.com/news/more-news/933022-lagos-begins-construction-of-one-million-gallon-water-scheme-for-island-residents.html",
+      "date": "Wed, 16 Dec 2026 21:07:47 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "California authorities recover $200M in stolen Nvidia chips",
+      "link": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/",
+      "date": "Wed, 16 Dec 2026 21:07:15 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Woman rescued from quicksand during beach walk",
+      "link": "https://www.abc.net.au/news/2026-12-17/woman-sinks-into-soft-sand-port-geographe-wa/107508082",
+      "date": "Wed, 16 Dec 2026 21:07:01 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Democrats Release ‘AI Bill Of Rights’ Opposing Trump’s Acceleration Agenda",
+      "link": "https://www.forbes.com/sites/saradorn/2026/12/16/democrats-release-ai-bill-of-rights-opposing-trumps-acceleration-agenda/",
+      "date": "Wed, 16 Dec 2026 16:06:25 -0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Total dump': The street Wellington City Council checks for rubbish every day",
+      "link": "https://www.rnz.co.nz/news/regional/3232351/total-dump-the-street-wellington-city-council-checks-for-rubbish-every-day",
+      "date": "Thu, 17 Dec 2026 10:01:42 +1300"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "NYPD adding 200 officers to subway system",
+      "link": "https://thehill.com/homenews/state-watch/6285933-nypd-expedites-subway-officers/",
+      "date": "Wed, 16 Dec 2026 21:01:03 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Ballarat and South West Victoria local news briefing",
+      "link": "https://www.abc.net.au/news/2026-12-17/ballarat-and-south-west-victoria-local-news-briefing/107509708",
+      "date": "Wed, 16 Dec 2026 21:00:34 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 20:59:38 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UAE's Nusseibeh no closer to secretary general role with UN Security Council divided",
+      "link": "https://www.middleeasteye.net/news/uaes-nusseibeh-no-closer-secretary-general-role-un-security-council-divided",
+      "date": "Wed, 16 Dec 2026 20:58:18 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
+      "date": "Wed, 16 Dec 2026 20:58:15 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Far North councillor Davina Smolders refuses to apologise after code of conduct breaches",
+      "link": "https://www.rnz.co.nz/news/regional/3231638/far-north-councillor-davina-smolders-refuses-to-apologise-after-code-of-conduct-breaches",
+      "date": "Thu, 17 Dec 2026 09:57:00 +1300"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Yemen's Saudi-backed government forces strike Taiz",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-saudi-backed-government-forces-strike-taiz",
+      "date": "Wed, 16 Dec 2026 20:56:39 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Ethics panel finds Cuellar violated House rules in accepting foreign payments",
+      "link": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/",
+      "date": "Wed, 16 Dec 2026 20:54:41 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Iran accuses Gulf countries of aiding war",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-gulf-countries-aiding-war",
+      "date": "Wed, 16 Dec 2026 20:54:24 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Reigning champ Picklum's world title showdown put on hold",
+      "link": "https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830",
+      "date": "Wed, 16 Dec 2026 20:53:35 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Asics Places Focus On New Foam Family In Multiple Footwear Releases",
+      "link": "https://www.forbes.com/sites/timnewcomb/2026/12/16/asics-places-focus-on-new-foam-family-in-multiple-footwear-releases/",
+      "date": "Wed, 16 Dec 2026 15:50:34 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 20:50:26 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Jimmy Kimmel’s Late-Night Show Extended Through May 2028, Report Says",
+      "link": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/jimmy-kimmels-late-night-show-extended-through-may-2028-report-says/",
+      "date": "Wed, 16 Dec 2026 15:46:54 -0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israel approves the advancement of new settlement plans in occupied West Bank",
+      "link": "https://www.al-monitor.com/originals/2026/12/israel-approves-advancement-new-settlement-plans-occupied-west-bank",
+      "date": "2026-12-16T15:46:29-0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Última hora: en las calles de la capital sucreña, la Fiscalía General de la Nación hizo efectiva la captura del alcalde de Sincelejo, Yahir Acuña",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ultima-hora-en-las-calles-de-la-capital-sucrena-la-fiscalia-general-de-la-nacion-hizo-efectiva-la-captura-del-alcalde-de-sincelejo-yahir-acuna-3609860",
+      "date": "2026-12-16T15:44:18-05:00"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Anthony Albanese returns home to cyberattack chaos and royal commission report",
+      "link": "https://www.crikey.com.au/2026/12/17/anthony-albanese-cyberattack-chaos-royal-commission-antisemitism-report-donald-trump-g20-vladimir-putin-volodymyr-zelenskyy/",
+      "date": "Wed, 16 Dec 2026 20:39:57 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Alaska says no criminality in same-name US Senate race investigation",
+      "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 20:35:55 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Comunidades wayuu denuncian cancelación de contratos por $51.000 millones para alimentación infantil en La Guajira: alertan sobre intereses políticos",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/comunidades-wayuu-denuncian-cancelacion-de-contratos-por-51-000-millones-para-alimentacion-infantil-en-la-guajira-alertan-sobre-intereses-politicos-3609859",
+      "date": "2026-12-16T15:25:00-05:00"
     },
     {
       "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "‘Avengers: Doomsday’ Review",
-      "link": "https://www.thebulwark.com/p/avengers-doomsday-review",
-      "date": "Wed, 16 Dec 2026 17:05:53 GMT"
+      "title": "Pretti Killer Charged, JD Courts White Nationalists, Mike Johnson Gets the Boot (w/ Will Sommer & Troy Carter)",
+      "link": "https://www.thebulwark.com/p/pretti-killer-charged-jd-courts-white",
+      "date": "Wed, 16 Dec 2026 20:23:53 GMT"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Govt slashes petrol by Rs5 per litre, diesel by Rs4 per litre",
-      "link": "https://www.dawn.com/news/2051667/govt-slashes-petrol-by-rs5-per-litre-diesel-by-rs4-per-litre",
-      "date": "Wed, 16 Dec 2026 22:05:13 +0500"
+      "title": "PREMIUM TIMES’ Journalists, partners nominated for Fetisov Global Journalism Awards",
+      "link": "https://www.premiumtimesng.com/news/top-news/933015-premium-times-journalists-partners-nominated-for-fetisov-global-journalism-awards.html",
+      "date": "Wed, 16 Dec 2026 20:17:08 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "'Nunca jugará solo': la historia de amor de la familia Pradilla con el Atlético Bucaramanga y su esperanza de que llega la segunda estrella",
+      "link": "https://www.eltiempo.com/colombia/santander/nunca-jugara-solo-la-historia-de-amor-de-la-familia-pradilla-con-el-atletico-bucaramanga-y-su-esperanza-de-que-llega-la-segunda-estrella-3609831",
+      "date": "2026-12-16T15:16:03-05:00"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
+      "date": "Wed, 16 Dec 2026 20:13:58 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Alcaldía de Montería retira trampas en árboles para impedir que las iguanas treparan: estas serían las sanciones para los responsables",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/alcaldia-de-monteria-retira-trampas-en-arboles-para-impedir-que-las-iguanas-treparan-esta-es-la-sancion-para-los-responsables-3609838",
+      "date": "2026-12-16T15:12:02-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 20:08:52 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "US police chase uncovers US$200 million worth of stolen Nvidia chips",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
+      "date": "Wed, 16 Dec 2026 19:48:16 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+      "link": "https://www.al-monitor.com/originals/2026/12/top-us-senate-republican-sees-no-path-iran-war-restrictions-funding-talks",
+      "date": "2026-12-16T14:46:36-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
+      "link": "https://www.al-monitor.com/originals/2026/12/canadas-spy-agency-says-shooting-us-consulate-toronto-bears-hallmarks-iran",
+      "date": "2026-12-16T14:46:36-0500"
     }
   ],
   "feeds_status": [
