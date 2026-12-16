@@ -1,23 +1,135 @@
 {
-  "generated": "2026-12-16T09:41:14.008Z",
+  "generated": "2026-12-16T12:37:38.571Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "2027: ‘Please forgive him,’ Umahi begs Amasiri indigenes over Ebonyi governor’s threats",
-      "link": "https://www.premiumtimesng.com/news/top-news/932833-2027-please-forgive-him-umahi-begs-amasiri-indigenes-over-ebonyi-governors-threats.html",
-      "date": "Wed, 16 Dec 2026 09:34:09 +0000"
+      "title": "UK’s Israel policy ‘reset’ still violates international law, says leading British scholar",
+      "link": "https://www.middleeasteye.net/video/uks-israel-policy-reset-still-violates-international-law-says-leading-legal-scholar",
+      "date": "Wed, 16 Dec 2026 12:34:44 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Tourists advised against unnecessary travel to Murree as more rain, snowfall forecast",
-      "link": "https://www.dawn.com/news/2051639/tourists-advised-against-unnecessary-travel-to-murree-as-more-rain-snowfall-forecast",
-      "date": "Wed, 16 Dec 2026 14:34:00 +0500"
+      "title": "Rampant Islamophobia",
+      "link": "https://www.dawn.com/news/2051564/rampant-islamophobia",
+      "date": "Wed, 16 Dec 2026 17:31:30 +0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "In Eisenkot's hometown, pride over Israel's first Sephardic PM",
+      "link": "https://www.al-monitor.com/originals/2026/12/eisenkots-hometown-pride-over-israels-first-sephardic-pm",
+      "date": "2026-12-16T07:30:28-0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Britain’s crumbling institutions leave it lagging behind China in AI era",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3378165/britains-crumbling-institutions-leave-it-lagging-behind-china-ai-era",
+      "date": "Wed, 16 Dec 2026 12:30:06 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Sri Lanka's Matheesha Pathirana breaks IPL auction record, Kolkata sign Ben Stokes",
+      "link": "https://www.dawn.com/news/2051655/sri-lankas-matheesha-pathirana-breaks-ipl-auction-record-kolkata-sign-ben-stokes",
+      "date": "Wed, 16 Dec 2026 17:30:04 +0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "That AR-15 case isn't everything: Gun owners just took a hit in Oregon",
+      "link": "https://thehill.com/opinion/judiciary/6281176-oregon-magazine-ban-upheld/",
+      "date": "Wed, 16 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Former U.S. Presidential Candidate Adlai Stevenson’s Visit to Soviet Kazakhstan in 1958",
+      "link": "https://timesca.com/former-u-s-presidential-candidate-adlai-stevensons-visit-to-soviet-kazakhstan-in-1958/",
+      "date": "Wed, 16 Dec 2026 12:26:12 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
+      "link": "https://www.rappler.com/world/middle-east/israel-eisenkot-crackdown-anti-government-protests/",
+      "date": "Wed, 16 Dec 2026 20:21:14 +0800"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Status check on Congress's final legislative push",
+      "link": "https://thehill.com/newsletters/morning-report/6284016-house-senate-gop-status-check-ndaa-farm-bill-fisa-college-sports-trump-administration-g20/",
+      "date": "Wed, 16 Dec 2026 12:20:41 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "APC’s massive show in Atiku’s backyard, By Abdulaziz Abdulaziz",
+      "link": "https://www.premiumtimesng.com/promoted/932907-apcs-massive-show-in-atikus-backyard-by-abdulaziz-abdulaziz.html",
+      "date": "Wed, 16 Dec 2026 12:20:21 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Temblor hoy en Colombia | Reportan sismo de magnitud 3,1 en Tolima durante la mañana de este miércoles 16 de diciembre: profundidad",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-3-1-en-tolima-durante-la-manana-de-este-miercoles-16-de-diciembre-profundidad-3609705",
+      "date": "2026-12-16T07:18:41-05:00"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UK seeks to block Hamas challenge against terrorist designation",
+      "link": "https://www.middleeasteye.net/news/uk-seeks-block-hamas-challenge-against-designation-terrorist-designation",
+      "date": "Wed, 16 Dec 2026 12:13:30 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+      "link": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 12:10:26 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "NZ residents told to stock three days of essentials amid cyber threats",
+      "link": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
+      "date": "Wed, 16 Dec 2026 12:08:01 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Indigenous protesters storm Indian state parliament",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 12:05:50 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+      "link": "https://www.middleeasteye.net/news/newborn-conjoined-twins-die-amid-israeli-aid-travel-restrictions",
+      "date": "Wed, 16 Dec 2026 12:04:20 +0000"
     },
     {
       "fuente": "Rappler",
@@ -25,303 +137,191 @@
       "tipo": "noticia",
       "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
       "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-      "date": "Wed, 16 Dec 2026 17:29:59 +0800"
+      "date": "Wed, 16 Dec 2026 20:04:20 +0800"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Uzbekistan Gas Supplies Fall 12%, Prompting Winter Restrictions",
+      "link": "https://timesca.com/uzbekistan-gas-shortages-winter-supply-decline/",
+      "date": "Wed, 16 Dec 2026 12:03:05 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
-      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
-      "date": "Wed, 16 Dec 2026 09:27:16 +0000"
+      "title": "China slams US envoy to New Zealand over ‘inappropriate’ warnings on ties with Beijing",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378347/china-slams-us-envoy-new-zealand-over-inappropriate-warnings-ties-beijing",
+      "date": "Wed, 16 Dec 2026 12:02:35 +0000"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
       "tipo": "noticia",
-      "title": "Northern Niger: A new arena for regional rivalries",
-      "link": "https://www.premiumtimesng.com/news/headlines/932845-northern-niger-a-new-arena-for-regional-rivalries.html",
-      "date": "Wed, 16 Dec 2026 09:26:10 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Africa: Sundowns Carry Africa's Hopes As PSG Stand Between Them and Historic World Title",
-      "link": "https://allafrica.com/stories/202612160229.html",
-      "date": "Wed, 16 Dec 2026 09:25:51 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Pastor Bolaji Idowu returns to Next Level Prayers, silent on allegations",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932849-pastor-bolaji-idowu-returns-to-next-level-prayers-silent-on-allegations.html",
-      "date": "Wed, 16 Dec 2026 09:24:04 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online",
-      "link": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
-      "date": "Wed, 16 Dec 2026 09:20:41 +0000"
+      "title": "Opinion: Kazakhstan Independence Day at 35 – A Holiday in Transition",
+      "link": "https://timesca.com/kazakhstan-independence-day-35-years/",
+      "date": "Wed, 16 Dec 2026 12:01:50 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
-      "link": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
-      "date": "Wed, 16 Dec 2026 09:19:00 +0000"
+      "title": "Trump and Xi’s G20 body language: warm friendship or political theatre?",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378337/trump-and-xis-g20-body-language-warm-friendship-or-political-theatre",
+      "date": "Wed, 16 Dec 2026 12:00:10 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Latinoamérica21",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "La vara con que se mide a una presidenta",
+      "link": "https://latinoamerica21.com/es/la-vara-con-que-se-mide-a-una-presidenta/",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "A Republican answer to the healthcare affordability crisis",
+      "link": "https://thehill.com/opinion/healthcare/6280429-a-republican-answer-to-the-healthcare-affordability-crisis/",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Truck driver texted wife 'I've hit a black' after killing Aboriginal man",
-      "link": "https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018",
-      "date": "Wed, 16 Dec 2026 09:18:59 +0000"
+      "title": "MJF Talks AEW Revolution 2027 In LA, Mick Foley And Kyle Fletcher",
+      "link": "https://www.forbes.com/sites/robwolkenbrod/2026/12/16/mjf-talks-aew-revolution-2027-in-la-mick-foley-and-kyle-fletcher/",
+      "date": "Wed, 16 Dec 2026 07:00:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Cardinals’ Slugger Castoff Leaves MLB Shortly After Lockout",
+      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/16/cardinals-slugger-castoff-leaves-mlb-shortly-after-lockout/",
+      "date": "Wed, 16 Dec 2026 07:00:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Breastfeeding Lasts Longer Now, So Willow Is Selling More Than Pumps",
+      "link": "https://www.forbes.com/sites/geristengel/2026/12/16/breastfeeding-lasts-longer-now-so-willow-is-selling-more-than-pumps/",
+      "date": "Wed, 16 Dec 2026 06:59:34 -0500"
     },
     {
       "fuente": "The Moscow Times",
       "region": "Rusia",
       "tipo": "noticia",
-      "title": "Worker Killed in Ukrainian Rocket Attack on Perm Region",
-      "link": "https://www.themoscowtimes.com/2026/12/16/worker-killed-in-ukrainian-rocket-attack-on-perm-region-a812537",
-      "date": "Wed, 16 Dec 2026 09:18:56 GMT"
+      "title": "Exiled Journalist Alexander Nevzorov and Wife Jailed in Absentia on ‘Extremism’ Charges",
+      "link": "https://www.themoscowtimes.com/2026/12/16/exiled-journalist-alexander-nevzorov-and-wife-jailed-in-absentia-on-extremism-a812540",
+      "date": "Wed, 16 Dec 2026 11:54:45 GMT"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
       "tipo": "noticia",
-      "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
-      "link": "https://www.dawn.com/news/2051634/security-forces-kill-11-terrorists-in-north-waziristan-dislodge-prevailing-threat-ispr",
-      "date": "Wed, 16 Dec 2026 14:16:43 +0500"
+      "title": "Kazakhstan Could Become Central Asia’s Food Reserve Hub",
+      "link": "https://timesca.com/kazakhstan-could-become-a-hub-for-central-asia-regional-food-reserve/",
+      "date": "Wed, 16 Dec 2026 11:52:22 +0000"
     },
     {
       "fuente": "AllAfrica",
       "region": "África",
       "tipo": "noticia",
-      "title": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
-      "link": "https://allafrica.com/stories/202612160213.html",
-      "date": "Wed, 16 Dec 2026 09:15:17 GMT"
+      "title": "Liberia: U.S. Threatens to Withhold Liberia Compact Aid Over Controversial Energy Deal",
+      "link": "https://allafrica.com/stories/202612160356.html",
+      "date": "Wed, 16 Dec 2026 11:48:22 GMT"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Over 8,300 PHCs now receive direct funding – FG",
-      "link": "https://www.premiumtimesng.com/health/health-news/932848-over-8300-phcs-now-receive-direct-funding-fg.html",
-      "date": "Wed, 16 Dec 2026 09:13:42 +0000"
+      "title": "Investors bid ₦1.28 trillion for FGN bonds; DMO allots ₦1.18 trillion",
+      "link": "https://www.premiumtimesng.com/business/business-news/932904-investors-bid-%e2%82%a61-28-trillion-for-fgn-bonds-dmo-allots-%e2%82%a61-18-trillion.html",
+      "date": "Wed, 16 Dec 2026 11:46:38 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Sea turtles were ‘healthy and full’ before they washed up dead on Romblon shores",
+      "link": "https://www.rappler.com/philippines/luzon/marine-sea-turtles-healthy-before-washed-up-dead-romblon-shores/",
+      "date": "Wed, 16 Dec 2026 19:46:15 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "For Whom The Bill Tolls As Shoppers Face January Comedown Over BNPL",
+      "link": "https://www.forbes.com/sites/markfaithfull/2026/12/16/for-whom-the-bill-tolls-as-shoppers-face-january-comedown-over-bnpl/",
+      "date": "Wed, 16 Dec 2026 06:44:16 -0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Osimhen sweeps Turkish Football Awards, wins third major individual honour",
+      "link": "https://www.premiumtimesng.com/sports/football/932902-osimhen-sweeps-turkish-football-awards-wins-third-major-individual-honour.html",
+      "date": "Wed, 16 Dec 2026 11:34:31 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Pageantry, grief and a final farewell: Thais honour Queen Sirikit",
-      "link": "https://www.scmp.com/week-asia/people/article/3378316/pageantry-grief-and-final-farewell-thais-honour-queen-sirikit",
-      "date": "Wed, 16 Dec 2026 09:12:12 +0000"
+      "title": "4 Hongkongers suffer carbon monoxide poisoning in 2 hotpot-linked cases",
+      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378343/4-hongkongers-suffer-carbon-monoxide-poisoning-2-hotpot-linked-cases",
+      "date": "Wed, 16 Dec 2026 11:31:42 +0000"
     },
     {
-      "fuente": "Al Jazeera",
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Online banking services suffer December 15 outage",
+      "link": "https://www.rappler.com/technology/online-banking-services-outage-december-15-2026/",
+      "date": "Wed, 16 Dec 2026 19:30:47 +0800"
+    },
+    {
+      "fuente": "Al-Monitor",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-      "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 09:11:53 +0000"
+      "tipo": "opinion",
+      "title": "Israel PM vows crackdown after 'racist' anti-Arab riot",
+      "link": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-crackdown-after-racist-anti-arab-riot",
+      "date": "2026-12-16T06:30:26-0500"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Wellington's new 'bendy buses' to roll out on city streets early next year",
-      "link": "https://www.rnz.co.nz/news/regional/3235378/wellington-s-new-bendy-buses-to-roll-out-on-city-streets-early-next-year",
-      "date": "Wed, 16 Dec 2026 22:03:45 +1300"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Yacht Bay at HK$100b Skytopia project attracts strong global interest",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378313/yacht-bay-hk100b-skytopia-project-attracts-strong-global-interest",
-      "date": "Wed, 16 Dec 2026 09:03:10 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Rawalpindi ATC again defers verdict in Nov 2024 protest case involving Aleema Khan until Jan 16",
-      "link": "https://www.dawn.com/news/2051636/rawalpindi-atc-again-defers-verdict-in-nov-2024-protest-case-involving-aleema-khan-until-jan-16",
-      "date": "Wed, 16 Dec 2026 13:57:04 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Mapping the growing threats facing mosques across the US",
-      "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 08:56:33 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India's crude oil imports fall 16% in November to lowest since August",
-      "link": "https://www.business-standard.com/economy/news/india-s-crude-oil-imports-fall-16-in-november-to-lowest-since-august-126121600595_1.html",
-      "date": "Wed, 16 Dec 2026 14:17:26 +0530"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Bibigul Tulegenova at 97: Lifetime Devoted to Music and Generations of Artists",
-      "link": "https://astanatimes.com/2026/12/bibigul-tulegenova-at-97-lifetime-devoted-to-music-and-generations-of-artists/",
-      "date": "2026-12-16T08:47:15Z"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Lawmakers urge govt to issue clear policy statement on suspension of UBL operations in UAE",
-      "link": "https://www.dawn.com/news/2051628/lawmakers-urge-govt-to-issue-clear-policy-statement-on-suspension-of-ubl-operations-in-uae",
-      "date": "Wed, 16 Dec 2026 13:44:05 +0500"
-    },
-    {
-      "fuente": "Voxeurop",
+      "fuente": "ECFR",
       "region": "Europa",
       "tipo": "opinion",
-      "title": "Copper: a stubbornly useful metal inspires theft and innovation",
-      "link": "https://voxeurop.eu/en/copper-metal-theft-innovation/",
-      "date": "Wed, 16 Dec 2026 08:42:36 +0000"
+      "title": "Rage bait: How information warfare is undermining peace efforts in Africa",
+      "link": "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa/",
+      "date": "Wed, 16 Dec 2026 11:30:15 +0000"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Luistro compares Sara Duterte to ampaw: Hard on the outside, hollow on the inside",
-      "link": "https://www.rappler.com/philippines/luistro-compares-sara-duterte-ampaw-closing-arguments-impeachment-trial/",
-      "date": "Wed, 16 Dec 2026 16:34:58 +0800"
+      "title": "Pastor Bolaji Idowu’s accuser gains 66,066 Instagram followers in three days",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932896-pastor-bolaji-idowus-accuser-gains-66066-instagram-followers-in-three-days.html",
+      "date": "Wed, 16 Dec 2026 11:26:33 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "We tracked influencer Lily Jay's trail of deceit across the world",
-      "link": "https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596",
-      "date": "Wed, 16 Dec 2026 08:32:24 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 08:17:07 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "A hard fight and a powerful legacy: 50 years of the NT Land Rights Act",
-      "link": "https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982",
-      "date": "Wed, 16 Dec 2026 08:10:31 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
-      "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 08:01:55 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "FACT CHECK: Robin Padilla not prohibited from voting in Sara Duterte trial",
-      "link": "https://www.rappler.com/newsbreak/fact-check/robin-padilla-not-prohibited-voting-sara-duterte-impeachment-trial/",
-      "date": "Wed, 16 Dec 2026 16:00:00 +0800"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "For Aeta elder, Pax Silica brings familiar fears",
-      "link": "https://www.rappler.com/business/aeta-elder-nelson-de-guzman-pax-silica-bill/",
-      "date": "Wed, 16 Dec 2026 16:00:00 +0800"
+      "title": "How counter-revolution upended the region - yet failed to restore fear",
+      "link": "https://www.middleeasteye.net/opinion/how-counter-revolution-upended-region-yet-failed-restore-fear",
+      "date": "Wed, 16 Dec 2026 11:22:19 +0000"
     },
     {
       "fuente": "Business Standard",
       "region": "India",
       "tipo": "noticia",
-      "title": "India-US trade deal may lift LPG, LNG imports, but not shift crude sourcing",
-      "link": "https://www.business-standard.com/economy/news/india-us-trade-deal-may-lift-lpg-lng-imports-but-not-shift-crude-sourcing-126121600483_1.html",
-      "date": "Wed, 16 Dec 2026 13:09:10 +0530"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "New Zealand Cow Tech Unicorn Halter More Than Doubles Valuation To $5.3 Billion In Funding Round",
-      "link": "https://www.forbes.com/sites/zinnialee/2026/12/16/new-zealand-cow-tech-unicorn-halter-more-than-doubles-valuation-to-53-billion-in-funding-round/",
-      "date": "Wed, 16 Dec 2026 02:35:39 -0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Pico y placa en Bucaramanga para el miércoles 16 de diciembre de 2026: horarios y placas con restricción",
-      "link": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-el-miercoles-16-de-diciembre-de-2026-horarios-y-placas-con-restriccion-3609507",
-      "date": "2026-12-16T02:30:00-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Pico y placa en Cali para el miércoles 16 de diciembre de 2026: estos son los carros que no pueden circular",
-      "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-el-miercoles-16-de-diciembre-de-2026-estos-son-los-carros-que-no-pueden-circular-3609500",
-      "date": "2026-12-16T02:30:00-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Pico y placa en Pereira para el miércoles 16 de diciembre de 2026: estos carros y motos no podrán circular",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-miercoles-16-de-diciembre-de-2026-estos-carros-y-motos-no-podran-circular-3609490",
-      "date": "2026-12-16T02:30:00-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Pico y placa en Medellín para el miércoles 16 de diciembre de 2026: restricciones para carros, motos y taxis",
-      "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-miercoles-16-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3609460",
-      "date": "2026-12-16T02:30:00-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "date": "Wed, 16 Dec 2026 20:28:39 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "New Zealand slides down global cybersecurity rankings",
-      "link": "https://www.rnz.co.nz/news/political/3231941/new-zealand-slides-down-global-cybersecurity-rankings",
-      "date": "Wed, 16 Dec 2026 20:24:13 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Jensen Huang’s Sworn Testimony Under Scrutiny After Reported Revelations Of More Affairs",
-      "link": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/",
-      "date": "Wed, 16 Dec 2026 02:21:51 -0500"
+      "title": "Centre clears 59 CBG projects worth ₹5,000 crore under GOBARdhan scheme",
+      "link": "https://www.business-standard.com/economy/news/centre-clears-59-cbg-projects-worth-5-000-crore-under-gobardhan-scheme-126121600888_1.html",
+      "date": "Wed, 16 Dec 2026 16:47:34 +0530"
     }
   ],
   "feeds_status": [
