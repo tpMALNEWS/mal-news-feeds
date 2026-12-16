@@ -1,135 +1,55 @@
 {
-  "generated": "2026-12-16T12:37:38.571Z",
+  "generated": "2026-12-16T15:30:15.191Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "UK’s Israel policy ‘reset’ still violates international law, says leading British scholar",
-      "link": "https://www.middleeasteye.net/video/uks-israel-policy-reset-still-violates-international-law-says-leading-legal-scholar",
-      "date": "Wed, 16 Dec 2026 12:34:44 +0000"
+      "title": "2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal",
+      "link": "https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html",
+      "date": "Wed, 16 Dec 2026 15:27:45 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Rampant Islamophobia",
-      "link": "https://www.dawn.com/news/2051564/rampant-islamophobia",
-      "date": "Wed, 16 Dec 2026 17:31:30 +0500"
+      "title": "Khelif empowering a new generation of female boxers",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 15:25:20 +0000"
     },
     {
       "fuente": "Al-Monitor",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "In Eisenkot's hometown, pride over Israel's first Sephardic PM",
-      "link": "https://www.al-monitor.com/originals/2026/12/eisenkots-hometown-pride-over-israels-first-sephardic-pm",
-      "date": "2026-12-16T07:30:28-0500"
+      "title": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15",
+      "date": "2026-12-16T10:17:36-0500"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Britain’s crumbling institutions leave it lagging behind China in AI era",
-      "link": "https://www.scmp.com/opinion/world-opinion/article/3378165/britains-crumbling-institutions-leave-it-lagging-behind-china-ai-era",
-      "date": "Wed, 16 Dec 2026 12:30:06 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Sri Lanka's Matheesha Pathirana breaks IPL auction record, Kolkata sign Ben Stokes",
-      "link": "https://www.dawn.com/news/2051655/sri-lankas-matheesha-pathirana-breaks-ipl-auction-record-kolkata-sign-ben-stokes",
-      "date": "Wed, 16 Dec 2026 17:30:04 +0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "That AR-15 case isn't everything: Gun owners just took a hit in Oregon",
-      "link": "https://thehill.com/opinion/judiciary/6281176-oregon-magazine-ban-upheld/",
-      "date": "Wed, 16 Dec 2026 12:30:00 +0000"
+      "title": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15",
+      "date": "2026-12-16T10:17:36-0500"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Former U.S. Presidential Candidate Adlai Stevenson’s Visit to Soviet Kazakhstan in 1958",
-      "link": "https://timesca.com/former-u-s-presidential-candidate-adlai-stevensons-visit-to-soviet-kazakhstan-in-1958/",
-      "date": "Wed, 16 Dec 2026 12:26:12 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
-      "link": "https://www.rappler.com/world/middle-east/israel-eisenkot-crackdown-anti-government-protests/",
-      "date": "Wed, 16 Dec 2026 20:21:14 +0800"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Status check on Congress's final legislative push",
-      "link": "https://thehill.com/newsletters/morning-report/6284016-house-senate-gop-status-check-ndaa-farm-bill-fisa-college-sports-trump-administration-g20/",
-      "date": "Wed, 16 Dec 2026 12:20:41 +0000"
+      "title": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15",
+      "date": "2026-12-16T10:17:36-0500"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "APC’s massive show in Atiku’s backyard, By Abdulaziz Abdulaziz",
-      "link": "https://www.premiumtimesng.com/promoted/932907-apcs-massive-show-in-atikus-backyard-by-abdulaziz-abdulaziz.html",
-      "date": "Wed, 16 Dec 2026 12:20:21 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Temblor hoy en Colombia | Reportan sismo de magnitud 3,1 en Tolima durante la mañana de este miércoles 16 de diciembre: profundidad",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-3-1-en-tolima-durante-la-manana-de-este-miercoles-16-de-diciembre-profundidad-3609705",
-      "date": "2026-12-16T07:18:41-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
+      "fuente": "Al-Monitor",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UK seeks to block Hamas challenge against terrorist designation",
-      "link": "https://www.middleeasteye.net/news/uk-seeks-block-hamas-challenge-against-designation-terrorist-designation",
-      "date": "Wed, 16 Dec 2026 12:13:30 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-      "link": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 12:10:26 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "NZ residents told to stock three days of essentials amid cyber threats",
-      "link": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
-      "date": "Wed, 16 Dec 2026 12:08:01 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Indigenous protesters storm Indian state parliament",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 12:05:50 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
-      "link": "https://www.middleeasteye.net/news/newborn-conjoined-twins-die-amid-israeli-aid-travel-restrictions",
-      "date": "Wed, 16 Dec 2026 12:04:20 +0000"
+      "tipo": "opinion",
+      "title": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15",
+      "date": "2026-12-16T10:17:36-0500"
     },
     {
       "fuente": "Rappler",
@@ -137,191 +57,271 @@
       "tipo": "noticia",
       "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
       "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-      "date": "Wed, 16 Dec 2026 20:04:20 +0800"
+      "date": "Wed, 16 Dec 2026 23:15:57 +0800"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Uzbekistan Gas Supplies Fall 12%, Prompting Winter Restrictions",
-      "link": "https://timesca.com/uzbekistan-gas-shortages-winter-supply-decline/",
-      "date": "Wed, 16 Dec 2026 12:03:05 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China slams US envoy to New Zealand over ‘inappropriate’ warnings on ties with Beijing",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378347/china-slams-us-envoy-new-zealand-over-inappropriate-warnings-ties-beijing",
-      "date": "Wed, 16 Dec 2026 12:02:35 +0000"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Opinion: Kazakhstan Independence Day at 35 – A Holiday in Transition",
-      "link": "https://timesca.com/kazakhstan-independence-day-35-years/",
-      "date": "Wed, 16 Dec 2026 12:01:50 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Trump and Xi’s G20 body language: warm friendship or political theatre?",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378337/trump-and-xis-g20-body-language-warm-friendship-or-political-theatre",
-      "date": "Wed, 16 Dec 2026 12:00:10 +0000"
-    },
-    {
-      "fuente": "Latinoamérica21",
+      "fuente": "El Tiempo",
       "region": "LATAM",
-      "tipo": "opinion",
-      "title": "La vara con que se mide a una presidenta",
-      "link": "https://latinoamerica21.com/es/la-vara-con-que-se-mide-a-una-presidenta/",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "A Republican answer to the healthcare affordability crisis",
-      "link": "https://thehill.com/opinion/healthcare/6280429-a-republican-answer-to-the-healthcare-affordability-crisis/",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
       "tipo": "noticia",
-      "title": "MJF Talks AEW Revolution 2027 In LA, Mick Foley And Kyle Fletcher",
-      "link": "https://www.forbes.com/sites/robwolkenbrod/2026/12/16/mjf-talks-aew-revolution-2027-in-la-mick-foley-and-kyle-fletcher/",
-      "date": "Wed, 16 Dec 2026 07:00:00 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Cardinals’ Slugger Castoff Leaves MLB Shortly After Lockout",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/16/cardinals-slugger-castoff-leaves-mlb-shortly-after-lockout/",
-      "date": "Wed, 16 Dec 2026 07:00:00 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Breastfeeding Lasts Longer Now, So Willow Is Selling More Than Pumps",
-      "link": "https://www.forbes.com/sites/geristengel/2026/12/16/breastfeeding-lasts-longer-now-so-willow-is-selling-more-than-pumps/",
-      "date": "Wed, 16 Dec 2026 06:59:34 -0500"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Exiled Journalist Alexander Nevzorov and Wife Jailed in Absentia on ‘Extremism’ Charges",
-      "link": "https://www.themoscowtimes.com/2026/12/16/exiled-journalist-alexander-nevzorov-and-wife-jailed-in-absentia-on-extremism-a812540",
-      "date": "Wed, 16 Dec 2026 11:54:45 GMT"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan Could Become Central Asia’s Food Reserve Hub",
-      "link": "https://timesca.com/kazakhstan-could-become-a-hub-for-central-asia-regional-food-reserve/",
-      "date": "Wed, 16 Dec 2026 11:52:22 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Liberia: U.S. Threatens to Withhold Liberia Compact Aid Over Controversial Energy Deal",
-      "link": "https://allafrica.com/stories/202612160356.html",
-      "date": "Wed, 16 Dec 2026 11:48:22 GMT"
+      "title": "Falsificaban escrituras para adueñarse de predios en La Ceja y pedir créditos millonarios: así cayó esta red de estafadores en Antioquia",
+      "link": "https://www.eltiempo.com/colombia/medellin/falsificaban-escrituras-para-aduenarse-de-predios-en-la-ceja-y-pedir-creditos-millonarios-asi-cayo-esta-red-de-estafadores-en-antioquia-3609760",
+      "date": "2026-12-16T10:09:39-05:00"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Investors bid ₦1.28 trillion for FGN bonds; DMO allots ₦1.18 trillion",
-      "link": "https://www.premiumtimesng.com/business/business-news/932904-investors-bid-%e2%82%a61-28-trillion-for-fgn-bonds-dmo-allots-%e2%82%a61-18-trillion.html",
-      "date": "Wed, 16 Dec 2026 11:46:38 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Sea turtles were ‘healthy and full’ before they washed up dead on Romblon shores",
-      "link": "https://www.rappler.com/philippines/luzon/marine-sea-turtles-healthy-before-washed-up-dead-romblon-shores/",
-      "date": "Wed, 16 Dec 2026 19:46:15 +0800"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "For Whom The Bill Tolls As Shoppers Face January Comedown Over BNPL",
-      "link": "https://www.forbes.com/sites/markfaithfull/2026/12/16/for-whom-the-bill-tolls-as-shoppers-face-january-comedown-over-bnpl/",
-      "date": "Wed, 16 Dec 2026 06:44:16 -0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Osimhen sweeps Turkish Football Awards, wins third major individual honour",
-      "link": "https://www.premiumtimesng.com/sports/football/932902-osimhen-sweeps-turkish-football-awards-wins-third-major-individual-honour.html",
-      "date": "Wed, 16 Dec 2026 11:34:31 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "4 Hongkongers suffer carbon monoxide poisoning in 2 hotpot-linked cases",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378343/4-hongkongers-suffer-carbon-monoxide-poisoning-2-hotpot-linked-cases",
-      "date": "Wed, 16 Dec 2026 11:31:42 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Online banking services suffer December 15 outage",
-      "link": "https://www.rappler.com/technology/online-banking-services-outage-december-15-2026/",
-      "date": "Wed, 16 Dec 2026 19:30:47 +0800"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel PM vows crackdown after 'racist' anti-Arab riot",
-      "link": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-crackdown-after-racist-anti-arab-riot",
-      "date": "2026-12-16T06:30:26-0500"
-    },
-    {
-      "fuente": "ECFR",
-      "region": "Europa",
-      "tipo": "opinion",
-      "title": "Rage bait: How information warfare is undermining peace efforts in Africa",
-      "link": "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa/",
-      "date": "Wed, 16 Dec 2026 11:30:15 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Pastor Bolaji Idowu’s accuser gains 66,066 Instagram followers in three days",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/932896-pastor-bolaji-idowus-accuser-gains-66066-instagram-followers-in-three-days.html",
-      "date": "Wed, 16 Dec 2026 11:26:33 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "How counter-revolution upended the region - yet failed to restore fear",
-      "link": "https://www.middleeasteye.net/opinion/how-counter-revolution-upended-region-yet-failed-restore-fear",
-      "date": "Wed, 16 Dec 2026 11:22:19 +0000"
+      "title": "Vice-chancellor raises alarm over low participation of Akwa Ibom students in NELFUND",
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/932944-vice-chancellor-raises-alarm-over-low-participation-of-akwa-ibom-students-in-nelfund.html",
+      "date": "Wed, 16 Dec 2026 15:08:44 +0000"
     },
     {
       "fuente": "Business Standard",
       "region": "India",
       "tipo": "noticia",
-      "title": "Centre clears 59 CBG projects worth ₹5,000 crore under GOBARdhan scheme",
-      "link": "https://www.business-standard.com/economy/news/centre-clears-59-cbg-projects-worth-5-000-crore-under-gobardhan-scheme-126121600888_1.html",
-      "date": "Wed, 16 Dec 2026 16:47:34 +0530"
+      "title": "FM calls for global expansion of Indian audit firms, flags consolidation",
+      "link": "https://www.business-standard.com/economy/news/fm-calls-for-global-expansion-of-indian-audit-firms-flags-consolidation-126121601376_1.html",
+      "date": "Wed, 16 Dec 2026 20:38:05 +0530"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli military ‘inadvertently’ strikes UN facility in southern Syria",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-inadvertently-strikes-un-facility-southern-syria",
+      "date": "Wed, 16 Dec 2026 15:07:03 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Cotton, Warner ask DNI for intelligence on semiconductor diversions going back to 2020",
+      "link": "https://thehill.com/homenews/senate/6284438-senate-probes-gpu-diversion-china/",
+      "date": "Wed, 16 Dec 2026 15:05:47 +0000"
+    },
+    {
+      "fuente": "Project Syndicate",
+      "region": "Global",
+      "tipo": "opinion",
+      "title": "A Global Partnership That Can Work",
+      "link": "https://www.project-syndicate.org/commentary/eu-should-expand-clean-trade-investment-partnership-beyond-south-africa-by-pierre-leturcq-and-mahendra-shunmoogam-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en",
+      "date": "Wed, 16 Dec 2026 15:03:06 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "JUST IN: South-east APC expels Rochas Okorocha, gives reasons",
+      "link": "https://www.premiumtimesng.com/regional/ssouth-east/932945-just-in-south-east-apc-expels-rochas-okorocha-gives-reasons.html",
+      "date": "Wed, 16 Dec 2026 15:03:01 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
+      "date": "Wed, 16 Dec 2026 15:02:20 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Supreme Court agrees to hear DOJ appeal on E. Jean Carroll verdict",
+      "link": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+      "date": "Wed, 16 Dec 2026 15:02:12 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China’s ‘common destiny’ or Trump’s ‘America first’? A lesson in evolution",
+      "link": "https://www.scmp.com/news/china/science/article/3378320/chinas-common-destiny-or-trumps-america-first-lesson-evolution",
+      "date": "Wed, 16 Dec 2026 15:00:06 +0000"
+    },
+    {
+      "fuente": "The Narwhal",
+      "region": "Canadá",
+      "tipo": "noticia",
+      "title": "Is spending $400 million on planes the fix for B.C.’s worsening wildfire seasons?",
+      "link": "https://thenarwhal.ca/bc-wildfire-action-plan-concerns/?utm_source=rss",
+      "date": "Wed, 16 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The dangerous illusion of Congress’s new aviation safety bill",
+      "link": "https://thehill.com/opinion/congress-blog/6281722-rotor-act-aviation-safety/",
+      "date": "Wed, 16 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Erdogan: We will see whether new Israeli government abandons 'regime of brutality' in Gaza",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/erdogan-we-will-see-whether-new-israeli-government-abandons-regime",
+      "date": "Wed, 16 Dec 2026 14:59:03 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+      "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 14:58:11 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Nigeria: Nigeria's G20 Trade Hits $100bn, 80 Percent of Total, Says Oyedele",
+      "link": "https://allafrica.com/stories/202612160562.html",
+      "date": "Wed, 16 Dec 2026 14:56:21 GMT"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378368/i-dont-drink-iced-milk-tea-alice-mak-debunks-ai-images-her-dining-alone",
+      "date": "Wed, 16 Dec 2026 14:56:18 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Most now support government-run healthcare: Gallup",
+      "link": "https://thehill.com/policy/healthcare/6284267-most-support-government-run-healthcare-gallup-survey/",
+      "date": "Wed, 16 Dec 2026 14:56:01 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Papuan protesters clash with Indonesian police after deadly riots",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 14:55:08 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Puerto Colombia les dijo a los dueños de predios en Villa Campestre y el Corredor Universitario que el predial 2027 se paga allá",
+      "link": "https://www.eltiempo.com/colombia/barranquilla/puerto-colombia-les-dijo-a-los-duenos-de-predios-en-villa-campestre-y-el-corredor-universitario-que-el-predial-2027-se-paga-alla-3609735",
+      "date": "2026-12-16T09:55:00-05:00"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "2027: PDP sues Gombe APC governorship candidate over certificates",
+      "link": "https://www.premiumtimesng.com/regional/nnorth-east/932941-2027-pdp-sues-gombe-apc-governorship-candidate-over-certificates.html",
+      "date": "Wed, 16 Dec 2026 14:54:31 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Kenya: U.S. Woman Appeals to Kenya Over Hundreds of Thousands of Dollars Lost in Alleged Online Scam",
+      "link": "https://allafrica.com/stories/202612160559.html",
+      "date": "Wed, 16 Dec 2026 14:54:17 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel ‘inadvertently’ fires on UN post in Syria, UN sources say 2 killed",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 14:53:16 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure",
+      "link": "https://allafrica.com/stories/202612160557.html",
+      "date": "Wed, 16 Dec 2026 14:52:59 GMT"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Somalia: Uganda Plans to Withdraw All Troops From Somalia By August 2027",
+      "link": "https://allafrica.com/stories/202612160556.html",
+      "date": "Wed, 16 Dec 2026 14:52:39 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/conjoined-twins-die-gaza-israeli-siege-blocks-medical-evacuation",
+      "date": "Wed, 16 Dec 2026 14:49:33 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Militants launch deadly attack in Pakistan days after killing an Australian",
+      "link": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552",
+      "date": "Wed, 16 Dec 2026 14:46:23 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "BCCI threatens lifetime bans for Jansen, Marsh and Livingstone over IPL withdrawals",
+      "link": "https://www.dawn.com/news/2051608/bcci-threatens-lifetime-bans-for-jansen-marsh-and-livingstone-over-ipl-withdrawals",
+      "date": "Wed, 16 Dec 2026 19:45:53 +0500"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Russia Again Extends Deadline to Sell Exxon’s Former Stake in Sakhalin-1",
+      "link": "https://www.themoscowtimes.com/2026/12/16/russia-again-extends-deadline-to-sell-exxons-former-stake-in-sakhalin-1-a812542",
+      "date": "Wed, 16 Dec 2026 14:44:37 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UK seeks to block Hamas challenge against terrorist designation",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-seeks-block-hamas-challenge-against-terrorist-designation",
+      "date": "Wed, 16 Dec 2026 14:40:25 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "FACT CHECK: Supreme Court did not dismiss Sara Duterte’s impeachment trial",
+      "link": "https://www.rappler.com/newsbreak/fact-check/supreme-court-not-dismiss-sara-duterte-impeachment-trial/",
+      "date": "Wed, 16 Dec 2026 22:39:40 +0800"
+    },
+    {
+      "fuente": "ECFR",
+      "region": "Europa",
+      "tipo": "opinion",
+      "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
+      "link": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/",
+      "date": "Wed, 16 Dec 2026 14:34:49 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+      "link": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
+      "date": "Wed, 16 Dec 2026 19:33:00 +0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "This $650 Million Omaha Money Manager Leans Into Buffettisms",
+      "link": "https://www.forbes.com/sites/sofiachierchio/2026/12/16/this-650-million-omaha-money-manager-leans-into-buffettisms/",
+      "date": "Wed, 16 Dec 2026 09:30:00 -0500"
     }
   ],
   "feeds_status": [
