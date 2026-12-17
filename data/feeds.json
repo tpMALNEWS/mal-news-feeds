@@ -1,167 +1,159 @@
 {
-  "generated": "2026-12-17T06:37:39.269Z",
+  "generated": "2026-12-17T09:36:44.767Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "UAE introduces 10-day matrimonial leave for federal govt employees",
+      "link": "https://www.dawn.com/news/2051857/uae-introduces-10-day-matrimonial-leave-for-federal-govt-employees",
+      "date": "Thu, 17 Dec 2026 14:34:03 +0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Nepal demands investigation after Israeli attack kills four UN peacekeepers in Syria",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepal-demands-investigation-after-israeli-attack-kills-four-un",
+      "date": "Thu, 17 Dec 2026 09:33:53 +0000"
+    },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
       "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
       "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-      "date": "Thu, 17 Dec 2026 14:35:55 +0800"
+      "date": "Thu, 17 Dec 2026 17:31:40 +0800"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Auckland mayor Wayne Brown to undertake conflict resolution training after controversy",
-      "link": "https://www.rnz.co.nz/news/political/3247596/auckland-mayor-wayne-brown-to-undertake-conflict-resolution-training-after-controversy",
-      "date": "Thu, 17 Dec 2026 19:35:27 +1300"
+      "title": "Chinese investment in East Timor declines after offshore field runs out of gas: analysts",
+      "link": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
+      "date": "Thu, 17 Dec 2026 09:30:07 +0000"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
+      "fuente": "Astana Times",
+      "region": "Asia central",
       "tipo": "noticia",
-      "title": "Bangko Sentral hikes interest rates to 5.75% to fight stubborn inflation",
-      "link": "https://www.rappler.com/business/bangko-sentral-pilipinas-monetary-policy-interest-rates-december-2026/",
-      "date": "Thu, 17 Dec 2026 14:34:20 +0800"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Driver jailed for hitting two schoolboys has sentence appeal dismissed",
-      "link": "https://www.abc.net.au/news/2026-12-17/driver-jailed-over-schoolboys-appeal-dismissed/107513424",
-      "date": "Thu, 17 Dec 2026 06:31:31 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "After a bad year, Albanese says it's not too late to win people back",
-      "link": "https://www.abc.net.au/news/2026-12-17/albanese-confident-he-can-win-australian-public-back/107502364",
-      "date": "Thu, 17 Dec 2026 06:31:12 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'Lost' driver stopped within metres of Jetstar flight in Townsville, ATSB says",
-      "link": "https://www.abc.net.au/news/2026-12-17/lost-driver-stopped-within-metres-of-townsville-jetstar-flight/107513444",
-      "date": "Thu, 17 Dec 2026 06:29:23 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Canberra GPs now allowed to diagnose ADHD and prescribe medication",
-      "link": "https://www.abc.net.au/news/2026-12-17/act-general-practitioners-diagnose-adhd-prescribe-medication/107512260",
-      "date": "Thu, 17 Dec 2026 06:27:20 +0000"
+      "title": "Astana’s Tarlan LRT Records 16 Million Passenger Trips Since Launch",
+      "link": "https://astanatimes.com/2026/12/astanas-tarlan-lrt-records-16-million-passenger-trips-since-launch/",
+      "date": "2026-12-17T09:23:12Z"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Tunisia is in revolt again, but this time it is different",
-      "link": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 06:25:33 +0000"
+      "title": "Trump vetoes Epstein files bill: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 09:22:55 +0000"
     },
     {
-      "fuente": "RNZ",
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 09:20:46 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Hold your horses: A step-by-step guide to getting a learner's licence online in Sindh and Punjab",
+      "link": "https://www.dawn.com/news/2051395/hold-your-horses-a-step-by-step-guide-to-getting-a-learners-licence-online-in-sindh-and-punjab",
+      "date": "Thu, 17 Dec 2026 14:16:48 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "date": "Thu, 17 Dec 2026 19:24:27 +1300"
+      "title": "Breaking: Philippines Senate convicts vice-president over unexplained wealth",
+      "link": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+      "date": "Thu, 17 Dec 2026 09:15:11 +0000"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Residents of Pasig’s most populous village propose waste management solutions",
-      "link": "https://www.rappler.com/moveph/pasig-pinagbuhatan-waste-management/",
-      "date": "Thu, 17 Dec 2026 14:14:10 +0800"
+      "title": "Hong Kong Housing Society to sell 3,200 subsidised flats in Kai Tak and Kwun Tong",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378478/hong-kong-housing-society-sell-3200-subsidised-flats-kai-tak-and-kwun-tong",
+      "date": "Thu, 17 Dec 2026 09:11:44 +0000"
     },
     {
-      "fuente": "AllAfrica",
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Eisenkot’s guidelines point to the demilitarized Palestinian state Israel needs - opinion",
+      "link": "https://www.jpost.com/opinion/article-918030",
+      "date": "Thu, 17 Dec 2026 09:08:46 GMT"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Water jet drenches vehicles as flushing pipe bursts in Hong Kong",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378480/water-jet-drenches-vehicles-flushing-pipe-bursts-hong-kong",
+      "date": "Thu, 17 Dec 2026 09:08:41 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Drones vs depth: why the Philippines’ submarine plan could become a ‘cost-trap’",
+      "link": "https://www.scmp.com/week-asia/politics/article/3378479/drones-vs-depth-why-philippines-submarine-plan-could-become-cost-trap",
+      "date": "Thu, 17 Dec 2026 09:08:35 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 09:07:21 +0000"
+    },
+    {
+      "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Kenya: Anthrax-Infected Hippo Meat Kills 5, Infects Dozens",
-      "link": "https://allafrica.com/stories/202612170138.html",
-      "date": "Thu, 17 Dec 2026 06:06:12 GMT"
+      "title": "FG targets single-digit inflation in 2027 as November rate falls to 13.92%",
+      "link": "https://www.premiumtimesng.com/business/business-news/933076-fg-targets-single-digit-inflation-in-2027-as-november-rate-falls-to-13-92.html",
+      "date": "Thu, 17 Dec 2026 09:05:41 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
-      "link": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
-      "date": "Thu, 17 Dec 2026 06:04:19 +0000"
-    },
-    {
-      "fuente": "Social Europe",
-      "region": "Europa",
-      "tipo": "opinion",
-      "title": "The Revolt Against Oligarchy",
-      "link": "https://www.socialeurope.eu/the-revolt-against-oligarchy",
-      "date": "Thu, 17 Dec 2026 06:00:00 +0000"
+      "title": "Airspace ban on Indian aircraft extended till Jan 24",
+      "link": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
+      "date": "Thu, 17 Dec 2026 14:04:32 +0500"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 05:59:54 +0000"
+      "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+      "link": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 09:04:16 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Trump vetoes bill to release Epstein files: ‘old, yesterday’s news’",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news",
-      "date": "Thu, 17 Dec 2026 05:50:35 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Africa: Gauteng Health Warns Against Counterfeit Alcohol - South African News Briefs - December 17, 2026",
-      "link": "https://allafrica.com/stories/202612170137.html",
-      "date": "Thu, 17 Dec 2026 05:48:43 GMT"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "2 men allegedly slashed by 2 attackers in Sheung Shui over money dispute",
-      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378426/2-men-allegedly-slashed-2-attackers-sheung-shui-over-money-dispute",
-      "date": "Thu, 17 Dec 2026 05:45:38 +0000"
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "A difficult but necessary conversation with the Palestinian people - opinion",
+      "link": "https://www.jpost.com/opinion/article-918398",
+      "date": "Thu, 17 Dec 2026 09:00:00 GMT"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Sara Duterte skips impeachment verdict",
-      "link": "https://www.rappler.com/philippines/sara-duterte-skips-impeachment-verdict-december-17-2026/",
-      "date": "Thu, 17 Dec 2026 13:45:05 +0800"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Ethan Klein’s Messages Are Worse Than You Can Imagine | The Trio",
-      "link": "https://www.thebulwark.com/p/ethan-kleins-messages-are-worse-than",
-      "date": "Thu, 17 Dec 2026 05:41:55 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Why are the Houthis targeting Yemen’s coastguard?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 05:40:54 +0000"
+      "title": "Sara Duterte ousted, perpetually barred from public office",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
+      "date": "Thu, 17 Dec 2026 16:58:22 +0800"
     },
     {
       "fuente": "RNZ",
@@ -169,159 +161,167 @@
       "tipo": "noticia",
       "title": "Privacy Commission faces massive increase in complaints as businesses battle cyber attacks",
       "link": "https://www.rnz.co.nz/news/business/3251068/privacy-commission-faces-massive-increase-in-complaints-as-businesses-battle-cyber-attacks",
-      "date": "Thu, 17 Dec 2026 18:39:57 +1300"
+      "date": "Thu, 17 Dec 2026 21:57:40 +1300"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 05:31:23 +0000"
+      "title": "Nepal demands probe into Israeli strike that killed 4 of its UN peacekeepers in Syria",
+      "link": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
+      "date": "Thu, 17 Dec 2026 13:51:40 +0500"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive",
-      "date": "Thu, 17 Dec 2026 05:30:07 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Nigeria's National Grid Collapses, Triggering Nationwide Blackout",
-      "link": "https://allafrica.com/stories/202612170119.html",
-      "date": "Thu, 17 Dec 2026 05:29:04 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Tinubu Signs Amended 2026 Budget",
-      "link": "https://allafrica.com/stories/202612170116.html",
-      "date": "Thu, 17 Dec 2026 05:29:01 GMT"
-    },
-    {
-      "fuente": "RNZ",
+      "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Iconic Nestlé's Scorched Almonds hit by 'shrinkflation', sparks backlash",
-      "link": "https://www.rnz.co.nz/news/business/3251215/iconic-nestle-s-scorched-almonds-hit-by-shrinkflation-sparks-backlash",
-      "date": "Thu, 17 Dec 2026 18:20:52 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Trump Vetoes Bill Seeking Release Of More Epstein Files",
-      "link": "https://www.forbes.com/sites/siladityaray/2026/12/17/trump-vetoes-bill-seeking-release-of-more-epstein-files/",
-      "date": "Thu, 17 Dec 2026 00:07:12 -0500"
+      "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
+      "link": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
+      "date": "Thu, 17 Dec 2026 08:47:14 +0000"
     },
     {
       "fuente": "Al-Monitor",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
-      "link": "https://www.al-monitor.com/originals/2026/12/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria",
-      "date": "2026-12-16T23:46:29-0500"
+      "title": "West Bank paramedics risk their lives trying to save others as settler violence rises",
+      "link": "https://www.al-monitor.com/originals/2026/12/west-bank-paramedics-risk-their-lives-trying-save-others-settler-violence-rises",
+      "date": "2026-12-17T03:46:29-0500"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "RNZ",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Enugu Air gets UK permission to resume London flights",
-      "link": "https://www.premiumtimesng.com/news/top-news/933054-enugu-air-gets-uk-permission-to-resume-london-flights.html",
-      "date": "Thu, 17 Dec 2026 04:43:17 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump vetoes Epstein files bill at the last minute",
-      "link": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
-      "date": "Thu, 17 Dec 2026 04:42:32 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Academics, political leaders warn against escalating violence ahead of 2027 polls",
-      "link": "https://www.premiumtimesng.com/news/more-news/933053-academics-political-leaders-warn-against-escalating-violence-ahead-of-2027-polls.html",
-      "date": "Thu, 17 Dec 2026 04:30:50 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "House passes veteran benefit bill that previously divided veterans groups",
-      "link": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
-      "date": "Thu, 17 Dec 2026 04:29:26 +0000"
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+      "date": "Thu, 17 Dec 2026 21:43:54 +1300"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "AEW Dynamite Results (Dec. 16, 2026) As Worlds End Nears",
-      "link": "https://www.forbes.com/sites/robwolkenbrod/2026/12/16/aew-dynamite-results-dec-16-2026-as-worlds-end-nears/",
-      "date": "Wed, 16 Dec 2026 23:26:25 -0500"
+      "title": "Before You Buy Enterprise AI, Ask If The Seller Uses It Too",
+      "link": "https://www.forbes.com/sites/guneyyildiz/2026/12/17/before-you-buy-enterprise-ai-ask-if-the-seller-uses-it-too/",
+      "date": "Thu, 17 Dec 2026 03:39:43 -0500"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Don’t bank on Eisenkot’s reign lasting long – opinion",
+      "link": "https://www.jpost.com/opinion/article-918296",
+      "date": "Thu, 17 Dec 2026 08:34:59 GMT"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Burnham’s BBC poll tax will break the justice system",
+      "link": "https://www.spectator.com.au/2026/12/burnhams-bbc-poll-tax-will-break-the-justice-system/",
+      "date": "Thu, 17 Dec 2026 08:32:00 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "After Netanyahu: Can Eisenkot turn Palestinian expectations into reality?",
+      "link": "https://www.jpost.com/opinion/article-918286",
+      "date": "Thu, 17 Dec 2026 08:31:17 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "'My angels did nothing wrong': A Tunisian grandmother's fight to bring her grandchildren home",
+      "link": "https://www.middleeasteye.net/news/tunisia-grandmother-fight-bring-back-family-syria",
+      "date": "Thu, 17 Dec 2026 08:30:22 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim",
+      "link": "https://www.rappler.com/newsbreak/fact-check/malou-tiquia-not-ceo-pulse-asia/",
+      "date": "Thu, 17 Dec 2026 16:29:33 +0800"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "How the Milwaukee mosque attacker was made in Britain",
+      "link": "https://www.middleeasteye.net/opinion/how-anti-muslim-terrorism-increasingly-being-made-britain",
+      "date": "Thu, 17 Dec 2026 08:27:53 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Controversial Whalers Way rocket site on Eyre Peninsula set for take-off",
+      "link": "https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282",
+      "date": "Thu, 17 Dec 2026 08:20:26 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Sacred serpent trumps Andrew Forrest in WA irrigation project",
+      "link": "https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646",
+      "date": "Thu, 17 Dec 2026 08:20:04 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan Commemorates 40th Anniversary of December 1986 Events",
+      "link": "https://astanatimes.com/2026/12/kazakhstan-commemorates-40th-anniversary-of-december-1986-events/",
+      "date": "2026-12-17T08:19:42Z"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Customs, NITDA, NCDMB: top government agencies providing quality services – PEBEC",
-      "link": "https://www.premiumtimesng.com/news/more-news/933049-customs-nitda-ncdmb-top-government-agencies-providing-quality-services-pebec.html",
-      "date": "Thu, 17 Dec 2026 04:23:39 +0000"
+      "title": "G-20: PBAT Movement commends Tinubu on Nigeria-US security partnership",
+      "link": "https://www.premiumtimesng.com/news/more-news/933071-g-20-pbat-movement-commends-tinubu-on-nigeria-us-security-partnership.html",
+      "date": "Thu, 17 Dec 2026 08:18:42 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Marvel’s ‘Avengers: Doomsday’ Rollout Is An Entertaining Disaster",
-      "link": "https://www.forbes.com/sites/danidiplacido/2026/12/16/marvels-avengers-doomsday-rollout-is-an-entertaining-disaster/",
-      "date": "Wed, 16 Dec 2026 23:21:00 -0500"
+      "title": "RESULTS: December 2026 Professional Mechanical Engineers Oral Examination/Technical Evaluation",
+      "link": "https://www.rappler.com/bulletin-board/examination-results/professional-mechanical-engineers-oral-technical-evaluation-december-2026/",
+      "date": "Thu, 17 Dec 2026 16:13:32 +0800"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakh Communications Group Tops Eastern Europe in 2026 Rankings",
+      "link": "https://astanatimes.com/2026/12/kazakhstans-dasm-group-tops-eastern-europe-creative-communications-ranking/",
+      "date": "2026-12-17T08:05:50Z"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "How Nigeria’s cybercrime law keeps journalists in and out of jail",
-      "link": "https://www.premiumtimesng.com/news/headlines/933048-how-nigerias-cybercrime-law-keeps-journalists-in-and-out-of-jail.html",
-      "date": "Thu, 17 Dec 2026 04:18:49 +0000"
+      "title": "2027: Makinde, Obi, Kwankwaso visit Plateau attack victims as group threatens election boycott",
+      "link": "https://www.premiumtimesng.com/news/top-news/933068-2027-makinde-obi-kwankwaso-visit-plateau-attack-victims-as-group-threatens-election-boycott.html",
+      "date": "Thu, 17 Dec 2026 07:54:44 +0000"
     },
     {
-      "fuente": "Crikey",
-      "region": "Oceanía",
+      "fuente": "AllAfrica",
+      "region": "África",
       "tipo": "noticia",
-      "title": "And Australia’s worst company this year is…",
-      "link": "https://www.crikey.com.au/2026/12/17/crikey-alan-bond-award-corporate-misconduct-2026-winner/",
-      "date": "Thu, 17 Dec 2026 04:12:41 +0000"
+      "title": "Nigeria: Lagos Begins Construction of One-Million-Gallon Water Scheme for Island Residents",
+      "link": "https://allafrica.com/stories/202612170166.html",
+      "date": "Thu, 17 Dec 2026 07:44:29 GMT"
     },
     {
-      "fuente": "Crikey",
-      "region": "Oceanía",
+      "fuente": "AllAfrica",
+      "region": "África",
       "tipo": "noticia",
-      "title": "The winners of the Arsehat and Person of the Year awards are…",
-      "link": "https://www.crikey.com.au/2026/12/17/crikey-arsehat-of-the-year-person-of-the-year/",
-      "date": "Thu, 17 Dec 2026 04:08:15 +0000"
-    },
-    {
-      "fuente": "Crikey",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Who was this year’s most effective politician?",
-      "link": "https://www.crikey.com.au/2026/12/17/crikey-awards-politician-of-the-year-2026/",
-      "date": "Thu, 17 Dec 2026 04:06:40 +0000"
-    },
-    {
-      "fuente": "Crikey",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Who topped Crikey’s Shitstirrer Index this year? Drumroll…",
-      "link": "https://www.crikey.com.au/2026/12/17/shitstirrers-index-2026-crikey-awards-winner/",
-      "date": "Thu, 17 Dec 2026 04:06:35 +0000"
+      "title": "Nigeria: Warnings About Escalating Violence Ahead of 2027 Polls",
+      "link": "https://allafrica.com/stories/202612170165.html",
+      "date": "Thu, 17 Dec 2026 07:44:02 GMT"
     }
   ],
   "feeds_status": [
@@ -512,8 +512,8 @@
     },
     {
       "fuente": "Dawn",
-      "error": "HTTP 403",
-      "n": 0
+      "error": null,
+      "n": 4
     },
     {
       "fuente": "Rappler",
