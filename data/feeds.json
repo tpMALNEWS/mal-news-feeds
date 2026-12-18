@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-18T00:32:09.522Z",
+  "generated": "2026-12-18T03:34:23.465Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Keep calm and verify: how to guard against scammers after wave of data leaks",
-      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378528/keep-calm-and-verify-how-guard-against-scammers-after-wave-data-leaks",
-      "date": "Fri, 18 Dec 2026 00:30:08 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Tongan man arrested over disappearance of NZ woman",
-      "link": "https://www.rnz.co.nz/news/pacific/3266902/tongan-man-arrested-over-disappearance-of-nz-woman",
-      "date": "Fri, 18 Dec 2026 13:17:31 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "New tiger, Scout, arrives at Wellington Zoo",
-      "link": "https://www.rnz.co.nz/news/regional/3266892/new-tiger-scout-arrives-at-wellington-zoo",
-      "date": "Fri, 18 Dec 2026 13:16:08 +1300"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Breaking: 'No basis' extra resources would have prevented Bondi attack, report finds",
-      "link": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
-      "date": "Fri, 18 Dec 2026 00:09:03 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 00:07:56 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Aussies hunting quick wickets with Starc expected to bowl",
-      "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
-      "date": "Fri, 18 Dec 2026 00:07:37 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Gisborne Rodeo cancelled as storm damage compounds economic woes for East Coast",
-      "link": "https://www.rnz.co.nz/news/country/3266843/gisborne-rodeo-cancelled-as-storm-damage-compounds-economic-woes-for-east-coast",
-      "date": "Fri, 18 Dec 2026 13:05:03 +1300"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Emily Maitlis: two-tier feminist",
-      "link": "https://unherd.com/2026/12/emily-maitlis-two-tier-feminist/?edition=us",
-      "date": "Fri, 18 Dec 2026 00:04:10 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Burnham’s plan is 10 years too late",
-      "link": "https://unherd.com/2026/12/andys-plan-is-10-years-too-late/?edition=us",
-      "date": "Fri, 18 Dec 2026 00:03:55 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "How France lost its soul",
-      "link": "https://unherd.com/2026/12/how-france-lost-its-soul/?edition=us",
-      "date": "Fri, 18 Dec 2026 00:02:13 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "State Department takes systems offline over potential data breach: Report",
-      "link": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
-      "date": "Fri, 18 Dec 2026 00:01:21 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Howard Lutnick Throws the Entire Trump Cabinet Under the Bus (w/ Sam Stein)",
-      "link": "https://www.thebulwark.com/p/howard-lutnick-throws-the-entire",
-      "date": "Fri, 18 Dec 2026 00:01:20 GMT"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Christopher Rodriguez needed a dad",
-      "link": "https://unherd.com/2026/12/christopher-rodriguez-needed-a-dad/?edition=us",
-      "date": "Fri, 18 Dec 2026 00:00:36 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "SA budget remains in black but final cost for new hospital still uncertain",
-      "link": "https://www.abc.net.au/news/2026-12-18/sa-mid-year-budget-review/107514988",
-      "date": "Fri, 18 Dec 2026 00:00:34 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Christmas lights tour brings festive cheer to small mining community",
-      "link": "https://www.abc.net.au/news/2026-12-18/christmas-lights-train-tours-bring-community-spirit-to-dysart/107502524",
-      "date": "Fri, 18 Dec 2026 00:00:28 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Economic ‘Dynamite’? BTS concerts in Singapore help fuel US$165 million boost",
-      "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378520/economic-dynamite-bts-concerts-singapore-help-fuel-us165-million-boost",
-      "date": "Fri, 18 Dec 2026 00:00:20 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Report scathing of council investments in Whanganui pilot academy",
-      "link": "https://www.rnz.co.nz/news/regional/3266815/report-scathing-of-council-investments-in-whanganui-pilot-academy",
-      "date": "Fri, 18 Dec 2026 13:00:11 +1300"
-    },
-    {
-      "fuente": "Lowy Interpreter",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "South Koreans learn to live without the North – maybe against it",
-      "link": "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it",
-      "date": "Fri, 18 Dec 2026 11:00:00 +1100"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 00:00:00 +0000"
+      "title": "Development hoax",
+      "link": "https://www.dawn.com/news/2052028/development-hoax",
+      "date": "Fri, 18 Dec 2026 08:27:17 +0500"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Energy crisis, BARMM elections, and everything in between: Regions in 2026",
-      "link": "https://www.rappler.com/philippines/regions-wrap-2026/",
-      "date": "Fri, 18 Dec 2026 08:00:00 +0800"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "New climate fund approves first tranche of $84m for five countries",
-      "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 23:59:52 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Howard Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible",
-      "link": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
-      "date": "Thu, 17 Dec 2026 23:57:23 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "USS George HW Bush deployment extended for third time",
-      "link": "https://thehill.com/policy/defense/6289634-navy-carrier-middle-east-extension/",
-      "date": "Thu, 17 Dec 2026 23:50:06 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
-      "link": "https://www.al-monitor.com/originals/2026/12/australian-inquiry-bondi-beach-mass-shooting-submits-final-report",
-      "date": "2026-12-17T18:46:28-0500"
-    },
-    {
-      "fuente": "Crikey",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The cracks in Australia’s defence policy: Ignoring climate change",
-      "link": "https://www.crikey.com.au/2026/12/18/climate-change-china-us-war-cracks-in-australias-defence-policy/",
-      "date": "Thu, 17 Dec 2026 23:43:52 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Tiene 14 años, muchas medallas sudamericanas y una pared en la que ya no caben más trofeos: este es Gabriel, el prodigioso ajedrecista barranquillero",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/tiene-14-anos-muchas-medallas-sudamericanas-y-una-pared-en-la-que-ya-no-caben-mas-trofeos-este-es-gabriel-el-prodigioso-ajedrecista-barranquillero-3610230",
-      "date": "2026-12-17T18:40:00-05:00"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "[READOUT] A bruising year for business, and the road ahead",
-      "link": "https://www.rappler.com/voices/newsletters/readout-philippine-economy-stock-market-problems-2026/",
-      "date": "Fri, 18 Dec 2026 07:30:00 +0800"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Prosecution basks in Sara conviction win, but new challenges arise",
-      "link": "https://www.rappler.com/philippines/prosecution-basks-win-sara-duterte-conviction-impeachment-trial/",
-      "date": "Fri, 18 Dec 2026 07:30:00 +0800"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 23:28:08 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
-      "link": "https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter/",
-      "date": "Thu, 17 Dec 2026 23:20:04 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Yemeni government forces attack Houthis west of Taiz",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-attack-houthis-west-taiz",
-      "date": "Thu, 17 Dec 2026 23:19:30 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Estas son las estrategias contra terrorismo tras ataque con explosivo que dejó a un militar muerto en Yumbo, Valle: recompensa de hasta $ 100 millones",
-      "link": "https://www.eltiempo.com/colombia/cali/estas-son-las-estrategias-contra-terrorismo-tras-ataque-con-explosivo-que-dejo-a-un-militar-muerto-en-yumbo-valle-recompensa-de-hasta-100-millones-3610206",
-      "date": "2026-12-17T18:18:25-05:00"
-    },
-    {
-      "fuente": "Crikey",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Who’s the culprit behind the latest Woolworths attack? Watch Dog is on the case!",
-      "link": "https://www.crikey.com.au/2026/12/18/woolworths-cyberattack-data-breach-pauline-hanson-cartoon/",
-      "date": "Thu, 17 Dec 2026 23:13:40 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
-      "date": "Thu, 17 Dec 2026 23:07:05 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Ejército desmanteló fábrica clandestina de explosivos para drones del Eln y disidencias de las Farc en Bolívar: incautaron 100 granadas",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ejercito-desmantelo-fabrica-clandestina-de-explosivos-para-drones-del-eln-y-disidencias-de-las-farc-en-bolivar-incautaron-100-granadas-3610224",
-      "date": "2026-12-17T18:02:09-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Atacan con drones explosivos y ráfagas de fusil la estación de Policía de Mercaderes, Cauca: el hospital local sufrió daños",
-      "link": "https://www.eltiempo.com/colombia/cali/atacan-con-drones-explosivos-y-rafagas-de-fusil-la-estacion-de-policia-de-mercaderes-cauca-el-hospital-local-sufrio-afectaciones-3610194",
-      "date": "2026-12-17T18:01:45-05:00"
+      "title": "Ramon Ang’s San Miguel is sole qualified bidder for Semirara mine",
+      "link": "https://www.rappler.com/business/ramon-ang-san-miguel-sole-qualified-bidder-semirara-mine/",
+      "date": "Fri, 18 Dec 2026 11:26:31 +0800"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "NCDMB introduces digital certificate downloads through NOGIC-JQS portal",
-      "link": "https://www.premiumtimesng.com/promoted/933271-ncdmb-introduces-digital-certificate-downloads-through-nogic-jqs-portal.html",
-      "date": "Thu, 17 Dec 2026 23:00:37 +0000"
-    },
-    {
-      "fuente": "Lowy Interpreter",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Philippines and Vietnam move closer on defence, but not in step",
-      "link": "https://www.lowyinstitute.org/the-interpreter/philippines-and-vietnam-move-closer-on-defence-but-not-in-step",
-      "date": "Fri, 18 Dec 2026 10:00:00 +1100"
+      "title": "Nigeria, US discuss extra direct flights – Minister",
+      "link": "https://www.premiumtimesng.com/news/top-news/933296-nigeria-us-discuss-extra-direct-flights-minister.html",
+      "date": "Fri, 18 Dec 2026 03:25:07 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested after subway beating",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
-      "date": "Thu, 17 Dec 2026 22:48:20 +0000"
+      "title": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million",
+      "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+      "date": "Fri, 18 Dec 2026 03:17:14 +0000"
     },
     {
-      "fuente": "Middle East Eye",
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "date": "Fri, 18 Dec 2026 11:16:29 +0800"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Trade deals with US, EU, Canada will propel economy to new heights: PM Modi",
+      "link": "https://www.business-standard.com/economy/news/trade-deals-with-us-eu-canada-will-propel-economy-to-new-heights-pm-modi-126121800071_1.html",
+      "date": "Fri, 18 Dec 2026 08:45:35 +0530"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Reframing and reorganising",
+      "link": "https://www.dawn.com/news/2052034/reframing-and-reorganising",
+      "date": "Fri, 18 Dec 2026 08:15:29 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Textile exports rise 7.21pc",
+      "link": "https://www.dawn.com/news/2052026/textile-exports-rise-721pc",
+      "date": "Fri, 18 Dec 2026 08:15:27 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/china-sought-safe-transit-houthis-red-sea-oil-shipments-report",
-      "date": "Thu, 17 Dec 2026 22:38:23 +0000"
+      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "link": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 03:11:46 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Police officer shot by fugitive Tom Phillips returns to work",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3267807/police-officer-shot-by-fugitive-tom-phillips-returns-to-work",
+      "date": "Fri, 18 Dec 2026 16:09:49 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown",
+      "date": "Fri, 18 Dec 2026 03:08:40 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Going hungry",
+      "link": "https://www.dawn.com/news/2052036/going-hungry",
+      "date": "Fri, 18 Dec 2026 08:06:37 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Among Senate siblings, only Tulfo brothers voted alike in Sara Duterte trial",
+      "link": "https://www.rappler.com/newsbreak/inside-track/how-senator-siblings-voted-sara-duterte-impeachment-trial/",
+      "date": "Fri, 18 Dec 2026 11:03:00 +0800"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Bird flu detected on subantarctic New Zealand island",
+      "link": "https://www.rnz.co.nz/news/environment/3267765/bird-flu-detected-on-subantarctic-new-zealand-island",
+      "date": "Fri, 18 Dec 2026 16:02:04 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "North Korean hackers take record US$8 billion in crypto as AI fuels huge heists",
+      "link": "https://www.scmp.com/week-asia/economics/article/3378540/north-korean-hackers-take-record-us8-billion-crypto-ai-fuels-huge-heists",
+      "date": "Fri, 18 Dec 2026 03:00:07 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "How the Sara Duterte camp took the guilty verdict",
+      "link": "https://www.rappler.com/philippines/sara-duterte-camp-reaction-moves-impeachment-guilty-verdict/",
+      "date": "Fri, 18 Dec 2026 10:57:57 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Australia Outs Itself As The Cockroach In The Gold Kitchen",
+      "link": "https://www.forbes.com/sites/timtreadgold/2026/12/17/australia-outs-itself-as-the-cockroach-in-the-gold-kitchen/",
+      "date": "Thu, 17 Dec 2026 21:53:50 -0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Several people injured after vacuum cleaner explosion on boat at Tauranga Marina",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3267057/several-people-injured-after-vacuum-cleaner-explosion-on-boat-at-tauranga-marina",
+      "date": "Fri, 18 Dec 2026 15:52:47 +1300"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "The surrogates’ presidential debate: A fantastic idea on many fronts, By ‘Tope Fasua",
+      "link": "https://www.premiumtimesng.com/opinion/933292-the-surrogates-presidential-debate-a-fantastic-idea-on-many-fronts-by-tope-fasua.html",
+      "date": "Fri, 18 Dec 2026 02:49:09 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Site of controversial proposed abalone farm in Victoria to be sold",
+      "link": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966",
+      "date": "Fri, 18 Dec 2026 02:48:09 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Coroner refers balcony fall death to unsolved homicide squad",
+      "link": "https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230",
+      "date": "Fri, 18 Dec 2026 02:45:46 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Former Fiji sprinter focused on building Cook Islands' next generation of athletes",
+      "link": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+      "date": "Fri, 18 Dec 2026 15:44:56 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 02:37:58 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Rescue teams search for survivors after deadly landslide in Peru",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 02:33:21 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "New Victorian MP accused of grooming teenager",
+      "link": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956",
+      "date": "Fri, 18 Dec 2026 02:31:41 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Woman's 'shiny scales' snake surprise in city rooftop garden",
+      "link": "https://www.abc.net.au/news/2026-12-18/woman-finds-python-on-rooftop-garden/107515302",
+      "date": "Fri, 18 Dec 2026 02:28:24 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "UK jails 2 men for spying on London-based journalists for Iran’s Revolutionary Guard",
+      "link": "https://www.scmp.com/news/world/europe/article/3378547/uk-jails-2-men-spying-london-based-journalists-irans-revolutionary-guard",
+      "date": "Fri, 18 Dec 2026 02:26:44 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "When borders become refuge: Lessons from the Lake Chad Basin and the test of regional diplomacy, By Suleiman Dauda",
+      "link": "https://www.premiumtimesng.com/opinion/933288-when-borders-become-refuge-lessons-from-the-lake-chad-basin-and-the-test-of-regional-diplomacy-by-suleiman-dauda.html",
+      "date": "Fri, 18 Dec 2026 02:16:58 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+      "link": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
+      "date": "Fri, 18 Dec 2026 02:13:12 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 02:01:52 +0000"
+    },
+    {
+      "fuente": "Lowy Interpreter",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
+      "link": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake",
+      "date": "Fri, 18 Dec 2026 13:00:00 +1100"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Now that state police is now law, what next?, By Bolutife Oluwadele",
+      "link": "https://www.premiumtimesng.com/opinion/933284-now-that-state-police-is-now-law-what-next-by-bolutife-oluwadele.html",
+      "date": "Fri, 18 Dec 2026 01:53:54 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Ray Gunn’: Brad Bird On His 30-Year Trek To Make His Animated Film Noir Vision A Reality",
+      "link": "https://www.forbes.com/sites/timlammers/2026/12/17/ray-gunn-brad-bird-on-his-30-year-trek-to-make-his-animated-film-noir-vision-a-reality/",
+      "date": "Thu, 17 Dec 2026 20:50:23 -0500"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "The Snoop: Massive pirate archive dead, Keith Richards’ advice on Iraq, and more",
+      "link": "https://www.crikey.com.au/2026/12/18/annas-archive-keith-richards-iraq-war-jensen-huang-one-nation/",
+      "date": "Fri, 18 Dec 2026 01:32:11 +0000"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Victoria’s lopsided parliament is the best argument yet for proportional representation",
+      "link": "https://www.crikey.com.au/2026/12/18/victorian-election-2026-proportional-representation-voting-parliament/",
+      "date": "Fri, 18 Dec 2026 01:23:01 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Americans far more likely to turn to doctors for medical advice instead of AI, social media: Gallup",
+      "link": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/",
+      "date": "Fri, 18 Dec 2026 01:10:28 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "More Creators, Less Wordy Releases: How Music Publicists Predict Press Will Change In 2027",
+      "link": "https://www.forbes.com/sites/oliviashalhoup/2026/12/17/more-creators-less-wordy-releases-how-music-publicists-predict-press-will-change-in-2027/",
+      "date": "Thu, 17 Dec 2026 19:51:11 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Jared Kushner Peace Talks Spark Putin’s Praise But Congress’s Pushback",
+      "link": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/17/jared-kushner-peace-talks-spark-putins-praise-but-congresss-pushback/",
+      "date": "Thu, 17 Dec 2026 19:48:34 -0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Britain's Miliband to visit Berlin for Iran talks",
+      "link": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
+      "date": "2026-12-17T19:46:27-0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Hemp businesses to pay the price for federal ban",
+      "link": "https://thehill.com/newsletters/healthcare/6289732-federal-hemp-ban-business-impacts/",
+      "date": "Fri, 18 Dec 2026 00:46:14 +0000"
     }
   ],
   "feeds_status": [
