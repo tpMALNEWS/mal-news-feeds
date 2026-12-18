@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-18T15:29:25.469Z",
+  "generated": "2026-12-18T18:30:25.632Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability",
-      "link": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-underscore-importance-of-dialogue-coordination-to-promote-regional-stability",
-      "date": "Fri, 18 Dec 2026 20:19:26 +0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Atención a los vuelos directos de Cartagena con Toronto y Montreal para la temporada invernal con Air Canada",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/atencion-a-los-vuelos-directos-de-cartagena-con-toronto-y-montreal-para-la-temporada-invernal-con-air-canada-3610356",
-      "date": "2026-12-18T10:17:42-05:00"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Putin Calls for Society-Wide Effort to Reverse Russia’s Demographic Decline",
-      "link": "https://www.themoscowtimes.com/2026/12/18/putin-calls-for-society-wide-effort-to-reverse-russias-demographic-decline-a812568",
-      "date": "Fri, 18 Dec 2026 15:17:29 GMT"
-    },
-    {
-      "fuente": "The Jerusalem Post",
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Do lions roaring in the sky matter enough? - opinion",
-      "link": "https://www.jpost.com/opinion/article-918522",
-      "date": "Fri, 18 Dec 2026 15:16:10 GMT"
+      "tipo": "noticia",
+      "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its",
+      "date": "Fri, 18 Dec 2026 18:26:50 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
-      "link": "https://www.middleeasteye.net/opinion/eisenkot-israels-quick-rebrand-avoid-deeper-reckoning",
-      "date": "Fri, 18 Dec 2026 15:14:22 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Houthis claim string of strikes on Saudi Arabia and Yemen",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-string-strikes-saudi-arabia-and-yemen",
-      "date": "Fri, 18 Dec 2026 15:14:02 +0000"
-    },
-    {
-      "fuente": "Project Syndicate",
-      "region": "Global",
-      "tipo": "opinion",
-      "title": "Will Anxiety Incite a US Recession?",
-      "link": "https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en",
-      "date": "Fri, 18 Dec 2026 15:11:46 GMT"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "5 arrested in NCCIA raid of Karachi call centre allegedly involved in AI-based international financial fraud",
-      "link": "https://www.dawn.com/news/2052163/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-involved-in-ai-based-international-financial-fraud",
-      "date": "Fri, 18 Dec 2026 20:10:02 +0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UAE appoints envoy to Somaliland as Israel includes it on tourist visa list",
-      "link": "https://www.middleeasteye.net/news/uae-appoints-envoy-somaliland-israel-includes-it-tourist-visa-list",
-      "date": "Fri, 18 Dec 2026 15:07:55 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israel detains elderly woman returning to Gaza and denies her cancer treatment",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-detains-elderly-woman-returning-gaza-and-denies-her-cancer",
-      "date": "Fri, 18 Dec 2026 15:07:04 +0000"
+      "title": "Lebanon and France welcome UN vote on gradual peacekeeper withdrawal",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-and-france-welcome-un-vote-gradual-peacekeeper-withdrawal",
+      "date": "Fri, 18 Dec 2026 18:20:05 +0000"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Alleged Non-existent Bank Account: APC campaign council demands probe of Peter Obi",
-      "link": "https://www.premiumtimesng.com/news/top-news/933417-alleged-non-existent-bank-account-apc-campaign-council-demands-probe-of-peter-obi.html",
-      "date": "Fri, 18 Dec 2026 15:07:00 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Pintaron de blanco los techos de 90 casas en el municipio de Galapa y lograron reducir hasta 4 grados el calor dentro de las viviendas: así funciona",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/el-barrio-de-galapa-donde-pintaron-de-blanco-los-techos-de-90-casas-y-adentro-hace-hasta-4-grados-menos-asi-funciona-el-proyecto-contra-el-calor-3610333",
-      "date": "2026-12-18T10:02:04-05:00"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Globalization is thriving, but China’s manufacturing dominance is a concern",
-      "link": "https://thehill.com/opinion/international/6287470-china-shock-eu-manufacturing-risks/",
-      "date": "Fri, 18 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Yiaga petitions INEC over Electoral Act violations by Dangote, BUA as Kano APC defends donations",
-      "link": "https://www.premiumtimesng.com/news/top-news/933411-yiaga-petitions-inec-over-electoral-act-violations-by-dangote-bua-as-kano-apc-defends-donations.html",
-      "date": "Fri, 18 Dec 2026 14:57:32 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
-      "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 14:55:45 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
-      "link": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
-      "date": "Fri, 18 Dec 2026 14:54:26 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Indignación por el estado de seis flamencos rescatados en Cesar: hombre los llevaba en pésimas condiciones dentro de cajas de cartón en un bus público",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/indignacion-por-el-estado-de-seis-flamencos-rescatados-en-cesar-hombre-los-llevaba-en-pesimas-condiciones-dentro-de-cajas-de-carton-en-un-bus-publico-3610354",
-      "date": "2026-12-18T09:54:03-05:00"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
-      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-      "date": "Fri, 18 Dec 2026 22:53:03 +0800"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "2027 Politics Watch: N20bn programme alongside Kano APC rally, seven-party gathering without common candidate, 241 election-related incidents",
-      "link": "https://www.premiumtimesng.com/politics/933408-2027-politics-watch-n20bn-programme-alongside-kano-apc-rally-seven-party-gathering-without-common-candidate-241-election-related-incidents.html",
-      "date": "Fri, 18 Dec 2026 14:52:25 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Marseille ordered to play European games in empty stadium over fan violence",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 14:49:06 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Tulsi Gabbard backs override of Trump's Epstein veto",
-      "link": "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
-      "date": "Fri, 18 Dec 2026 14:48:59 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
-      "link": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
-      "date": "Fri, 18 Dec 2026 14:46:44 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 14:46:22 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "New York’s Amazon Attack Has Nothing to Do with Cost Relief",
-      "link": "https://www.nationalreview.com/article/cost-relief-was-never-the-goal-of-new-york-s-amazon-attack",
-      "date": "Fri, 18 Dec 2026 14:42:15 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Live updates: Key bills, nominations await Senate votes",
-      "link": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/",
-      "date": "Fri, 18 Dec 2026 14:39:46 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "At US-Africa summit, stakeholders chart path from investment commitments to measurable growth",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/933406-at-us-africa-summit-stakeholders-chart-path-from-investment-commitments-to-measurable-growth.html",
-      "date": "Fri, 18 Dec 2026 14:39:37 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
-      "link": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon",
-      "date": "Fri, 18 Dec 2026 19:39:20 +0500"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India eyes 40% of global chip design workforce, 200 startups under ISM 2.0",
-      "link": "https://www.business-standard.com/economy/news/india-eyes-40-of-global-chip-design-workforce-200-startups-under-ism-2-0-126121801202_1.html",
-      "date": "Fri, 18 Dec 2026 20:06:17 +0530"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "The End of Trumpism Will Be Ugly",
-      "link": "https://www.thebulwark.com/p/the-end-of-trumpism-will-be-ugly-lutnick-testimony-nvidia-chips-scandal-bessent",
-      "date": "Fri, 18 Dec 2026 14:35:07 GMT"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Congress Referees from the Sidelines",
-      "link": "https://www.nationalreview.com/article/congress-referees-from-the-sidelines",
-      "date": "Fri, 18 Dec 2026 14:33:38 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Bilawal phones Achakzai to discuss parliamentary matters as PPP's opposition outreach continues",
-      "link": "https://www.dawn.com/news/2052149/bilawal-phones-achakzai-to-discuss-parliamentary-matters-as-ppps-opposition-outreach-continues",
-      "date": "Fri, 18 Dec 2026 19:31:12 +0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "'Break from everything': GTA gives Iranian gamers respite from war",
-      "link": "https://www.al-monitor.com/originals/2026/12/break-everything-gta-gives-iranian-gamers-respite-war",
-      "date": "2026-12-18T09:30:23-0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Father and brother: family prepares to bid farewell to Jacky Liang Jiecai",
-      "link": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai",
-      "date": "Fri, 18 Dec 2026 14:30:15 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "India, JICA sign ₹6,624 crore first loan pact for Delhi Metro Phase 5A",
-      "link": "https://www.business-standard.com/economy/news/india-jica-sign-6-624-crore-first-loan-pact-for-delhi-metro-phase-5a-126121801190_1.html",
-      "date": "Fri, 18 Dec 2026 19:58:23 +0530"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Will Philippines’ Marcos pick vice-president who won’t ‘outshine’ him?",
-      "link": "https://www.scmp.com/week-asia/politics/article/3378667/will-philippines-marcos-pick-vice-president-who-wont-outshine-him",
-      "date": "Fri, 18 Dec 2026 14:23:33 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Garbage piles up in Beirut amid Hezbollah protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 14:22:23 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Centre to introduce 3 GST amendment Bills to implement Council decisions",
-      "link": "https://www.business-standard.com/economy/news/centre-to-introduce-3-gst-amendment-bills-to-implement-council-decisions-126121801176_1.html",
-      "date": "Fri, 18 Dec 2026 19:51:50 +0530"
+      "title": "2027: PREMIUM TIMES, CJID to host webinar on primary healthcare financing",
+      "link": "https://www.premiumtimesng.com/health/health-news/933437-2027-premium-times-cjid-to-host-webinar-on-primary-healthcare-financing.html",
+      "date": "Fri, 18 Dec 2026 18:15:47 +0000"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Rubio Leaning Against 2028 Presidential Run, Report Says",
-      "link": "https://www.forbes.com/sites/saradorn/2026/12/18/rubio-leaning-against-2028-presidential-run-report-says/",
-      "date": "Fri, 18 Dec 2026 09:18:05 -0500"
+      "title": "How Divya Mathur Helped Turn A $2 Million Brand Into A $10 Million One",
+      "link": "https://www.forbes.com/sites/rebeccasuhrawardi/2026/12/18/how-divya-mathur-helped-turn-a-2-million-brand-into-a-10-million-one/",
+      "date": "Fri, 18 Dec 2026 13:15:35 -0500"
     },
     {
-      "fuente": "The Spectator Australia",
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Friday Sermon: Mahamid Arabs expelled from Niger are now living in Nigeria, By Murtadha Gusau",
+      "link": "https://www.premiumtimesng.com/opinion/933440-friday-sermon-mahamid-arabs-expelled-from-niger-are-now-living-in-nigeria-by-murtadha-gusau.html",
+      "date": "Fri, 18 Dec 2026 18:15:29 +0000"
+    },
+    {
+      "fuente": "RNZ",
       "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Tertiary education provider Ara Institute hit in latest cyber attack",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3269627/tertiary-education-provider-ara-institute-hit-in-latest-cyber-attack",
+      "date": "Sat, 19 Dec 2026 07:04:45 +1300"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "The trouble with asking AI for a second opinion",
-      "link": "https://www.spectator.com.au/2026/12/the-trouble-with-asking-ai-for-a-second-opinion/",
-      "date": "Fri, 18 Dec 2026 14:00:56 +0000"
+      "title": "Watch live: Duffy outlines holiday travel outlook amid FAA scrutiny",
+      "link": "https://thehill.com/policy/transportation/6291098-watch-live-sean-duffy-holiday-travel-outlook-faa-modernization/",
+      "date": "Fri, 18 Dec 2026 18:02:09 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¿Quién es alias ‘Mau’, uno de los más buscados de Bucaramanga que estaría vinculado con el microtráfico y un homicidio?",
+      "link": "https://www.eltiempo.com/colombia/santander/quien-es-alias-mau-uno-de-los-mas-buscados-de-bucaramanga-que-estaria-vinculado-con-el-microtrafico-y-un-homicidio-3610425",
+      "date": "2026-12-18T13:01:40-05:00"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump allows tax-free dyed diesel use for three more months",
+      "link": "https://thehill.com/policy/energy-environment/6291181-tax-free-dyed-diesel-gas-prices-irs/",
+      "date": "Fri, 18 Dec 2026 18:00:09 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Eisenkot says India to remain top priority for Israel",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-india-remain-top-priority-israel",
+      "date": "Fri, 18 Dec 2026 18:00:08 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+      "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
+      "date": "Fri, 18 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Severe heatwave brewing for southern Australia before Christmas",
+      "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+      "date": "Fri, 18 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Survivors, families hope royal commission findings steer Australia forward",
+      "link": "https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030",
+      "date": "Fri, 18 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Chef Shannon Bennett says fine dining is an 'easy target'",
+      "link": "https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304",
+      "date": "Fri, 18 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US farm bill passes Senate, heads to Trump for signature",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 17:58:07 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Report sheds new light on Omar's husband's eyebrow-raising asset declaration",
+      "link": "https://thehill.com/homenews/house/6291148-omar-ethics-report-dismissed/",
+      "date": "Fri, 18 Dec 2026 17:57:42 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks",
+      "link": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+      "date": "Fri, 18 Dec 2026 22:54:39 +0500"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Tokayev’s Miami G20 Visit Puts $42.8 Billion in US Deals on Table",
+      "link": "https://astanatimes.com/2026/12/tokayevs-miami-g20-visit-puts-42-8-billion-in-u-s-deals-on-the-table/",
+      "date": "2026-12-18T17:51:42Z"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "UNSC approves France’s resolution for gradual UNIFIL withdrawal from Lebanon: What to know",
+      "link": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know",
+      "date": "2026-12-18T12:49:00-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "UNSC approves France’s resolution for gradual UNIFIL withdrawal from Lebanon: What to know",
+      "link": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know",
+      "date": "2026-12-18T12:49:00-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "UNSC approves France’s resolution for gradual UNIFIL withdrawal from Lebanon: What to know",
+      "link": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know",
+      "date": "2026-12-18T12:49:00-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "UNSC approves France’s resolution for gradual UNIFIL withdrawal from Lebanon: What to know",
+      "link": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know",
+      "date": "2026-12-18T12:49:00-0500"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Work begins on mother ship for underwater ‘space station’ in South China Sea",
-      "link": "https://www.scmp.com/news/china/science/article/3378650/work-begins-mother-ship-underwater-space-station-south-china-sea",
-      "date": "Fri, 18 Dec 2026 14:00:08 +0000"
+      "title": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
+      "link": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+      "date": "Fri, 18 Dec 2026 17:47:49 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
+      "link": "https://www.middleeasteye.net/news/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand",
+      "date": "Fri, 18 Dec 2026 17:46:44 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Stakeholders seek curriculum reforms to revive indigenous languages",
+      "link": "https://www.premiumtimesng.com/news/top-news/933412-stakeholders-seek-curriculum-reforms-to-revive-indigenous-languages.html",
+      "date": "Fri, 18 Dec 2026 17:46:10 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Wishful thinking': Experts cast doubt on Government's push to cut reoffending",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3269691/wishful-thinking-experts-cast-doubt-on-government-s-push-to-cut-reoffending",
+      "date": "Sat, 19 Dec 2026 06:40:32 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 17:38:45 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "‘There is no excuse’: Arokodare apologises after costly Ajax red card",
+      "link": "https://www.premiumtimesng.com/news/more-news/933427-there-is-no-excuse-arokodare-apologises-after-costly-ajax-red-card.html",
+      "date": "Fri, 18 Dec 2026 17:36:24 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Uncertainty surrounds automatic draft registration",
+      "link": "https://thehill.com/newsletters/1230-report/6291110-automated-draft-rollout-uncertainty-lutnick-hearing-fallout-dc-sues-trump/",
+      "date": "Fri, 18 Dec 2026 17:36:15 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Tenía 20 años, una hija de tres y lideraba su comunidad: el crimen de Ángela Mariana Ramos que enluta al pueblo nasa",
+      "link": "https://www.eltiempo.com/colombia/cali/tenia-20-anos-una-hija-de-tres-y-lideraba-su-comunidad-el-crimen-de-angela-mariana-ramos-que-enluta-al-pueblo-nasa-3610374",
+      "date": "2026-12-18T12:35:59-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "El calor extremo no da tregua en Medellín: el Valle de Aburrá rompió récords históricos de temperatura en diciembre",
+      "link": "https://www.eltiempo.com/colombia/medellin/el-calor-extremo-no-da-tregua-en-medellin-el-valle-de-aburra-rompio-records-historicos-de-temperatura-en-diciembre-3610419",
+      "date": "2026-12-18T12:34:31-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Eisenkot says Israel will not leave Gaza for 'foreseeable future'",
+      "link": "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future",
+      "date": "Fri, 18 Dec 2026 22:31:43 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+      "date": "Fri, 18 Dec 2026 17:24:50 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Natagaima, Tolima, llegó a 41,2 grados de temperatura y se convirtió en el pueblo más caliente del país: Colombia rompe récords de calor en diciembre",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/natagaima-tolima-llego-a-41-2-grados-de-temperatura-y-se-convirtio-en-el-pueblo-mas-caliente-del-pais-colombia-rompe-records-de-calor-en-diciembre-3610390",
+      "date": "2026-12-18T12:19:49-05:00"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Marco: The Way of the Wolf Warrior",
+      "link": "https://www.thebulwark.com/p/marco-rubio-2028-way-of-the-wolf-warrior",
+      "date": "Fri, 18 Dec 2026 17:15:28 GMT"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Govt keeps petrol. diesel prices unchanged",
+      "link": "https://www.dawn.com/news/2052164/govt-keeps-petrol-diesel-prices-unchanged",
+      "date": "Fri, 18 Dec 2026 22:06:16 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 17:04:16 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Shootout in Glenville: Uncovered",
+      "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
+      "link": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571",
+      "date": "Fri, 18 Dec 2026 16:50:16 GMT"
+    },
+    {
+      "fuente": "Project Syndicate",
+      "region": "Global",
+      "tipo": "opinion",
+      "title": "The AI Winter Is Already Here",
+      "link": "https://www.project-syndicate.org/commentary/governments-must-put-ai-safeguards-in-place-before-it-is-too-late-by-brianna-rosen-and-ngaire-woods-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en",
+      "date": "Fri, 18 Dec 2026 16:44:30 GMT"
     }
   ],
   "feeds_status": [
