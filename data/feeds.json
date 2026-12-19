@@ -1,8 +1,320 @@
 {
-  "generated": "2026-12-19T12:27:40.094Z",
+  "generated": "2026-12-19T15:22:58.891Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Yemen's Houthis say Saudi strikes kill seven in Sana'a",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-saudi-strikes-kill-seven-sanaa",
+      "date": "Sat, 19 Dec 2026 15:21:26 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¿Qué le sucedió a Marly, la niña indígena de 2 años desaparecida en Dabeiba, Antioquia? Fue encontrada sin vida en un río",
+      "link": "https://www.eltiempo.com/colombia/medellin/que-le-sucedio-a-marly-la-nina-indigena-de-2-anos-desaparecida-en-dabeiba-antioquia-fue-encontrada-sin-vida-en-un-rio-3610615",
+      "date": "2026-12-19T10:09:39-05:00"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
+      "date": "Sat, 19 Dec 2026 15:06:01 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
+      "link": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
+      "date": "Sat, 19 Dec 2026 20:00:27 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Nigeria’s lithium rush exposes regulatory failures, community grievances",
+      "link": "https://www.premiumtimesng.com/regional/north-central/933593-nigerias-lithium-rush-exposes-regulatory-failures-community-grievances.html",
+      "date": "Sat, 19 Dec 2026 15:00:14 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Democrats are pledging to 'help' the economy ... and that is truly terrifying",
+      "link": "https://thehill.com/opinion/finance/6291409-democrats-harming-economy-jobs/",
+      "date": "Sat, 19 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
+      "link": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
+      "date": "Sat, 19 Dec 2026 19:59:03 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
+      "link": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+      "date": "Sat, 19 Dec 2026 19:54:22 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+      "date": "Sat, 19 Dec 2026 14:30:00 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "WHO boss again visits Ebola-hit DRC as violence hinders response",
+      "link": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
+      "date": "Sat, 19 Dec 2026 14:28:39 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+      "date": "Sat, 19 Dec 2026 14:28:08 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Video | Momentos de miedo y zozobra por las llamas y gigantesca cortina de humo en la vía Panamericana tras incineración de tractomula con 9 carros",
+      "link": "https://www.eltiempo.com/colombia/cali/video-momentos-de-miedo-y-zozobra-por-las-llamas-y-gigantesca-cortina-de-humo-en-la-via-panamericana-tras-incineracion-de-tractomula-con-9-carros-3610611",
+      "date": "2026-12-19T09:24:13-05:00"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+      "link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+      "date": "Sat, 19 Dec 2026 14:22:31 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "El mapa de las más de 185 acciones terroristas que han paralizado la vía Panamericana en 2026: van más de 690 cierres en un poco más de tres años",
+      "link": "https://www.eltiempo.com/colombia/cali/el-mapa-de-las-mas-de-185-acciones-terroristas-que-paralizan-la-via-panamericana-en-2026-van-mas-de-690-cierres-en-un-poco-mas-de-tres-anos-3610601",
+      "date": "2026-12-19T09:18:28-05:00"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Mohsen Rezaei: The general who helped shape Iran's security establishment",
+      "link": "https://www.middleeasteye.net/profile/mohsen-rezaei-general-who-helped-shape-irans-security-establishment",
+      "date": "Sat, 19 Dec 2026 14:08:43 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "'Somos frutos del baile': Bumbayé 2026 cruza electrónica global y talento local con una apuesta por reducir plásticos",
+      "link": "https://www.eltiempo.com/colombia/cali/somos-frutos-del-baile-bumbaye-2026-cruza-electronica-global-y-talento-local-con-una-apuesta-por-reducir-plasticos-3610593",
+      "date": "2026-12-19T09:08:24-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "date": "Sat, 19 Dec 2026 14:07:34 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Yemen's Houthis say they hit power station in Saudi Arabia for second time",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-hit-power-station-saudi-arabia-second-time",
+      "date": "Sat, 19 Dec 2026 14:03:07 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+      "link": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+      "date": "Sat, 19 Dec 2026 14:00:10 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Island for sale: a Christmas special auction!",
+      "link": "https://www.spectator.com.au/2026/12/island-for-sale-a-christmas-special-auction/",
+      "date": "Sat, 19 Dec 2026 14:00:02 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
+      "link": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/",
+      "date": "Sat, 19 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Will the AI companion era make us better or worse people?",
+      "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/",
+      "date": "Sat, 19 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "MLS Prepares To Enter A New Era Starting In 2027",
+      "link": "https://www.forbes.com/sites/clementelisi/2026/12/19/mls-prepares-to-enter-a-new-era-starting-in-2027/",
+      "date": "Sat, 19 Dec 2026 08:58:46 -0500"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
+      "link": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+      "date": "Sat, 19 Dec 2026 13:54:15 GMT"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+      "date": "Sat, 19 Dec 2026 13:49:50 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+      "link": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea",
+      "date": "2026-12-19T08:46:29-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "link": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
+      "date": "2026-12-19T08:46:29-0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "date": "Sat, 19 Dec 2026 13:41:45 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "SC decides to institutionalise psychosocial support services at family, gender-based violence courts",
+      "link": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+      "date": "Sat, 19 Dec 2026 18:40:58 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Gas explosion injures three, damages 42 cars in Lagos",
+      "link": "https://www.premiumtimesng.com/news/top-news/933597-gas-explosion-injures-three-damages-42-cars-in-lagos.html",
+      "date": "Sat, 19 Dec 2026 13:39:36 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "ECOWAS sets 2027 for phased implementation of regional currency",
+      "link": "https://www.premiumtimesng.com/foreign/933592-ecowas-sets-2027-for-phased-implementation-of-regional-currency.html",
+      "date": "Sat, 19 Dec 2026 13:31:41 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "link": "https://www.al-monitor.com/originals/2026/12/hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+      "date": "2026-12-19T08:30:25-0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
+      "link": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
+      "date": "Sat, 19 Dec 2026 08:14:33 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Avengers: Doomsday’ Review: When It’s Bad, It’s Awful, When It’s Good, It’s Great",
+      "link": "https://www.forbes.com/sites/paultassi/2026/12/19/avengers-doomsday-review-when-its-bad-its-awful-when-its-good-its-great/",
+      "date": "Sat, 19 Dec 2026 08:11:46 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Royals could visit Australia for Prince William's environmental prize",
+      "link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+      "date": "Sat, 19 Dec 2026 13:01:16 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Bruno Mars Is One Step Closer To His First Oscar Nom — But There’s A Catch",
+      "link": "https://www.forbes.com/sites/hughmcintyre/2026/12/19/bruno-mars-is-one-step-closer-to-his-first-oscar-nom---but-theres-a-catch/",
+      "date": "Sat, 19 Dec 2026 08:00:00 -0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months",
+      "link": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
+      "date": "Sat, 19 Dec 2026 12:46:35 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "German chancellor marks attack anniversary with vow to protect Christmas markets",
+      "link": "https://www.al-monitor.com/originals/2026/12/german-chancellor-marks-attack-anniversary-vow-protect-christmas-markets",
+      "date": "2026-12-19T07:30:22-0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Akwa Ibom Governor rewards Flamingos trio with ₦30m after historic World Cup triumph",
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/933581-akwa-ibom-governor-rewards-flamingos-trio-with-%e2%82%a630m-after-historic-world-cup-triumph.html",
+      "date": "Sat, 19 Dec 2026 12:27:52 +0000"
+    },
     {
       "fuente": "Astana Times",
       "region": "Asia central",
@@ -10,318 +322,6 @@
       "title": "Winter Escape to Baku: Festive Fairs and Ancient Wonders",
       "link": "https://astanatimes.com/2026/12/winter-escape-to-baku-festive-fairs-and-ancient-wonders/",
       "date": "2026-12-19T12:27:01Z"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Trump pushes through $7bn Israel arms package despite Democratic opposition",
-      "link": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
-      "date": "Sat, 19 Dec 2026 12:24:17 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Pakistan dispatches 100 tonnes of humanitarian aid to Maldives in wake of Cyclone Kaani",
-      "link": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
-      "date": "Sat, 19 Dec 2026 17:11:17 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-      "date": "Sat, 19 Dec 2026 12:10:09 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "How Quince Is Disrupting Retail In Over 100 Categories—From Cashmere To Couches",
-      "link": "https://www.forbes.com/sites/pamdanziger/2026/12/19/how-quince-is-disrupting-retail-in-over-100-categories-from-cashmere-to-couches/",
-      "date": "Sat, 19 Dec 2026 07:03:25 -0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
-      "link": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
-      "date": "Sat, 19 Dec 2026 12:02:47 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
-      "link": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
-      "date": "Sat, 19 Dec 2026 12:00:05 +0000"
-    },
-    {
-      "fuente": "Latinoamérica21",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "Colombia superó la primera prueba tras el terremoto, la segunda es más difícil",
-      "link": "https://latinoamerica21.com/es/colombia-supero-la-primera-prueba-tras-el-terremoto-la-segunda-es-mas-dificil/",
-      "date": "Sat, 19 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "AEW Worlds End 2026 Full Match Card Headlined By MJF Vs. Kyle Fletcher",
-      "link": "https://www.forbes.com/sites/robwolkenbrod/2026/12/19/aew-worlds-end-2026-full-match-card-headlined-by-mjf-vs-kyle-fletcher/",
-      "date": "Sat, 19 Dec 2026 07:00:00 -0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN",
-      "link": "https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html",
-      "date": "Sat, 19 Dec 2026 11:58:40 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-      "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-      "date": "Sat, 19 Dec 2026 11:55:53 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Cambridge chancellor denies misconduct allegations over kiss with student",
-      "link": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492",
-      "date": "Sat, 19 Dec 2026 11:55:17 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
-      "link": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
-      "date": "Sat, 19 Dec 2026 16:53:50 +0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "link": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
-      "date": "2026-12-19T06:46:27-0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "The national grid: Why does it keep collapsing?, By Ehi Braimah",
-      "link": "https://www.premiumtimesng.com/opinion/933580-the-national-grid-why-does-it-keep-collapsing-by-ehi-braimah.html",
-      "date": "Sat, 19 Dec 2026 11:45:34 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Sorry, Wake Forest And College Football Playoff, But Michigan Needed Jake Dickert ASAP",
-      "link": "https://www.forbes.com/sites/terencemoore/2026/12/19/sorry-wake-forest-and-college-football-playoff-but-michigan-needed-jake-dickert-asap/",
-      "date": "Sat, 19 Dec 2026 06:45:00 -0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "China cancels Dune screenings after Dalai Lama cited as costume inspiration",
-      "link": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
-      "date": "Sat, 19 Dec 2026 11:37:12 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Why is the world fighting over AI chips?",
-      "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-      "date": "Sat, 19 Dec 2026 11:30:48 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "A 60,000-Bulb ‘Light Cathedral’: How Architects Design For The Holidays",
-      "link": "https://www.forbes.com/sites/fredalbert/2026/12/19/a-60000-bulb-light-cathedral-how-architects-design-for-the-holidays/",
-      "date": "Sat, 19 Dec 2026 06:30:00 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Flooding hampers rescue at India mine after deadly blast",
-      "link": "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-india-mine-after-deadly-blast",
-      "date": "Sat, 19 Dec 2026 16:28:58 +0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Beyond the 2027 budget headlines: What can Nigeria’s states actually deliver?, By David Okelue Ugwunta",
-      "link": "https://www.premiumtimesng.com/opinion/933572-beyond-the-2027-budget-headlines-what-can-nigerias-states-actually-deliver-by-david-okelue-ugwunta.html",
-      "date": "Sat, 19 Dec 2026 11:26:49 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Could China’s GJ-12 stealth drone variants form an ‘eyes and fist’ team?",
-      "link": "https://www.scmp.com/news/china/military/article/3378719/could-chinas-gj-12-stealth-drone-variants-form-eyes-and-fist-team",
-      "date": "Sat, 19 Dec 2026 11:21:14 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-      "date": "Sat, 19 Dec 2026 11:20:58 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "‘Non-profit’ Asean-linked trade centre in Hong Kong plans HK$1 million annual fee",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378716/non-profit-asean-linked-trade-centre-hong-kong-plans-hk1-million-annual-fee",
-      "date": "Sat, 19 Dec 2026 11:20:39 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Punjab extends ban on smart glasses with hidden cameras, similar mini devices for 30 days",
-      "link": "https://www.dawn.com/news/2052349/punjab-extends-ban-on-smart-glasses-with-hidden-cameras-similar-mini-devices-for-30-days",
-      "date": "Sat, 19 Dec 2026 16:11:57 +0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
-      "date": "Sat, 19 Dec 2026 11:11:43 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Even MAGA Voters Think Trump Is Dead Weight (w/ Alex Isenstadt)",
-      "link": "https://www.thebulwark.com/p/even-maga-voters-think-trump-is-dead",
-      "date": "Sat, 19 Dec 2026 11:00:34 GMT"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "The GOP’s Looming Trump Problem in 2028",
-      "link": "https://www.nationalreview.com/article/the-gop-s-looming-trump-problem-in-2028",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Frederic Church, America’s Panoramist",
-      "link": "https://www.nationalreview.com/article/frederic-church-america-s-panoramist",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Why Did the Supremes Agree to Wade into Trump’s E. Jean Carroll Saga?",
-      "link": "https://www.nationalreview.com/article/why-did-the-supremes-agree-to-wade-into-trump-s-e-jean-carroll-saga",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Medicare for All’s Trans-Surgery Mandate Shows the Left’s True Colors",
-      "link": "https://www.nationalreview.com/article/medicare-for-all-s-trans-surgery-mandate-shows-the-left-s-true-colors",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump, DOJ eye constitutional battle over Epstein law",
-      "link": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "10 Democratic governors face year-end deadline on national school choice program",
-      "link": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Senate makes last-ditch effort to pass chip bills",
-      "link": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
-      "date": "Sat, 19 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israel kills several members of Gaza family in strike: hospital",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-several-members-gaza-family-strike-hospital",
-      "date": "Sat, 19 Dec 2026 10:52:05 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
-      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-      "date": "Sat, 19 Dec 2026 18:51:33 +0800"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "UPDATED: 2027: Tinubu aborts Kano trip, gives reason",
-      "link": "https://www.premiumtimesng.com/news/top-news/933555-updated-2027-tinubu-aborts-kano-trip-gives-reason.html",
-      "date": "Sat, 19 Dec 2026 10:49:52 +0000"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don",
-      "link": "https://www.themoscowtimes.com/2026/12/19/ukrainian-drones-reportedly-target-major-russian-helicopter-plant-in-rostov-on-a812572",
-      "date": "Sat, 19 Dec 2026 10:29:41 GMT"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Navi Pillay’s ‘guilty before charged’ approach should not be rewarded – opinion",
-      "link": "https://www.jpost.com/opinion/article-918280",
-      "date": "Sat, 19 Dec 2026 10:14:07 GMT"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Turkey releases Gaza flotilla veteran jailed over Erdogan comments",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-releases-gaza-flotilla-veteran-jailed-over-anti-nato-protests",
-      "date": "Sat, 19 Dec 2026 10:04:40 +0000"
     }
   ],
   "feeds_status": [
