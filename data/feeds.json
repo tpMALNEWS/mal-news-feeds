@@ -1,23 +1,319 @@
 {
-  "generated": "2026-12-18T21:24:02.283Z",
+  "generated": "2026-12-19T00:31:50.374Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Jacky Liang is laid to rest as family and officials mourn his death",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
-      "date": "Fri, 18 Dec 2026 21:23:04 +0000"
+      "title": "Need Congress to pass defence bill to finish 'the job with Iran', Trump says",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/need-congress-pass-defence-bill-finish-job-iran-trump-says",
+      "date": "Sat, 19 Dec 2026 00:16:55 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "El alcalde de Cali presentó su balance de gestión en 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a damnificados",
+      "link": "https://www.eltiempo.com/colombia/cali/el-alcalde-de-cali-presento-su-balance-de-gestion-en-2026-mas-de-436-kilometros-de-vias-recuperadas-inversion-en-salud-y-atencion-a-damnificados-3610544",
+      "date": "2026-12-18T19:08:16-05:00"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
-      "link": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878",
-      "date": "Fri, 18 Dec 2026 21:15:31 +0000"
+      "title": "Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three",
+      "link": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
+      "date": "Sat, 19 Dec 2026 00:07:50 +0000"
+    },
+    {
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "Bring back the cavalry",
+      "link": "https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us",
+      "date": "Sat, 19 Dec 2026 00:03:57 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man with disability homeless after prison release",
+      "link": "https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238",
+      "date": "Sat, 19 Dec 2026 00:02:35 +0000"
+    },
+    {
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "Robert Macfarlane’s superiority complex",
+      "link": "https://unherd.com/2026/12/robert-macfarlanes-superiority-complex/?edition=us",
+      "date": "Sat, 19 Dec 2026 00:02:04 +0000"
+    },
+    {
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "In defense of Pax Americana",
+      "link": "https://unherd.com/2026/12/in-defense-of-pax-americana/?edition=us",
+      "date": "Sat, 19 Dec 2026 00:01:45 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Why do single people get less pension? - Ask Susan",
+      "link": "https://www.rnz.co.nz/news/personal-finance/3273026/why-do-single-people-get-less-pension-ask-susan",
+      "date": "Sat, 19 Dec 2026 13:01:33 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China’s C919 jet expands network outside mainland China with Macau flights",
+      "link": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights",
+      "date": "Sat, 19 Dec 2026 00:00:25 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
+      "link": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
+      "date": "Sat, 19 Dec 2026 00:00:20 +0000"
+    },
+    {
+      "fuente": "UnHerd",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "Why charity isn’t virtuous",
+      "link": "https://unherd.com/2026/12/why-charity-isnt-virtuous/?edition=us",
+      "date": "Sat, 19 Dec 2026 00:00:19 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
+      "link": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
+      "date": "Sat, 19 Dec 2026 00:00:11 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "date": "Sat, 19 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "AEW Worlds End 2026 Start Time, Match Card, Streaming Info",
+      "link": "https://www.forbes.com/sites/robwolkenbrod/2026/12/18/aew-worlds-end-2026-start-time-match-card-streaming-info/",
+      "date": "Fri, 18 Dec 2026 19:00:00 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "CDC bringing back hundreds of employees",
+      "link": "https://thehill.com/newsletters/healthcare/6292287-cdc-bringing-back-hundreds-of-employees/",
+      "date": "Fri, 18 Dec 2026 23:57:21 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Man who killed Olivia Kim Quinn made emergency call only after firing gun, police now say",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say",
+      "date": "Fri, 18 Dec 2026 23:57:03 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 23:55:31 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 23:54:45 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
+      "link": "https://thehill.com/policy/healthcare/6292150-dea-judge-rejects-marijuana-rescheduling/",
+      "date": "Fri, 18 Dec 2026 23:42:51 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Video | La empresa criminal de una mamá: así cayó el clan familiar que facturaba más de $ 50 millones al mes con drogas y armas en comunas de Popayán",
+      "link": "https://www.eltiempo.com/colombia/cali/video-la-empresa-criminal-de-una-mama-asi-cayo-el-clan-familiar-que-facturaba-mas-de-50-millones-al-mes-con-drogas-y-armas-en-comunas-de-popayan-3610525",
+      "date": "2026-12-18T18:37:42-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Rider dies, 15yo passenger injured in motorbike and bus collision",
+      "link": "https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696",
+      "date": "Fri, 18 Dec 2026 23:37:41 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "What Texans can tell us about the data centre boom coming to country Australia",
+      "link": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
+      "date": "Fri, 18 Dec 2026 23:31:44 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Texas Tech QB Thomas Castellanos Cleared To Play In CFP",
+      "link": "https://www.forbes.com/sites/adamzagoria/2026/12/18/texas-tech-qb-thomas-castellanos-cleared-to-play-in-cfp/",
+      "date": "Fri, 18 Dec 2026 18:27:43 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "date": "Fri, 18 Dec 2026 23:24:58 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Hegseth pushes 'Bibles, babies, borders and bullets' in Turning Point USA speech",
+      "link": "https://thehill.com/policy/defense/6292235-pentagon-sec-religious-rhetoric-speech/",
+      "date": "Fri, 18 Dec 2026 23:24:10 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Oklahoma attorney general sues Blanche over Epstein files' release",
+      "link": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+      "date": "Fri, 18 Dec 2026 23:23:13 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Ashlyn Harris’ Broadcast Job Sparked A New And Burning Love For Soccer",
+      "link": "https://www.forbes.com/sites/leoccianocallao/2026/12/18/ashlyn-harris-broadcast-job-sparked-a-new-and-burning-love-for-soccer/",
+      "date": "Fri, 18 Dec 2026 18:16:04 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Who Dies In ‘Avengers: Doomsday’? Every Death, Disappearance And Survivor Explained",
+      "link": "https://www.forbes.com/sites/monicamercuri/2026/12/18/who-dies-in-avengers-doomsday-every-death-disappearance-and-survivor-explained/",
+      "date": "Fri, 18 Dec 2026 18:12:49 -0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Houthi shelling kills two, including child, in Yemen's besieged Taiz",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-shelling-kills-two-including-child-yemens-besieged-taiz",
+      "date": "Fri, 18 Dec 2026 22:36:39 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Barranquilla | Así se ve la nueva sala de prensa del Supermetro: tiene capacidad para 170 periodistas y lleva el nombre en homenaje a Fabio Poveda",
+      "link": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-asi-se-ve-la-nueva-sala-de-prensa-del-supermetro-tiene-capacidad-para-170-periodistas-y-lleva-el-nombre-en-homenaje-a-fabio-poveda-3610520",
+      "date": "2026-12-18T17:30:00-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "'Era mi única compañía': la súplica de un adulto mayor que busca a su perro perdido en Sogamoso, Boyacá",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/era-mi-unica-compania-la-suplica-de-un-adulto-mayor-que-busca-a-su-perro-perdido-en-sogamoso-boyaca-3610515",
+      "date": "2026-12-18T17:28:50-05:00"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Weather: Napier sizzles, showers in the deep south",
+      "link": "https://www.rnz.co.nz/news/weather/3272628/weather-napier-sizzles-showers-in-the-deep-south",
+      "date": "Sat, 19 Dec 2026 11:17:27 +1300"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "It never ends with the Jews: What the Bondi shooting taught Australia - opinion",
+      "link": "https://www.jpost.com/opinion/article-918561",
+      "date": "Fri, 18 Dec 2026 22:12:22 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Ondo Governor Aiyedatiwa heads to Supreme Court over eligibility to seek reelection in 2028",
+      "link": "https://www.premiumtimesng.com/news/top-news/933492-ondo-governor-aiyedatiwa-heads-to-supreme-court-over-eligibility-to-seek-reelection-in-2028.html",
+      "date": "Fri, 18 Dec 2026 21:58:02 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man arrested after Epsom police operation",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3270711/man-arrested-after-epsom-police-operation",
+      "date": "Sat, 19 Dec 2026 10:55:22 +1300"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Most Wonderful Time of the Year",
+      "link": "https://www.thebulwark.com/p/the-most-wonderful-time-of-the-year",
+      "date": "Fri, 18 Dec 2026 21:54:29 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "UBA Locale: 24 Hours to Go! Are you ready for three days and nights of maximum fun?",
+      "link": "https://www.premiumtimesng.com/promoted/933490-uba-locale-24-hours-to-go-are-you-ready-for-three-days-and-nights-of-maximum-fun.html",
+      "date": "Fri, 18 Dec 2026 21:52:35 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Ebonyi Assembly reinstates impeached speaker less than 24 hours",
+      "link": "https://www.premiumtimesng.com/news/top-news/933488-ebonyi-assembly-reinstates-impeached-speaker-less-than-24-hours.html",
+      "date": "Fri, 18 Dec 2026 21:45:42 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "link": "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
+      "date": "2026-12-18T16:30:25-0500"
     },
     {
       "fuente": "Premium Times",
@@ -26,302 +322,6 @@
       "title": "Nigeria votes ₦40.76 bilion health fund, plans sickle cell intervention",
       "link": "https://www.premiumtimesng.com/health/health-news/933483-nigeria-votes-%e2%82%a640-76-bilion-health-fund-plans-sickle-cell-intervention.html",
       "date": "Fri, 18 Dec 2026 21:13:57 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "No easing of Gaza aid restrictions under new Israeli government, aid groups say",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/no-easing-gaza-aid-restrictions-under-new-israeli-government-aid-groups",
-      "date": "Fri, 18 Dec 2026 21:10:22 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Qld health minister accused of being 'tricky' on voluntary assisted dying review",
-      "link": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824",
-      "date": "Fri, 18 Dec 2026 21:09:53 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The cost of the Hobart stadium: The knowns and unknowns",
-      "link": "https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808",
-      "date": "Fri, 18 Dec 2026 21:09:45 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Gun control row rumbles on despite royal commission vindicating PM's stance",
-      "link": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144",
-      "date": "Fri, 18 Dec 2026 21:09:19 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Live updates: Senate aims to move flurry of legislation, nominations",
-      "link": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/",
-      "date": "Fri, 18 Dec 2026 21:03:09 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "GOP senator says he has votes to defeat Trump nominee who criticized McConnell over Jan. 6",
-      "link": "https://thehill.com/homenews/senate/6291716-tillis-gathers-votes-defeat-morris/",
-      "date": "Fri, 18 Dec 2026 21:02:54 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "US life expectancy surpasses 79, hitting record high: CDC",
-      "link": "https://thehill.com/policy/healthcare/6291695-cdc-us-life-expectancy-record/",
-      "date": "Fri, 18 Dec 2026 20:56:12 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Court blocks Trump administration plan to house migrants at Guantánamo",
-      "link": "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/",
-      "date": "Fri, 18 Dec 2026 20:49:54 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 20:47:45 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-      "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 20:47:38 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Radiografía de los desaparecidos en Cali: la mayoría de menores de edad son niñas; cuatro niños varones aparecieron sin vida",
-      "link": "https://www.eltiempo.com/colombia/cali/radiografia-de-los-desaparecidos-en-cali-la-mayoria-de-menores-de-edad-son-ninas-cuatro-ninos-varones-aparecieron-sin-vida-3610456",
-      "date": "2026-12-18T15:46:43-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Incautan 170 frascos de ketamina avaluados en $86 millones en Santander: el cargamento era transportado en un bus entre Bogotá-Cúcuta",
-      "link": "https://www.eltiempo.com/colombia/santander/incautan-170-frascos-de-ketamina-avaluados-en-86-millones-en-santander-el-cargamento-era-transportado-en-un-bus-entre-bogota-cucuta-3610479",
-      "date": "2026-12-18T15:44:07-05:00"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "WEC Nigeria unveils 12-point plan to advance affordable, reliable energy access",
-      "link": "https://www.premiumtimesng.com/business/business-news/933478-wec-nigeria-unveils-12-point-plan-to-advance-affordable-reliable-energy-access.html",
-      "date": "Fri, 18 Dec 2026 20:37:41 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
-      "link": "https://allafrica.com/stories/202612180472.html",
-      "date": "Fri, 18 Dec 2026 20:36:31 GMT"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
-      "link": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council",
-      "date": "2026-12-18T15:30:19-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel's Eisenkot urges calm after violent protests",
-      "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-urges-calm-after-violent-protests",
-      "date": "2026-12-18T15:30:19-0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Lebrija en crisis por golpe de calor | Tiene racionamiento de agua: cada cuatro días tendrán el líquido por 24 horas",
-      "link": "https://www.eltiempo.com/colombia/santander/lebrija-en-crisis-por-golpe-de-calor-tiene-racionamiento-de-agua-cada-cuatro-dias-tendran-el-liquido-por-24-horas-3610477",
-      "date": "2026-12-18T15:27:12-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-defies-government-order-disarm-and-disband-0",
-      "date": "Fri, 18 Dec 2026 20:23:45 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "The Normie Revolt Against AI in Movies",
-      "link": "https://www.thebulwark.com/p/normie-revolt-against-ai-in-movies-dunesday-doomsday-dune",
-      "date": "Fri, 18 Dec 2026 20:23:00 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Katsina APC regrets reported death at campaign rally, says it’s unfortunate",
-      "link": "https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html",
-      "date": "Fri, 18 Dec 2026 20:17:54 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Jon Favreau: Are They the Epstein Files or the Trump Files?",
-      "link": "https://www.thebulwark.com/p/jon-favreau-are-they-the-epstein",
-      "date": "Fri, 18 Dec 2026 20:13:13 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "How tricky will it be to scrap the House of Lords?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 20:08:53 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "date": "Fri, 18 Dec 2026 20:06:49 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "2026 In Graphic Novels: Instant Classics, Overlooked Gems And Reissues",
-      "link": "https://www.forbes.com/sites/robsalkowitz/2026/12/18/2026-in-graphic-novels-instant-classics-overlooked-gems-and-reissues/",
-      "date": "Fri, 18 Dec 2026 15:02:57 -0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "El Canal del Dique tiene nueva fecha: Sacyr empezará en marzo de 2027 las 36 obras que buscan frenar las inundaciones en Atlántico, Bolívar y Sucre",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/el-canal-del-dique-tiene-nueva-fecha-sacyr-empezara-en-marzo-de-2027-las-36-obras-que-buscan-frenar-las-inundaciones-en-atlantico-bolivar-y-sucre-3610463",
-      "date": "2026-12-18T15:01:00-05:00"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral",
-      "link": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
-      "date": "Fri, 18 Dec 2026 19:58:16 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel has a new game in town, and Eisenkot must seize the moment to win back the West - opinion",
-      "link": "https://www.jpost.com/opinion/article-918519",
-      "date": "Fri, 18 Dec 2026 19:51:42 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Why ‘Dune: Part Three’ Will Follow Streaming Strategy Of Previous Film",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/18/why-dune-part-three-will-follow-streaming-strategy-of-previous-film/",
-      "date": "Fri, 18 Dec 2026 14:51:11 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "New ‘Harry Potter’ Book Explores Race And Identity In Magical Saga Ahead Of HBO Series",
-      "link": "https://www.forbes.com/sites/joshweiss/2026/12/18/new-harry-potter-book-explores-race-and-identity-in-magical-saga-ahead-of-hbo-series/",
-      "date": "Fri, 18 Dec 2026 14:50:56 -0500"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel's democracy has spoken - now give the new government a chance - opinion",
-      "link": "https://www.jpost.com/opinion/article-918509",
-      "date": "Fri, 18 Dec 2026 19:48:45 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Consumer Sentiment Grows Amid Holiday Discounts—As New Year Economic Concerns Remain",
-      "link": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/18/consumer-sentiment-grows-amid-holiday-discounts-as-new-year-economic-concerns-remain/",
-      "date": "Fri, 18 Dec 2026 14:41:32 -0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Tinubu returns from Trump’s America: Who trusted whom?, By Yushau A. Shuaib",
-      "link": "https://www.premiumtimesng.com/opinion/933466-tinubu-returns-from-trumps-america-who-trusted-whom-by-yushau-a-shuaib.html",
-      "date": "Fri, 18 Dec 2026 19:40:11 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'Wishful thinking': Experts cast doubt on Government's push to cut reoffending",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3269691/wishful-thinking-experts-cast-doubt-on-government-s-push-to-cut-reoffending",
-      "date": "Sat, 19 Dec 2026 08:29:28 +1300"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "JD Vance Is Bragging About Bringing Back the Great Depression",
-      "link": "https://www.thebulwark.com/p/jd-vance-is-bragging-about-bringing",
-      "date": "Fri, 18 Dec 2026 19:28:12 GMT"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Man arrested after Epsom police operation",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3270711/man-arrested-after-epsom-police-operation",
-      "date": "Sat, 19 Dec 2026 08:28:00 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Country Life: Timber, trails and three generations at Summerhill",
-      "link": "https://www.rnz.co.nz/news/country/3270648/country-life-timber-trails-and-three-generations-at-summerhill",
-      "date": "Sat, 19 Dec 2026 08:25:15 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Country Life: Rural butchers keep pace with Christmas demand",
-      "link": "https://www.rnz.co.nz/news/country/3270647/country-life-rural-butchers-keep-pace-with-christmas-demand",
-      "date": "Sat, 19 Dec 2026 08:25:15 +1300"
     }
   ],
   "feeds_status": [
