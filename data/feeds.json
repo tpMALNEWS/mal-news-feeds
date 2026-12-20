@@ -1,23 +1,303 @@
 {
-  "generated": "2026-12-20T00:23:09.305Z",
+  "generated": "2026-12-20T03:29:21.864Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "UN deadlock opens door to historic interim appointment",
+      "link": "https://www.dawn.com/news/2052484/un-deadlock-opens-door-to-historic-interim-appointment",
+      "date": "Sun, 20 Dec 2026 08:23:15 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Delhi court orders case against Sonia Gandhi over voter roll",
+      "link": "https://www.dawn.com/news/2052476/delhi-court-orders-case-against-sonia-gandhi-over-voter-roll",
+      "date": "Sun, 20 Dec 2026 08:13:10 +0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird",
+      "link": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/",
+      "date": "Sat, 19 Dec 2026 22:09:02 -0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Fuel subsidy ends today; funds held for future shocks",
+      "link": "https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks",
+      "date": "Sun, 20 Dec 2026 08:05:52 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Los otros hechos que fueron noticia en el país",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/los-otros-hechos-que-fueron-noticia-en-el-pais-3610654",
+      "date": "2026-12-19T22:05:00-05:00"
+    },
+    {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-protests-turn-violent-netanyahu-vows-bring-down-eisenkots",
-      "date": "Sun, 20 Dec 2026 00:16:09 +0000"
+      "title": "Jordan executes October church attack perpetrators",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-executes-october-church-attack-perpetrators",
+      "date": "Sun, 20 Dec 2026 03:00:53 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+      "date": "Sun, 20 Dec 2026 03:00:05 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[Two Pronged] My long-term boyfriend is pressuring me to send him nude photos",
+      "link": "https://www.rappler.com/people/human-interest/two-pronged-long-term-boyfriend-pressuring-send-nude-photos/",
+      "date": "Sun, 20 Dec 2026 11:00:00 +0800"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
+      "link": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
+      "date": "Sun, 20 Dec 2026 07:58:29 +0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+      "link": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+      "date": "Sun, 20 Dec 2026 02:56:06 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 02:47:23 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
+      "date": "Sun, 20 Dec 2026 02:44:53 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Eastern Bay of Plenty man sentenced over secret filming of colleagues and club members",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3281071/eastern-bay-of-plenty-man-sentenced-over-secret-filming-of-colleagues-and-club-members",
+      "date": "Sun, 20 Dec 2026 15:42:53 +1300"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Confessions of a ‘single-issue’ One Nation voter",
+      "link": "https://www.spectator.com.au/2026/12/confessions-of-a-single-issue-one-nation-voter/",
+      "date": "Sun, 20 Dec 2026 02:39:38 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong records 10.3-degree winter low amid strong monsoon signal",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
+      "date": "Sun, 20 Dec 2026 02:31:26 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+      "date": "Sun, 20 Dec 2026 02:24:58 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 02:13:56 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+      "date": "Sun, 20 Dec 2026 02:11:53 +0000"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Roger Cook vows to double down on housing after his 'toughest' year",
-      "link": "https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530",
-      "date": "Sun, 20 Dec 2026 00:15:20 +0000"
+      "title": "Flights cancelled as QantasLink pilots begin week of industrial action",
+      "link": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+      "date": "Sun, 20 Dec 2026 02:09:19 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Ōpōtiki children get free glasses as hundreds more wait for help",
+      "link": "https://www.rnz.co.nz/news/community/3280908/opotiki-children-get-free-glasses-as-hundreds-more-wait-for-help",
+      "date": "Sun, 20 Dec 2026 15:06:13 +1300"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "JD Vance faces hostile reception at Turning Point USA gathering",
+      "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
+      "date": "Sun, 20 Dec 2026 02:04:39 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Cemetery volunteer named Graves discovers war veterans in unmarked plots",
+      "link": "https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504",
+      "date": "Sun, 20 Dec 2026 02:02:07 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "How cybersecurity researchers talked an AI hacker out of its job",
+      "link": "https://www.rappler.com/technology/features/cybersecurity-researchers-qurium-talked-out-ai-hacker-eni/",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0800"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "El Presidente de la República pidió respeto por la Policía Nacional tras choque entre alcaldesa de San Onofre y uniformados, en carretera de Sucre",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-presidente-de-la-republica-pidio-respeto-por-la-policia-nacional-tras-choque-entre-alcaldesa-de-san-onofre-y-uniformados-en-carretera-de-sucre-3610688",
+      "date": "2026-12-19T20:59:02-05:00"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "IRGC says four tankers on fire in Hormuz after explosions",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+      "date": "Sun, 20 Dec 2026 01:58:04 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/woman-child-among-10-palestinians-killed-israeli-attacks-gaza",
+      "date": "Sun, 20 Dec 2026 01:42:05 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Unborn baby dies after Napier crash",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3280808/unborn-baby-dies-after-napier-crash",
+      "date": "Sun, 20 Dec 2026 14:41:59 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 01:41:09 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Renaming the past",
+      "link": "https://www.spectator.com.au/2026/12/renaming-the-past/",
+      "date": "Sun, 20 Dec 2026 01:33:28 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Bulwark Book Club: ‘T: The Story of Testosterone’ (w/ Carole Hooven)",
+      "link": "https://www.thebulwark.com/p/bulwark-book-club-t-the-story-of",
+      "date": "Sun, 20 Dec 2026 01:30:35 GMT"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Jetski exclusion zones may be expanded to more Adelaide beaches",
+      "link": "https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322",
+      "date": "Sun, 20 Dec 2026 01:29:29 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Why are US servicemen leaving the military?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 01:12:41 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "‘Parang artista’: Locals look back on Cardinal Tagle’s first years in Mendez, Cavite",
+      "link": "https://www.rappler.com/people/profiles/cardinal-luis-tagle-first-years-mendez-cavite/",
+      "date": "Sun, 20 Dec 2026 09:00:00 +0800"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "What to know about the automatic draft",
+      "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
+      "date": "Sun, 20 Dec 2026 00:56:21 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "One dead, four injured after jetboat flips on North Canterbury river",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3279214/one-dead-four-injured-after-jetboat-flips-on-north-canterbury-river",
+      "date": "Sun, 20 Dec 2026 13:53:03 +1300"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+      "link": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+      "date": "Sun, 20 Dec 2026 00:34:13 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Vale Grant Piper: A Champion for Rural Australia",
+      "link": "https://www.spectator.com.au/2026/12/vale-grant-piper-a-champion-for-rural-australia/",
+      "date": "Sun, 20 Dec 2026 00:28:04 +0000"
     },
     {
       "fuente": "The Hill",
@@ -26,54 +306,6 @@
       "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
       "link": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
       "date": "Sun, 20 Dec 2026 00:12:45 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Aussies desperate for wickets as Black Caps build lead on day four",
-      "link": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
-      "date": "Sun, 20 Dec 2026 00:08:01 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Anti-govt protests erupt in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 00:04:24 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Jordan to execute three men sentenced to death over Church shooting",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-execute-three-men-sentenced-death-over-church-shooting",
-      "date": "Sun, 20 Dec 2026 00:02:47 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'Incredible' yield for WA farmers, despite fuel and fertiliser shortages",
-      "link": "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320",
-      "date": "Sun, 20 Dec 2026 00:02:34 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 00:00:26 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
-      "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
-      "date": "Sun, 20 Dec 2026 00:00:06 +0000"
     },
     {
       "fuente": "Rappler",
@@ -90,238 +322,6 @@
       "title": "Orquesta Aragón, Henry Fiol y los clásicos de diciembre: tres encuentros con la memoria musical en la Feria de Cali",
       "link": "https://www.eltiempo.com/colombia/cali/orquesta-aragon-henry-fiol-y-los-clasicos-de-diciembre-tres-encuentros-con-la-memoria-musical-en-la-feria-de-cali-3610684",
       "date": "2026-12-19T18:52:37-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Hundreds of litres of sulphuric acid spills onto SH1 in Dunedin",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "date": "Sun, 20 Dec 2026 12:52:33 +1300"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Netanyahu urges toppling of new Israeli government amid violent protests",
-      "link": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
-      "date": "Sat, 19 Dec 2026 23:51:49 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Why has Nigeria’s national power grid crashed again?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-      "date": "Sat, 19 Dec 2026 23:48:26 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-      "date": "Sat, 19 Dec 2026 23:46:30 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Why Trump’s public stand with Israel and the Jewish people matters - opinion",
-      "link": "https://www.jpost.com/opinion/article-918715",
-      "date": "Sat, 19 Dec 2026 23:40:26 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Voraz incendio en el apartamento de un sexto piso obligó a evacuar a 200 personas en Bello, Antioquia; un perrito murió",
-      "link": "https://www.eltiempo.com/colombia/medellin/voraz-incendio-en-un-apartamento-de-un-sexto-piso-obligo-a-evacuar-a-200-personas-en-bello-antioquia-un-perro-murio-3610678",
-      "date": "2026-12-19T18:32:28-05:00"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
-      "date": "Sat, 19 Dec 2026 23:28:29 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
-      "link": "https://www.middleeasteye.net/news/israeli-far-right-protests-turn-violent-netanyahu-vows-bring-down-eisenkots-government",
-      "date": "Sat, 19 Dec 2026 23:06:33 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "TPUSA’s Big Weekend Is Already Going Off the Rails",
-      "link": "https://www.thebulwark.com/p/tpusas-big-weekend-is-already-going",
-      "date": "Sat, 19 Dec 2026 23:00:21 GMT"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-      "date": "Sat, 19 Dec 2026 23:00:10 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Carlson says Trump, Miller 'betrayed' voters",
-      "link": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/",
-      "date": "Sat, 19 Dec 2026 22:50:44 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Jordan to execute three men over deadly church attack, state media says",
-      "link": "https://www.al-monitor.com/originals/2026/12/jordan-execute-three-men-over-deadly-church-attack-state-media-says",
-      "date": "2026-12-19T17:46:27-0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Ruapehu and Whanganui District Councils sign documents for new jointly-owned water services",
-      "link": "https://www.rnz.co.nz/news/community/3279854/ruapehu-and-whanganui-district-councils-sign-documents-for-new-jointly-owned-water-services",
-      "date": "Sun, 20 Dec 2026 11:45:02 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Winning MLS Cup Should Be First Step To Keep Whitecaps In Vancouver",
-      "link": "https://www.forbes.com/sites/michaellewis/2026/12/19/winning-mls-cup-should-be-first-step-to-keep-whitecaps-in-vancouver/",
-      "date": "Sat, 19 Dec 2026 17:44:25 -0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night",
-      "link": "https://www.premiumtimesng.com/promoted/933684-uba-locale-opens-in-lagos-to-massive-crowd-as-2baba-headlines-opening-night.html",
-      "date": "Sat, 19 Dec 2026 22:38:41 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
-      "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
-      "date": "Sat, 19 Dec 2026 22:18:22 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-      "date": "Sat, 19 Dec 2026 22:07:15 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
-      "link": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672",
-      "date": "2026-12-19T17:06:31-05:00"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "NYT ‘Connections’ Hints, Clues And Answers For Sunday, December 20",
-      "link": "https://www.forbes.com/sites/erikkain/2026/12/19/nyt-connections-hints-clues-and-answers-for-sunday-december-20/",
-      "date": "Sat, 19 Dec 2026 17:06:29 -0500"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "The road to Democratic hearts goes through Palestine, and Israel must adapt - opinion",
-      "link": "https://www.jpost.com/opinion/article-918556",
-      "date": "Sat, 19 Dec 2026 22:05:44 GMT"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Christmas is in five days - here's what the weather has in store",
-      "link": "https://www.rnz.co.nz/news/weather/3279570/christmas-is-in-five-days-here-s-what-the-weather-has-in-store",
-      "date": "Sun, 20 Dec 2026 11:04:21 +1300"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Kushnir must ensure Israel welcomes every Jew seeking a safe haven from antisemitism - opinion",
-      "link": "https://www.jpost.com/opinion/article-918525",
-      "date": "Sat, 19 Dec 2026 21:59:36 GMT"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
-      "link": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
-      "date": "Sat, 19 Dec 2026 21:57:29 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "UAE president, Israeli PM discuss bilateral ties in phone call",
-      "link": "https://www.al-monitor.com/originals/2026/12/uae-president-israeli-pm-discuss-bilateral-ties-phone-call",
-      "date": "2026-12-19T16:46:29-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn",
-      "date": "2026-12-19T16:46:29-0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Locked Out By MLB, Players, Prospects Keep Playing In Winter Leagues",
-      "link": "https://www.forbes.com/sites/chuckmurr/2026/12/19/locked-out-by-mlb-players-prospects-keep-playing-in-winter-leagues/",
-      "date": "Sat, 19 Dec 2026 16:26:53 -0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Vuelve el MIOCable a volar sobre la ladera de Cali: así fueron los arreglos tras cuatro meses de suspensión por el terremoto y así retomó su operación",
-      "link": "https://www.eltiempo.com/colombia/cali/vuelve-el-miocable-a-volar-sobre-la-ladera-de-cali-asi-fueron-los-arreglos-tras-cuatro-meses-de-suspension-por-el-terremoto-y-asi-retomo-su-operacion-3610662",
-      "date": "2026-12-19T16:23:06-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
-      "link": "https://www.middleeasteye.net/news/massacre-them-all-we-want-videos-french-pupils-jewish-schools-sent-help-israeli-army-during",
-      "date": "Sat, 19 Dec 2026 21:21:59 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "One dead, four injured after jetboat flips on North Canterbury river",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3279214/one-dead-four-injured-after-jetboat-flips-on-north-canterbury-river",
-      "date": "Sun, 20 Dec 2026 10:14:25 +1300"
     }
   ],
   "feeds_status": [
