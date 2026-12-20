@@ -1,31 +1,287 @@
 {
-  "generated": "2026-12-20T18:36:26.037Z",
+  "generated": "2026-12-20T21:33:53.230Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "ABC News Australia",
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "2026 has exposed America as a giant with feet of clay",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay",
+      "date": "Sun, 20 Dec 2026 21:30:05 +0000"
+    },
+    {
+      "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Grab your Santa hat, it's time for the history quiz",
-      "link": "https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524",
-      "date": "Sun, 20 Dec 2026 18:30:00 +0000"
+      "title": "Federated Farmers wants audit of deer herd scheme",
+      "link": "https://www.rnz.co.nz/news/country/3291441/federated-farmers-wants-audit-of-deer-herd-scheme",
+      "date": "Mon, 21 Dec 2026 10:21:02 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 21:16:55 +0000"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "How to reach 100 points of recovery this festive season",
-      "link": "https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818",
-      "date": "Sun, 20 Dec 2026 18:30:00 +0000"
+      "title": "Man critically injured in axe attack north of Sunshine Coast",
+      "link": "https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618",
+      "date": "Sun, 20 Dec 2026 21:13:04 +0000"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "The best video games released in 2026",
-      "link": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
-      "date": "Sun, 20 Dec 2026 18:30:00 +0000"
+      "title": "Government takes $500 from man's bank account to pay someone else's fine",
+      "link": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+      "date": "Sun, 20 Dec 2026 21:11:22 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
+      "link": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722",
+      "date": "Sun, 20 Dec 2026 21:10:26 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man critically injured after serious assault in Christchurch",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3291154/man-critically-injured-after-serious-assault-in-christchurch",
+      "date": "Mon, 21 Dec 2026 10:06:43 +1300"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Prince William retrieves Christmas tree in festive family photos",
+      "link": "https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520",
+      "date": "Sun, 20 Dec 2026 21:01:20 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win",
+      "link": "https://www.premiumtimesng.com/news/more-news/933805-npfl-rivers-united-overtake-rangers-as-pillars-shake-up-title-race-with-away-win.html",
+      "date": "Sun, 20 Dec 2026 21:00:52 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza",
+      "link": "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza",
+      "date": "Sun, 20 Dec 2026 20:53:24 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The Good, Bad And Ugly From The Packers’ Win Over The Dolphins",
+      "link": "https://www.forbes.com/sites/robreischel/2026/12/20/the-good-bad-and-ugly-from-the-packers-win-over-the-dolphins/",
+      "date": "Sun, 20 Dec 2026 15:51:08 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
+      "link": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
+      "date": "Sun, 20 Dec 2026 20:48:10 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 20:47:08 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "These 7 senators voted to sink Trump nominee who attacked McConnell",
+      "link": "https://thehill.com/homenews/senate/6293650-seven-senators-sink-trump-nominee-who-attacked-mcconnell/",
+      "date": "Sun, 20 Dec 2026 20:44:53 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 20:40:02 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+      "date": "Sun, 20 Dec 2026 20:36:16 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Gottlieb says anger toward healthcare system is 'understandable' after Mangione sentencing",
+      "link": "https://thehill.com/policy/healthcare/6293360-scott-gottlieb-healthcare-luigi-mangione-sentencing/",
+      "date": "Sun, 20 Dec 2026 20:29:12 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Northern Lights Forecast: Here’s Where Aurora Could Be Visible Sunday",
+      "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/northern-lights-forecast-heres-where-aurora-could-be-visible-sunday/",
+      "date": "Sun, 20 Dec 2026 15:26:25 -0500"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Home Affairs joins long list of cyberattack victims ahead of national cabinet meeting",
+      "link": "https://www.crikey.com.au/2026/12/21/home-affairs-cyberattack-tony-burke-royal-commission-antisemitism-report/",
+      "date": "Sun, 20 Dec 2026 20:25:58 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "When WWE Star Oba Femi Could Return To Raw",
+      "link": "https://www.forbes.com/sites/blakeoestriecher/2026/12/20/when-wwe-star-oba-femi-could-return-to-raw/",
+      "date": "Sun, 20 Dec 2026 15:25:35 -0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo",
+      "link": "https://www.premiumtimesng.com/opinion/933802-opposition-columnist-as-a-goat-in-the-lions-den-by-festus-adedayo.html",
+      "date": "Sun, 20 Dec 2026 20:21:46 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "A new chapter - from corporate Canada to Canterbury berry farming",
+      "link": "https://www.rnz.co.nz/news/country/3287417/a-new-chapter-from-corporate-canada-to-canterbury-berry-farming",
+      "date": "Mon, 21 Dec 2026 09:21:04 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 20:19:08 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
+      "link": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/",
+      "date": "Sun, 20 Dec 2026 20:10:18 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Chasing Sunshine: Three Premier Golf Destinations In Southern California",
+      "link": "https://www.forbes.com/sites/break80/2026/12/20/chasing-sunshine-three-premier-golf-destinations-in-southern-california/",
+      "date": "Sun, 20 Dec 2026 14:46:14 -0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Sanwo-Olu orders probe into FESTAC gas explosion",
+      "link": "https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html",
+      "date": "Sun, 20 Dec 2026 19:45:12 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "French police detain 2 teenagers over ‘terror’ plot targeting Melenchon’s far-left party",
+      "link": "https://www.scmp.com/news/world/europe/article/3378778/french-police-detain-2-teenagers-over-terror-plot-targeting-melenchons-far-left-party",
+      "date": "Sun, 20 Dec 2026 19:39:55 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Quaid-i-Azam University disputes reports on campus clash, blames students",
+      "link": "https://www.dawn.com/news/2052600/quaid-i-azam-university-disputes-reports-on-campus-clash-blames-students",
+      "date": "Mon, 21 Dec 2026 00:23:59 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+      "link": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+      "date": "Mon, 21 Dec 2026 00:15:08 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Tinubu approves new Nigerian consulates in Houston, Chicago",
+      "link": "https://www.premiumtimesng.com/news/more-news/933796-tinubu-approves-new-nigerian-consulates-in-houston-chicago.html",
+      "date": "Sun, 20 Dec 2026 19:14:22 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Over-heating risk revealed in Wellington council housing flats",
+      "link": "https://www.rnz.co.nz/news/weather/3288383/over-heating-risk-revealed-in-wellington-council-housing-flats",
+      "date": "Mon, 21 Dec 2026 08:02:05 +1300"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Why is Netanyahu popular among the Iranian people? - opinion",
+      "link": "https://www.jpost.com/opinion/article-918778",
+      "date": "Sun, 20 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Frustran ataque terrorista con un camión bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
+      "link": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
+      "date": "2026-12-20T13:58:37-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "'La estación de Policía está blindada, pero la Alcaldía no y vamos a seguir siendo víctimas; esta guerra no es nuestra': alcalde de Inzá tras ataque",
+      "link": "https://www.eltiempo.com/colombia/cali/la-estacion-de-policia-esta-blindada-pero-la-alcaldia-no-y-vamos-a-seguir-siendo-victimas-esta-guerra-no-es-nuestra-alcalde-de-inza-tras-ataque-3610738",
+      "date": "2026-12-20T13:51:28-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Gobernación ofrece $ 60 millones de recompensa por el paradero de los autores de la masacre de Quinchía, Risaralda, que dejó 8 jóvenes muertos",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobierno-ofrece-60-millones-de-recompensa-por-el-paradero-de-los-autores-de-la-masacre-de-quinchia-risaralda-que-dejo-8-jovenes-muertos-3610768",
+      "date": "2026-12-20T13:32:23-05:00"
     },
     {
       "fuente": "SCMP",
@@ -39,65 +295,9 @@
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Gobierno ofrece $ 60 millones de recompensa por el paradero de los autores de la masacre de Quinchía, Risaralda, que dejó 8 jóvenes muertos",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobierno-ofrece-60-millones-de-recompensa-por-el-paradero-de-los-autores-de-la-masacre-de-quinchia-risaralda-que-dejo-8-jovenes-muertos-3610768",
-      "date": "2026-12-20T13:22:28-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "SH1 reopens after Dunedin acid spill",
-      "link": "https://www.rnz.co.nz/news/regional/3288658/sh1-reopens-after-dunedin-acid-spill",
-      "date": "Mon, 21 Dec 2026 07:20:34 +1300"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Live updates: Lame-duck winds down after early Senate votes",
-      "link": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
-      "date": "Sun, 20 Dec 2026 18:18:29 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Law and order top of the agenda as Victorian parliament resumes",
-      "link": "https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008",
-      "date": "Sun, 20 Dec 2026 18:16:42 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
       "title": "Murió en Medellín el soldado vallecaucano Ricardo Suárez Orozco tras sufrir graves heridas en ataque con explosivos en Anorí, Antioquia",
       "link": "https://www.eltiempo.com/colombia/cali/murio-en-medellin-el-soldado-vallecaucano-ricardo-suarez-orozco-tras-sufrir-graves-heridas-en-ataque-con-explosivos-en-anori-antioquia-3610766",
       "date": "2026-12-20T13:15:48-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'We didn't know': Mother advocates for water safety after accidental drowning deaths of husband and son",
-      "link": "https://www.rnz.co.nz/news/regional/3287420/we-didn-t-know-mother-advocates-for-water-safety-after-accidental-drowning-deaths-of-husband-and-son",
-      "date": "Mon, 21 Dec 2026 07:14:57 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Over-heating risk revealed in Wellington council housing flats",
-      "link": "https://www.rnz.co.nz/news/weather/3288383/over-heating-risk-revealed-in-wellington-council-housing-flats",
-      "date": "Mon, 21 Dec 2026 07:05:44 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Napier tops 27C as Christmas week begins: Monday's weather forecast",
-      "link": "https://www.rnz.co.nz/news/weather/3288382/napier-tops-27c-as-christmas-week-begins-monday-s-weather-forecast",
-      "date": "Mon, 21 Dec 2026 07:05:44 +1300"
     },
     {
       "fuente": "The Jerusalem Post",
@@ -108,30 +308,6 @@
       "date": "Sun, 20 Dec 2026 18:00:00 GMT"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Sanwo-Olu appoints Ayoola new Lagos SSG",
-      "link": "https://www.premiumtimesng.com/regional/ssouth-west/933788-sanwo-olu-appoints-ayoola-new-lagos-ssg.html",
-      "date": "Sun, 20 Dec 2026 17:59:16 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines",
-      "link": "https://www.premiumtimesng.com/regional/ssouth-west/933785-lagos-govt-dismisses-ineffectiveness-concerns-about-112-767-emergency-lines.html",
-      "date": "Sun, 20 Dec 2026 17:55:25 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-      "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 17:55:17 +0000"
-    },
-    {
       "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
       "tipo": "opinion",
@@ -140,188 +316,12 @@
       "date": "Sun, 20 Dec 2026 17:48:23 GMT"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-      "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 17:46:07 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Frustran ataque terrorista con un carro bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
-      "link": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
-      "date": "2026-12-20T12:43:37-05:00"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 17:39:17 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "MDCN begins review of Nigeria’s medical ethics code after 18 years",
-      "link": "https://www.premiumtimesng.com/health/health-news/933780-mdcn-begins-review-of-nigerias-medical-ethics-code-after-18-years.html",
-      "date": "Sun, 20 Dec 2026 17:36:42 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Kennedy: Trump 'did not like the language' in part of the annual defense bill",
-      "link": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
-      "date": "Sun, 20 Dec 2026 17:36:32 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal",
-      "link": "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/",
-      "date": "Sun, 20 Dec 2026 17:32:23 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-      "date": "Sun, 20 Dec 2026 17:31:13 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "‘Star Wars’ Action Figure Of George Lucas On Way To Mark 50th Anniversary Of Sci-Fi Classic",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/20/star-wars-action-figure-of-george-lucas-on-way-to-mark-50th-anniversary-of-sci-fi-classic/",
-      "date": "Sun, 20 Dec 2026 12:22:56 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "‘Avengers: Doomsday’ Grosses $365 Million At Domestic Box Office, Smashing Record Set By ‘Spider-Man: Brand New Day’",
-      "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/avengers-doomsday-grosses-365-million-at-domestic-box-office-smashing-record-set-by-spider-man-brand-new-day/",
-      "date": "Sun, 20 Dec 2026 12:20:56 -0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Kennedy on export control changes: 'This is pancreatic cancer serious'",
-      "link": "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-      "date": "Sun, 20 Dec 2026 17:17:48 +0000"
-    },
-    {
       "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
       "title": "The Epstein Cover-Up Runs Deeper Than We Imagined (w/ Lauren Hersh) | Bulwark on Sunday",
       "link": "https://www.thebulwark.com/p/the-epstein-cover-up-runs-deeper",
       "date": "Sun, 20 Dec 2026 17:16:08 GMT"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Eisenkot’s Iran strategy has a dangerous blind spot - opinion",
-      "link": "https://www.jpost.com/opinion/article-918529",
-      "date": "Sun, 20 Dec 2026 17:10:42 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/933770-fountain-of-life-crisis-rooted-in-jimmy-tolus-disagreement-board-secretary-alleges.html",
-      "date": "Sun, 20 Dec 2026 17:08:08 +0000"
-    },
-    {
-      "fuente": "Novastan",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Beyond nomadism: Rethinking Mongolia’s relationship with the land",
-      "link": "https://novastan.org/en/environment/mongolia-pastoral-communities-nomadism-conservation/",
-      "date": "Sun, 20 Dec 2026 17:03:43 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Scam Predictions For 2027: AI Fraud, Deepfakes And Identity Theft",
-      "link": "https://www.forbes.com/sites/steveweisman/2026/12/20/scam-predictions-for-2027-ai-fraud-deepfakes-and-identity-theft/",
-      "date": "Sun, 20 Dec 2026 12:03:39 -0500"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "When both sides lose: Making sense of the Israeli elections - opinion",
-      "link": "https://www.jpost.com/opinion/article-918784",
-      "date": "Sun, 20 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "What Oil Markets Got Wrong Twice About Hormuz In 2026",
-      "link": "https://www.forbes.com/sites/guneyyildiz/2026/12/20/what-oil-markets-got-wrong-twice-about-hormuz-in-2026/",
-      "date": "Sun, 20 Dec 2026 11:54:42 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Punjab official suspended over alleged misuse of Pera vehicle",
-      "link": "https://www.dawn.com/news/2052587/punjab-official-suspended-over-alleged-misuse-of-pera-vehicle",
-      "date": "Sun, 20 Dec 2026 21:49:13 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-      "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 16:46:28 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
-      "link": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
-      "date": "Sun, 20 Dec 2026 21:42:40 +0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Medellín suspenderá el pico y placa desde el 23 de diciembre hasta el 11 de enero del próximo año: así regirá la medida en la capital de Antioquia",
-      "link": "https://www.eltiempo.com/colombia/medellin/medellin-suspendera-el-pico-y-placa-desde-el-23-de-diciembre-hasta-el-11-de-enero-del-proximo-ano-asi-regira-la-medida-en-la-capital-de-antioquia-3610754",
-      "date": "2026-12-20T11:38:57-05:00"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
-      "link": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
-      "date": "2026-12-20T11:30:22-0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "New Israeli government pushes for mandatory three-year military service amid shortage of soldiers",
-      "link": "https://www.middleeasteye.net/news/israel-pushes-mandatory-three-year-military-service-after-reported-shortage-soldiers",
-      "date": "Sun, 20 Dec 2026 16:19:34 +0000"
     }
   ],
   "feeds_status": [
