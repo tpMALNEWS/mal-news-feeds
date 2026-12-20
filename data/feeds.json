@@ -1,223 +1,47 @@
 {
-  "generated": "2026-12-20T06:32:14.360Z",
+  "generated": "2026-12-20T09:25:24.934Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "NPFL: Biffo reveals why Enyimba struggle, targets goalscoring revival",
-      "link": "https://www.premiumtimesng.com/sports/football/933693-npfl-biffo-reveals-why-enyimba-struggle-targets-goalscoring-revival.html",
-      "date": "Sun, 20 Dec 2026 06:27:38 +0000"
+      "title": "Bangladesh deploys security personnel after protest deaths",
+      "link": "https://www.dawn.com/news/2052567/bangladesh-deploys-security-personnel-after-protest-deaths",
+      "date": "Sun, 20 Dec 2026 14:23:51 +0500"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "AI agents can now do our Christmas shopping. But can we trust them?",
-      "link": "https://www.rnz.co.nz/news/business/3282262/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them",
-      "date": "Sun, 20 Dec 2026 19:20:44 +1300"
+      "title": "Hong Kong taxi mounts planter in Admiralty; no injuries reported",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378752/hong-kong-taxi-mounts-planter-admiralty-no-injuries-reported",
+      "date": "Sun, 20 Dec 2026 09:19:51 +0000"
     },
     {
-      "fuente": "Middle East Eye",
+      "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli airstrike kills two, wounds several others in Gaza",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza",
-      "date": "Sun, 20 Dec 2026 06:20:41 +0000"
+      "tipo": "opinion",
+      "title": "Want to beat the loneliness epidemic? Take a lesson from Israelis - opinion",
+      "link": "https://www.jpost.com/opinion/article-918431",
+      "date": "Sun, 20 Dec 2026 09:14:28 GMT"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Pacific Highway closed as crews clear toxic hazard after truck rollover",
-      "link": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
-      "date": "Sun, 20 Dec 2026 06:18:11 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Hong Kong to prosecute 5 contractors over construction site smoking-ban breaches",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3378744/hong-kong-prosecute-5-contractors-over-construction-site-smoking-ban-breaches",
-      "date": "Sun, 20 Dec 2026 06:09:04 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Miscommunication led to grandmother's hospital morphine overdose, inquest finds",
-      "link": "https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440",
-      "date": "Sun, 20 Dec 2026 06:04:32 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
+      "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says",
-      "date": "Sun, 20 Dec 2026 06:02:11 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
-      "date": "Sun, 20 Dec 2026 06:00:39 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China widens science corruption net to civilian researchers. So who is next?",
-      "link": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next",
-      "date": "Sun, 20 Dec 2026 06:00:10 +0000"
+      "tipo": "opinion",
+      "title": "Eisenkot must undo all the damage Netanyahu caused to Israel - opinion",
+      "link": "https://www.jpost.com/opinion/article-918552",
+      "date": "Sun, 20 Dec 2026 09:11:11 GMT"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
-      "link": "https://www.rappler.com/technology/features/tech-thoughts-season-ai-powered-cyberattacks/",
-      "date": "Sun, 20 Dec 2026 14:00:00 +0800"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Anwar Maqsood’s last stage play blends humour with social commentary",
-      "link": "https://www.dawn.com/news/2052428/anwar-maqsoods-last-stage-play-blends-humour-with-social-commentary",
-      "date": "Sun, 20 Dec 2026 10:59:39 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "29 Israeli cops wounded as protests against new govt turn violent",
-      "link": "https://www.dawn.com/news/2052543/29-israeli-cops-wounded-as-protests-against-new-govt-turn-violent",
-      "date": "Sun, 20 Dec 2026 10:58:10 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
-      "date": "Sun, 20 Dec 2026 05:57:19 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "AEW Worlds End 2026 Results As MJF Beats Kyle Fletcher For Record 4th World Title",
-      "link": "https://www.forbes.com/sites/alfredkonuwa/2026/12/20/aew-worlds-end-2026-results-as-mjf-beats-kyle-fletcher-for-record-4th-world-title/",
-      "date": "Sun, 20 Dec 2026 00:48:23 -0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-ministers-iran-and-pakistan-discuss-bilateral-regional-issues",
-      "date": "Sun, 20 Dec 2026 05:45:01 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 05:44:55 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Devin Haney Schools Liam Paro, Shifts Focus To 'Get Back' Vs. Ryan Garcia",
-      "link": "https://www.forbes.com/sites/brianmazique/2026/12/20/devin-haney-schools-liam-paro-shifts-focus-to-get-back-vs-ryan-garcia/",
-      "date": "Sun, 20 Dec 2026 00:41:31 -0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'A lot of healing to go' as hundreds paddle out for shark attack victim",
-      "link": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
-      "date": "Sun, 20 Dec 2026 05:41:25 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Warning to stay indoors as toxic smoke billows from Irymple industrial fire",
-      "link": "https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634",
-      "date": "Sun, 20 Dec 2026 05:36:17 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Tourists throng Murree as Met Office forecasts snowfall today",
-      "link": "https://www.dawn.com/news/2052425/tourists-throng-murree-as-met-office-forecasts-snowfall-today",
-      "date": "Sun, 20 Dec 2026 10:34:14 +0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Tyrese Haliburton Suffers Another Injury To Left Hamstring, Won’t Play For Pacers For Multiple Weeks",
-      "link": "https://www.forbes.com/sites/tonyeast/2026/12/20/tyrese-haliburton-suffers-another-injury-to-left-hamstring-wont-play-for-pacers-for-multiple-weeks/",
-      "date": "Sun, 20 Dec 2026 00:32:13 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
-      "link": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
-      "date": "Sun, 20 Dec 2026 10:30:18 +0500"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Swedish trade official sees fresh India opportunities under EU trade pact",
-      "link": "https://www.business-standard.com/economy/news/swedish-trade-official-sees-fresh-india-opportunities-under-eu-trade-pact-126122000127_1.html",
-      "date": "Sun, 20 Dec 2026 10:53:13 +0530"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran's military chief warns of 'greater risk' to US troops if war resumes",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-warns-greater-risk-us-troops-if-war-resumes",
-      "date": "Sun, 20 Dec 2026 05:18:44 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-      "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 05:17:46 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Former Fiji sprinter focused on building Cook Islands' next generation of athletes",
-      "link": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-      "date": "Sun, 20 Dec 2026 18:15:56 +1300"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "How artist June Digan turns childhood nostalgia into everyday art",
-      "link": "https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/",
-      "date": "Sun, 20 Dec 2026 13:10:39 +0800"
+      "title": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+      "link": "https://www.rappler.com/people/actors/agapito-filipinana-oscars-shortlist-indie-actors/",
+      "date": "Sun, 20 Dec 2026 17:00:00 +0800"
     },
     {
       "fuente": "RNZ",
@@ -225,103 +49,279 @@
       "tipo": "noticia",
       "title": "Hundreds of litres of sulphuric acid spills onto SH1 in Dunedin",
       "link": "https://www.rnz.co.nz/news/emergencies_local/3280292/hundreds-of-litres-of-sulphuric-acid-spills-onto-sh1-in-dunedin",
-      "date": "Sun, 20 Dec 2026 17:57:29 +1300"
+      "date": "Sun, 20 Dec 2026 21:56:27 +1300"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "PSU disinvestment hits 8-year high at ₹60,262 crore, IDBI Bank sale leads",
-      "link": "https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html",
-      "date": "Sun, 20 Dec 2026 10:26:14 +0530"
+      "title": "Australia's Head offered record PSL deal by Multan Sultans, reports say",
+      "link": "https://www.dawn.com/news/2052564/australias-head-offered-record-psl-deal-by-multan-sultans-reports-say",
+      "date": "Sun, 20 Dec 2026 13:54:23 +0500"
     },
     {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Netanyahu learned nothing from October 7, and now he is flirting with civil war - opinion",
-      "link": "https://www.jpost.com/opinion/article-918723",
-      "date": "Sun, 20 Dec 2026 04:39:22 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 04:32:33 +0000"
+      "title": "Abiodun to flag off Ogun East Senate campaign Sunday, unveil empowerment scheme",
+      "link": "https://www.premiumtimesng.com/promoted/933690-abiodun-to-flag-off-ogun-east-senate-campaign-sunday-unveil-empowerment-scheme.html",
+      "date": "Sun, 20 Dec 2026 08:53:10 +0000"
     },
     {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Tim Miller Threatened With Arrest at Texas Detention Center",
-      "link": "https://www.thebulwark.com/p/tim-miller-threatened-with-arrest",
-      "date": "Sun, 20 Dec 2026 04:30:51 GMT"
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Black Caps deservedly in the box seat against injury-ravaged Australia",
+      "link": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882",
+      "date": "Sun, 20 Dec 2026 08:52:30 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Akor Adams, Akinsanmiro set for Serie A relegation battle",
+      "link": "https://www.premiumtimesng.com/sports/football/933696-akor-adams-akinsanmiro-set-for-serie-a-relegation-battle.html",
+      "date": "Sun, 20 Dec 2026 08:48:04 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
+      "link": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+      "date": "Sun, 20 Dec 2026 08:39:51 GMT"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
-      "link": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
-      "date": "Sun, 20 Dec 2026 04:15:50 +0000"
+      "title": "Senate sinks $1.15 trillion defense bill",
+      "link": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+      "date": "Sun, 20 Dec 2026 08:38:03 +0000"
     },
     {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Inzá, el pueblo bajo fuego, drones y zozobra en el Cauca: así fue la madrugada en que la fiesta acabó en caos y llegaron dos niños al mundo",
-      "link": "https://www.eltiempo.com/colombia/cali/inza-el-pueblo-bajo-fuego-drones-y-zozobra-en-el-cauca-asi-fue-la-madrugada-en-que-la-fiesta-acabo-en-caos-y-nacieron-dos-vidas-3610643",
-      "date": "2026-12-19T23:05:00-05:00"
+      "title": "Cyber attacks hit Australia's Home Affairs department, govt systems in Canada's Alberta",
+      "link": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-govt-systems-in-canadas-alberta",
+      "date": "Sun, 20 Dec 2026 13:37:34 +0500"
     },
     {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "El terremoto que fracturó medio país: cuatro meses entre dolor y esperanza",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
-      "date": "2026-12-19T23:01:00-05:00"
+      "title": "AI can't beat our Knowledge, say London's black cab drivers",
+      "link": "https://www.dawn.com/news/2052562/ai-cant-beat-our-knowledge-say-londons-black-cab-drivers",
+      "date": "Sun, 20 Dec 2026 13:36:17 +0500"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Australia’s Department of Home Affairs hit by cyberattack",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 03:55:02 +0000"
+      "title": "Quick hits: Unknown faces in the field as Aussies drop like flies",
+      "link": "https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162",
+      "date": "Sun, 20 Dec 2026 08:32:00 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "How many more data breaches before companies in Hong Kong act?",
+      "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+      "date": "Sun, 20 Dec 2026 08:30:07 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+      "link": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+      "date": "Sun, 20 Dec 2026 08:22:32 GMT"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
+      "link": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+      "date": "Sun, 20 Dec 2026 08:20:23 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Senate confirms final Trump district court judge of 119th Congress",
-      "link": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
-      "date": "Sun, 20 Dec 2026 03:54:27 +0000"
+      "title": "Senate passes bipartisan health care package",
+      "link": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+      "date": "Sun, 20 Dec 2026 08:19:38 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Senate passes short-term FISA renewal measures",
+      "link": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+      "date": "Sun, 20 Dec 2026 08:15:19 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Emergencia en el Catatumbo por ataques con drones cargados de explosivos en Tibú y El Tarra: reportan varios heridos",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/emergencia-en-el-catatumbo-por-ataques-con-drones-cargados-de-explosivos-en-tibu-y-el-tarra-reportan-varios-heridos-3610722",
+      "date": "2026-12-20T03:05:41-05:00"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hiker, 68, rescued in Hong Kong after 10-hour search amid plunge in temperatures",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378747/hiker-68-rescued-hong-kong-after-10-hour-search-amid-plunge-temperatures",
+      "date": "Sun, 20 Dec 2026 08:03:46 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Morning recap",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+      "date": "Sun, 20 Dec 2026 08:02:39 +0000"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Built and bought in: How UP turned transferees into a UAAP dynasty",
-      "link": "https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/",
-      "date": "Sun, 20 Dec 2026 11:52:33 +0800"
+      "title": "Healthcare leader, OFW ‘nanay’ in Dubai receive Presidential Awards",
+      "link": "https://www.rappler.com/people/newsmakers/dubai-overseas-filipino-workers-presidential-awards-2026/",
+      "date": "Sun, 20 Dec 2026 16:00:00 +0800"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "New tax rules, banking norms, and labour laws: What changed in 2026?",
-      "link": "https://www.business-standard.com/economy/news/new-tax-rules-banking-norms-and-labour-laws-what-changed-in-2026-126121900425_1.html",
-      "date": "Sun, 20 Dec 2026 09:00:00 +0530"
+      "title": "Dozens of Palestinians detained by Israeli forces during West Bank raids",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/dozens-palestinians-detained-israeli-forces-during-west-bank-raids",
+      "date": "Sun, 20 Dec 2026 07:59:24 +0000"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/",
-      "date": "Sat, 19 Dec 2026 22:09:02 -0500"
+      "title": "Indiana Pacers To Sign Guard Blake Wesley Amidst Backcourt Injuries",
+      "link": "https://www.forbes.com/sites/tonyeast/2026/12/20/indiana-pacers-to-sign-guard-blake-wesley-amidst-backcourt-injuries/",
+      "date": "Sun, 20 Dec 2026 02:57:01 -0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Beckenham Baptist Church wins High Court fight over $3m properties",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3282933/beckenham-baptist-church-wins-high-court-fight-over-3m-properties",
+      "date": "Sun, 20 Dec 2026 20:48:56 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "British universities can no longer take international students for granted",
+      "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 07:47:06 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 07:43:34 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Inflation, tax gap char Japan’s all-you-can-eat barbecue joints",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3378745/inflation-tax-gap-char-japans-all-you-can-eat-barbecue-joints",
+      "date": "Sun, 20 Dec 2026 07:30:05 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "NFL Week 15 Monday Night Football Best Player Props—Chiefs Vs. Patriots",
+      "link": "https://www.forbes.com/sites/joshshepardson/2026/12/20/nfl-week-15-monday-night-football-best-player-props-chiefs-vs-patriots/",
+      "date": "Sun, 20 Dec 2026 02:21:57 -0500"
+    },
+    {
+      "fuente": "Confidencial",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "Lo que deja el G-20 de Doral: el principal perdedor fue el multilateralismo",
+      "link": "https://confidencial.digital/opinion/lo-que-deja-el-g-20-de-doral-el-principal-perdedor-fue-el-multilateralismo/",
+      "date": "Sun, 20 Dec 2026 07:20:00 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "FTAs open new growth avenues for India's electronics, digital services: ESC",
+      "link": "https://www.business-standard.com/economy/news/ftas-open-new-growth-avenues-for-india-s-electronics-digital-services-esc-126122000214_1.html",
+      "date": "Sun, 20 Dec 2026 12:49:52 +0530"
+    },
+    {
+      "fuente": "Confidencial",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "“Influencers”, cuando la propaganda política se disfraza de contenido",
+      "link": "https://confidencial.digital/opinion/influencers-cuando-la-propaganda-politica-se-disfraza-de-contenido/",
+      "date": "Sun, 20 Dec 2026 07:15:00 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army",
+      "date": "Sun, 20 Dec 2026 07:06:46 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Noches de Feria 2026: El InterContinental Cali vuelve a ser el epicentro del lujo, la salsa y la tradición decembrina",
+      "link": "https://www.eltiempo.com/colombia/noches-de-feria-2026-el-intercontinental-cali-vuelve-a-ser-el-epicentro-del-lujo-la-salsa-y-la-tradicion-decembrina-3610720",
+      "date": "2026-12-20T02:06:20-05:00"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Whatever happened to Fr. Rudy Romano?",
+      "link": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
+      "date": "Sun, 20 Dec 2026 15:00:00 +0800"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 06:59:54 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Coastguard scraps fixed-wing aerial search and rescue service",
+      "link": "https://www.rnz.co.nz/news/emergency/3282548/coastguard-scraps-fixed-wing-aerial-search-and-rescue-service",
+      "date": "Sun, 20 Dec 2026 19:59:26 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "No snow chain fines handed out in Queenstown Lakes, despite new rules",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3282541/no-snow-chain-fines-handed-out-in-queenstown-lakes-despite-new-rules",
+      "date": "Sun, 20 Dec 2026 19:59:15 +1300"
     }
   ],
   "feeds_status": [
