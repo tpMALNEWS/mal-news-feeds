@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-21T18:31:27.113Z",
+  "generated": "2026-12-21T21:28:59.349Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "How well do you know Christmas food traditions around the world?",
-      "link": "https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878",
-      "date": "Mon, 21 Dec 2026 18:30:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The cowboys and girls taking on the Southern Hemisphere's largest rodeo",
-      "link": "https://www.abc.net.au/news/2026-12-22/mount-isa-rodeo-dreams-qld-cowboys-bull-riders-belt-buckle/107510450",
-      "date": "Mon, 21 Dec 2026 18:30:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran will refer UAE to UN Security Council over role in US war",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
-      "date": "Mon, 21 Dec 2026 18:25:47 +0000"
-    },
-    {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Nigerian govt moves to strengthen public trust through coordinated security communication",
-      "link": "https://www.premiumtimesng.com/news/top-news/933953-nigerian-govt-moves-to-strengthen-public-trust-through-coordinated-security-communication.html",
-      "date": "Mon, 21 Dec 2026 18:22:36 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
-      "link": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
-      "date": "Mon, 21 Dec 2026 23:19:16 +0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Lakers’ Luka Dončić, Wizards’ Alex Sarr To Help Youth Sports Become More Affordable",
-      "link": "https://www.forbes.com/sites/markmedina/2026/12/21/lakers-luka-doni-wizards-alex-sarr-to-help-youth-sports-become-more-affordable/",
-      "date": "Mon, 21 Dec 2026 13:17:21 -0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "El centro educativo de Cartagena, que pasó de ser conocido como ‘Mi primera puñalada’ a ser uno de los colegios con mejor Icfes del país",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-centro-educativo-de-cartagena-que-paso-de-ser-conocido-como-mi-primera-punalada-a-ser-uno-de-los-colegios-mas-prestigiosos-del-pais-3610968",
-      "date": "2026-12-21T13:16:56-05:00"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "SpaceX Shares Hit Trump Accounts",
-      "link": "https://www.forbes.com/sites/saradorn/2026/12/21/spacex-shares-hit-trump-accounts/",
-      "date": "Mon, 21 Dec 2026 13:15:23 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Bilawal, Achakzai call for political dialogue, stress greater engagement essential to steer country out of crises",
-      "link": "https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises",
-      "date": "Mon, 21 Dec 2026 23:15:17 +0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Dos cajeras del D1 persiguieron y atraparon, con ayuda de la comunidad, a delincuentes que habían robado el establecimiento en Granada, Meta",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/dos-cajeras-del-d1-persiguieron-y-atraparon-con-ayuda-de-la-comunidad-a-delincuentes-que-habian-robado-el-establecimiento-en-granada-meta-3610980",
-      "date": "2026-12-21T13:14:51-05:00"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Otu urges residents to beautify premises ahead of Christmas festivities",
-      "link": "https://www.premiumtimesng.com/news/more-news/933954-otu-urges-residents-to-beautify-premises-ahead-of-christmas-festivities.html",
-      "date": "Mon, 21 Dec 2026 18:13:35 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Fire crews ready as Tasmanian temperatures set to soar",
-      "link": "https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328",
-      "date": "Mon, 21 Dec 2026 18:13:27 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Interview: ‘I Play Rocky’ Editor Sam Seig On Remaking Movie History",
-      "link": "https://www.forbes.com/sites/markhughes/2026/12/21/interview-i-play-rocky-editor-sam-seig-on-remaking-movie-history/",
-      "date": "Mon, 21 Dec 2026 13:12:05 -0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Total fire ban as Victoria swelters through summer solstice scorcher",
-      "link": "https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490",
-      "date": "Mon, 21 Dec 2026 18:09:03 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Yobe East Senate Seat: 10 candidates withdraw, declare support for Buni",
-      "link": "https://www.premiumtimesng.com/regional/nnorth-east/933957-yobe-east-senate-seat-10-candidates-withdraw-declare-support-for-buni.html",
-      "date": "Mon, 21 Dec 2026 18:06:45 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "What is MERS, the deadly virus detected again in China?",
-      "link": "https://www.dawn.com/news/2052821/what-is-mers-the-deadly-virus-detected-again-in-china",
-      "date": "Mon, 21 Dec 2026 23:04:56 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Turkiye lobbies hard to join 'Made in Europe' to protect its automotive industry",
-      "link": "https://www.dawn.com/news/2052839/turkiye-lobbies-hard-to-join-made-in-europe-to-protect-its-automotive-industry",
-      "date": "Mon, 21 Dec 2026 23:03:56 +0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "ONU pide liberar al joven hijo de la exconsejera presidencial Clemencia Carabalí: ¿quiénes son la lideresa social del Cauca y su hijo universitario?",
-      "link": "https://www.eltiempo.com/colombia/cali/onu-exige-liberar-al-joven-hijo-de-la-exconsejera-presidencial-clemencia-carabali-quienes-son-la-lideresa-social-del-cauca-y-su-hijo-universitario-3610965",
-      "date": "2026-12-21T13:02:20-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'The need is there': Wellington City Mission Christmas toy store hits capacity",
-      "link": "https://www.rnz.co.nz/life/Christmas/the-need-is-there-wellington-city-mission-christmas-toy-store-hits-capacity",
-      "date": "Tue, 22 Dec 2026 07:01:07 +1300"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Press freedom group calls for investigation after Azerbaijani journalist dies in custody",
-      "link": "https://www.premiumtimesng.com/foreign/933951-press-freedom-group-calls-for-investigation-after-azerbaijani-journalist-dies-in-custody.html",
-      "date": "Mon, 21 Dec 2026 17:58:42 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Watch live: Trump makes new push for child investment accounts",
-      "link": "https://thehill.com/business/6295122-watch-live-donald-trump-announcement-trump-accounts/",
-      "date": "Mon, 21 Dec 2026 17:58:42 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "‘Harry Potter’ TV Series Action Figures And Wands Unveiled By Hasbro",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/21/harry-potter-tv-series-action-figures-and-wands-unveiled-by-hasbro/",
-      "date": "Mon, 21 Dec 2026 12:58:11 -0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "US kills Iranian officials in Iraq, Axios reports",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports",
-      "date": "Mon, 21 Dec 2026 17:54:47 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Golpe a 25 bandas y exalcaldes bajo la lupa: el balance de la Fiscalía en Antioquia durante 2026",
-      "link": "https://www.eltiempo.com/colombia/medellin/golpe-a-25-bandas-y-exalcaldes-bajo-la-lupa-el-balance-de-la-fiscalia-en-antioquia-durante-3610948",
-      "date": "2026-12-21T12:54:10-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "More than 1000 without power in Far North after car crash",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3308881/more-than-1000-without-power-in-far-north-after-car-crash",
-      "date": "Tue, 22 Dec 2026 06:48:28 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Cantabrians take on 100-hole golf challenge to fundraise for school students",
-      "link": "https://www.rnz.co.nz/news/community/3308349/cantabrians-take-on-100-hole-golf-challenge-to-fundraise-for-school-students",
-      "date": "Tue, 22 Dec 2026 06:46:15 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Investigation launched after baby taken to Blenheim hospital with 'unexplained injuries'",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3308763/investigation-launched-after-baby-taken-to-blenheim-hospital-with-unexplained-injuries",
-      "date": "Tue, 22 Dec 2026 06:45:14 +1300"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "JD Vance Gets Brutally Mogged",
-      "link": "https://www.thebulwark.com/p/jd-vance-gets-brutally-mogged-tpusa-amfest-mcentee",
-      "date": "Mon, 21 Dec 2026 17:44:35 GMT"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-strike-southern-iraq-reportedly-kills-iran-backed-militia-figures",
-      "date": "2026-12-21T12:40:42-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-strike-southern-iraq-reportedly-kills-iran-backed-militia-figures",
-      "date": "2026-12-21T12:40:42-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-strike-southern-iraq-reportedly-kills-iran-backed-militia-figures",
-      "date": "2026-12-21T12:40:42-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-strike-southern-iraq-reportedly-kills-iran-backed-militia-figures",
-      "date": "2026-12-21T12:40:42-0500"
+      "title": "NALDA targets 100 Gombe farmers with horticulture project",
+      "link": "https://www.premiumtimesng.com/news/more-news/933993-nalda-targets-100-gombe-farmers-with-horticulture-project.html",
+      "date": "Mon, 21 Dec 2026 21:24:55 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Lebanon begins legal action against ex-president Michel Aoun over 2020 port blast",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
-      "date": "Mon, 21 Dec 2026 17:38:11 +0000"
+      "title": "US Senate fails to pass defence policy budget, set to break 65-year streak",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak",
+      "date": "Mon, 21 Dec 2026 21:24:38 +0000"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
-      "link": "https://thehill.com/policy/energy-environment/6295107-colorado-water-pipeline-arkansas-valley-conduit-act-boebert-trump/",
-      "date": "Mon, 21 Dec 2026 17:36:15 +0000"
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Police retirees’ monthly pensions nearly triple – PenCom",
+      "link": "https://www.premiumtimesng.com/news/top-news/933985-police-retirees-monthly-pensions-nearly-triple-pencom.html",
+      "date": "Mon, 21 Dec 2026 21:21:36 +0000"
     },
     {
-      "fuente": "The Hill",
+      "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "A final bow for the 119th Congress",
-      "link": "https://thehill.com/newsletters/1230-report/6295115-119th-congress-finishing-touches-chips-trump-administration-epstein-files/",
-      "date": "Mon, 21 Dec 2026 17:35:10 +0000"
+      "title": "The Bulwark Staff Gets Brutal Year-End Report Cards",
+      "link": "https://www.thebulwark.com/p/the-bulwark-staff-gets-brutal-year",
+      "date": "Mon, 21 Dec 2026 21:19:50 GMT"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Nelson council considering vote of no confidence against mayor Nick Smith",
+      "link": "https://www.rnz.co.nz/news/political/3311767/nelson-council-considering-vote-of-no-confidence-against-mayor-nick-smith",
+      "date": "Tue, 22 Dec 2026 10:16:18 +1300"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Revelan la identidad de las ocho víctimas de la masacre en Quinchía, Risaralda: entre los asesinados hay dos menores de edad",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/revelan-la-identidad-de-las-ocho-victimas-de-la-masacre-en-quinchia-risaralda-entre-los-asesinados-hay-dos-menores-de-edad-3611016",
+      "date": "2026-12-21T16:13:07-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Green run-out 'changed the momentum' leading to famous NZ win",
+      "link": "https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536",
+      "date": "Mon, 21 Dec 2026 21:10:28 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-      "date": "Mon, 21 Dec 2026 17:32:06 +0000"
+      "title": "Four people killed in drone attack on Iraq highway",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 21:05:29 +0000"
     },
     {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: President Tinubu Congratulates Amanyanabo of Bonny Kingdom, King Edward Pepple III, On the 30th Anniversary of His Reign",
-      "link": "https://allafrica.com/stories/202612210769.html",
-      "date": "Mon, 21 Dec 2026 17:23:38 GMT"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
+      "link": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/",
+      "date": "Mon, 21 Dec 2026 21:04:58 +0000"
     },
     {
-      "fuente": "AllAfrica",
-      "region": "África",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Nigeria: President Tinubu Celebrates Ekiti Governor Oyebanji On His Birthday",
-      "link": "https://allafrica.com/stories/202612210767.html",
-      "date": "Mon, 21 Dec 2026 17:22:56 GMT"
+      "title": "‘The Chosen’ Star Paras Patel Opens Up About Playing Matthew And What Comes Next",
+      "link": "https://www.forbes.com/sites/erikkain/2026/12/21/the-chosen-paras-patel-interview-matthew-season-6/",
+      "date": "Mon, 21 Dec 2026 16:01:04 -0500"
     },
     {
-      "fuente": "AllAfrica",
-      "region": "África",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "South Sudan: Famine Projected in Three Areas of South Sudan As UN Agencies Call for Urgent Action",
-      "link": "https://allafrica.com/stories/202612210766.html",
-      "date": "Mon, 21 Dec 2026 17:22:31 GMT"
+      "title": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+      "link": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation",
+      "date": "Mon, 21 Dec 2026 21:00:59 +0000"
     },
     {
-      "fuente": "AllAfrica",
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+      "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 20:59:07 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+      "link": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494",
+      "date": "Mon, 21 Dec 2026 20:58:52 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Jensen Huang Tells Nvidia Employees He Let Them Down In Year-End Note",
+      "link": "https://www.forbes.com/sites/conormurray/2026/12/21/jensen-huang-tells-nvidia-employees-he-let-them-down-in-year-end-note/",
+      "date": "Mon, 21 Dec 2026 15:53:57 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Egyptian music legend Mohamed Mounir dies at 72",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 20:50:13 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path",
+      "link": "https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846",
+      "date": "Mon, 21 Dec 2026 20:49:55 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Pacific concerns as uterine cancer cases projected to double",
+      "link": "https://www.rnz.co.nz/news/pacific/3311281/pacific-concerns-as-uterine-cancer-cases-projected-to-double",
+      "date": "Tue, 22 Dec 2026 09:49:30 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "EU hits China with WTO challenge over ‘retaliatory’ duties on European dairy products",
+      "link": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products",
+      "date": "Mon, 21 Dec 2026 20:48:24 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "UN official says Lebanon needs international support as UNIFIL mandate set to end",
+      "link": "https://www.al-monitor.com/originals/2026/12/un-official-says-lebanon-needs-international-support-unifil-mandate-set-end",
+      "date": "2026-12-21T15:46:28-0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Tongan medical graduate endorses MAPAS",
+      "link": "https://www.rnz.co.nz/news/pacific/3311224/tongan-medical-graduate-endorses-mapas",
+      "date": "Tue, 22 Dec 2026 09:46:16 +1300"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
+      "link": "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/",
+      "date": "Mon, 21 Dec 2026 20:45:56 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
+      "date": "Mon, 21 Dec 2026 20:39:38 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Police appeal for sightings of missing Auckland teen",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3310878/police-appeal-for-sightings-of-missing-auckland-teen",
+      "date": "Tue, 22 Dec 2026 09:39:36 +1300"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Beyond the Headlines: Visiting Hebron's Cave of the Patriarchs brings perspective, faith - opinion",
+      "link": "https://www.jpost.com/opinion/article-918928",
+      "date": "Mon, 21 Dec 2026 20:39:34 GMT"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Gatekeeping Returns to the American Right",
+      "link": "https://www.nationalreview.com/article/gatekeeping-returns-to-the-american-right",
+      "date": "Mon, 21 Dec 2026 20:38:40 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Con deporte, educación para la tercera edad y obras lideradas por sus propios habitantes, un sector deprimido de Cartagena cambió su destino",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/con-deporte-educacion-para-la-tercera-edad-y-obras-lideradas-por-sus-propios-habitantes-un-sector-deprimido-de-cartagena-cambio-su-destino-3610970",
+      "date": "2026-12-21T15:37:14-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Yemen's war is crippling its economy. Now its people are paying the price",
+      "link": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
+      "date": "Mon, 21 Dec 2026 20:36:51 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Mexican Pacific Winter League Has Rich Heritage Of MLB Star Players",
+      "link": "https://www.forbes.com/sites/chuckmurr/2026/12/21/mexican-pacific-winter-league-has-rich-heritage-of-mlb-star-players/",
+      "date": "Mon, 21 Dec 2026 15:34:40 -0500"
+    },
+    {
+      "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Nigeria: No Political Ambition Is Worth Any Nigerian's Blood - Ejiofor",
-      "link": "https://allafrica.com/stories/202612210761.html",
-      "date": "Mon, 21 Dec 2026 17:21:04 GMT"
+      "title": "2027: Ebonyi people in Abia endorse Otti for second term, donate ₦20m for campaign",
+      "link": "https://www.premiumtimesng.com/news/933952-2027-ebonyi-people-in-abia-endorse-otti-for-second-term-donate-%e2%82%a620m-for-campaign.html",
+      "date": "Mon, 21 Dec 2026 20:33:21 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
+      "link": "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike-sources",
+      "date": "2026-12-21T15:30:37-0500"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Wilson accused of rushing reforms as thousands protest Treaty repeal",
+      "link": "https://www.crikey.com.au/2026/12/22/jess-wilson-accused-rushing-reforms-protest-treaty-repeal-first-nations-ngarra-murray-ellen-sandell/",
+      "date": "Mon, 21 Dec 2026 20:29:57 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+      "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 20:27:31 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
+      "link": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
+      "date": "Tue, 22 Dec 2026 01:27:03 +0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Sam Altman builds $30M compound with possible doomsday bunker",
+      "link": "https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/",
+      "date": "Mon, 21 Dec 2026 20:21:28 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Bill Kristol and Lauren Underwood: The Right’s Radicalization Is Accelerating",
+      "link": "https://www.thebulwark.com/p/bill-kristol-and-lauren-underwood",
+      "date": "Mon, 21 Dec 2026 20:18:09 GMT"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "PREMIUM TIMES, CJID urge scrutiny of health spending ahead of 2027 elections",
+      "link": "https://www.premiumtimesng.com/health/health-news/933977-premium-times-cjid-urge-scrutiny-of-health-spending-ahead-of-2027-elections.html",
+      "date": "Mon, 21 Dec 2026 20:16:10 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "House passes bill banning prediction market wagers on death, military operations",
+      "link": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
+      "date": "Mon, 21 Dec 2026 20:15:11 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Israeli shells hit UN aid centre sheltering displaced people in Gaza, killing 3",
+      "link": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3",
+      "date": "Tue, 22 Dec 2026 01:09:32 +0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
+      "date": "Mon, 21 Dec 2026 20:09:30 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Half Of Seattle Flights Canceled—Here’s Where Else To Expect Holiday Travel Disruptions This Week",
+      "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/21/half-of-seattle-flights-canceled-heres-where-else-to-expect-holiday-travel-disruptions-this-week/",
+      "date": "Mon, 21 Dec 2026 15:05:20 -0500"
     }
   ],
   "feeds_status": [
