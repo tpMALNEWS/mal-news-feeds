@@ -1,71 +1,143 @@
 {
-  "generated": "2026-12-22T18:33:06.949Z",
+  "generated": "2026-12-22T21:25:05.328Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution",
-      "link": "https://www.premiumtimesng.com/news/top-news/934239-otedola-police-agf-oppose-nestoil-chairpersons-request-to-stop-prosecution.html",
-      "date": "Tue, 22 Dec 2026 18:23:47 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "From Brundtland to Addis Ababa: The Stone Age did not end for lack of stones, By Abdulazeez Aliyu Elayo",
-      "link": "https://www.premiumtimesng.com/opinion/934227-from-brundtland-to-addis-ababa-the-stone-age-did-not-end-for-lack-of-stones-by-abdulazeez-aliyu-elayo.html",
-      "date": "Tue, 22 Dec 2026 18:18:54 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Samriddhi 2026: 'UP best-suited state to cash in on recent trade deals'",
-      "link": "https://www.business-standard.com/specials/bs-events/samriddhi-2026-up-best-suited-state-to-cash-in-on-recent-trade-deals-126122201310_1.html",
-      "date": "Tue, 22 Dec 2026 23:48:25 +0530"
-    },
-    {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "NDIS provider slammed over failure to pay workers properly",
-      "link": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
-      "date": "Tue, 22 Dec 2026 18:14:28 +0000"
+      "title": "WA economy is sailing smoothly but global storms could rock the boat",
+      "link": "https://www.abc.net.au/news/2026-12-23/wa-economy-bracing-for-global-storms/107526108",
+      "date": "Tue, 22 Dec 2026 21:18:11 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Huang says he's '100 percent' back as Nvidia CEO",
-      "link": "https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/",
-      "date": "Tue, 22 Dec 2026 18:11:47 +0000"
+      "title": "Cruz calls Trump ‘the greatest civil rights president of the 21st century’",
+      "link": "https://thehill.com/homenews/administration/6297918-cruz-lauds-trump-civil-rights/",
+      "date": "Tue, 22 Dec 2026 21:11:06 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Barrancabermeja es el cuarto municipio más caliente de Colombia: las temperaturas superan los 37 grados centígrados y está en alerta roja",
+      "link": "https://www.eltiempo.com/colombia/santander/barrancabermeja-es-el-cuarto-municipio-mas-caliente-de-colombia-las-temperaturas-superan-los-37-grados-centigrados-y-esta-en-alerta-roja-3611301",
+      "date": "2026-12-22T16:10:41-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "date": "Tue, 22 Dec 2026 21:09:30 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Former Lebanese prime minister and president among those indicted over 2020 Beirut port blast",
+      "link": "https://www.middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast",
+      "date": "Tue, 22 Dec 2026 21:08:56 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+      "link": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
+      "date": "Tue, 22 Dec 2026 21:06:54 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "What a Gold Coast murder trial revealed about coercive control",
+      "link": "https://www.abc.net.au/news/2026-12-23/ryan-bayldon-lumsden-murder-trial-not-guilty/107529606",
+      "date": "Tue, 22 Dec 2026 21:02:52 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "BOM watches possible Christmas Day cyclone in north Qld",
+      "link": "https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688",
+      "date": "Tue, 22 Dec 2026 21:00:05 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "date": "Tue, 22 Dec 2026 20:57:23 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+      "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+      "date": "Tue, 22 Dec 2026 20:57:10 +0000"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "One dead, eight injured in Cross River APC campaign convoy crash",
-      "link": "https://www.premiumtimesng.com/regional/south-south-regional/934226-one-dead-eight-injured-in-cross-river-apc-campaign-convoy-crash.html",
-      "date": "Tue, 22 Dec 2026 18:09:33 +0000"
+      "title": "INEC trains 50 media professionals for 2027 election coverage",
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/934289-inec-trains-50-media-professionals-for-2027-election-coverage.html",
+      "date": "Tue, 22 Dec 2026 20:54:50 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Hochul pardons 50 Cent in old drug case",
+      "link": "https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent/",
+      "date": "Tue, 22 Dec 2026 20:54:04 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Temblor hoy en Colombia | Reportan sismo de magnitud 4,3 en medio del océano Pacífico la tarde de este martes 22 de diciembre: epicentro y profundidad",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-4-3-en-medio-del-oceano-pacifico-la-tarde-de-este-martes-22-de-diciembre-epicentro-y-profundidad-3611300",
+      "date": "2026-12-22T15:52:13-05:00"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "One person dead after car crashes into Rotorua house",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3315140/one-person-dead-after-car-crashes-into-rotorua-house",
-      "date": "Wed, 23 Dec 2026 07:08:07 +1300"
+      "title": "Ministry says US firm never sought export approval for moa bones",
+      "link": "https://www.rnz.co.nz/news/science-and-technology/3314421/ministry-says-us-firm-never-sought-export-approval-for-moa-bones",
+      "date": "Wed, 23 Dec 2026 09:50:38 +1300"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Uttar Pradesh's next frontier: Taking One District One Product global",
-      "link": "https://www.business-standard.com/specials/bs-events/uttar-pradesh-s-next-frontier-taking-one-district-one-product-global-126122201192_1.html",
-      "date": "Tue, 22 Dec 2026 23:37:37 +0530"
+      "title": "Court throws out suit challenging Delta APC primary result",
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/934286-court-throws-out-suit-challenging-delta-apc-primary-result.html",
+      "date": "Tue, 22 Dec 2026 20:50:17 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Juzgado declara improcedente tutela que buscaba frenar obra e intervención de las Murallas de Cartagena: Distrito reconstruye un tendal de artillería",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/juzgado-declara-improcedente-tutela-que-buscaba-frenar-obra-e-intervencion-de-las-murallas-de-cartagena-3611292",
+      "date": "2026-12-22T15:45:58-05:00"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Mayweather, Harrysong headline celebrity boxing showdown in Lagos",
+      "link": "https://www.premiumtimesng.com/sports/nigeria-sports-news/934281-mayweather-harrysong-headline-celebrity-boxing-showdown-in-lagos.html",
+      "date": "Tue, 22 Dec 2026 20:44:56 +0000"
     },
     {
       "fuente": "El Tiempo",
@@ -73,255 +145,183 @@
       "tipo": "noticia",
       "title": "El héroe de estación del MIO de Cali herido y remitido a una UCI, la adulta mayor que lo defendió con un palo y el condenado por crimen que los atacó",
       "link": "https://www.eltiempo.com/colombia/cali/el-heroe-de-estacion-del-mio-de-cali-herido-y-remitido-a-una-uci-la-adulta-mayor-que-lo-defendio-con-un-palo-y-el-condenado-por-crimen-que-los-ataco-3611255",
-      "date": "2026-12-22T13:07:36-05:00"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump task force says tools already in place to protect against AI threats",
-      "link": "https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/",
-      "date": "Tue, 22 Dec 2026 18:06:17 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "NNPC, UTM reach $2.5bn FID on Nigeria’s first floating LNG project",
-      "link": "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html",
-      "date": "Tue, 22 Dec 2026 18:04:00 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "What can councillors do about Wayne Brown at Auckland Council's extraordinary meeting?",
-      "link": "https://www.rnz.co.nz/news/regions_auckland/3315086/what-can-councillors-do-about-wayne-brown-at-auckland-council-s-extraordinary-meeting",
-      "date": "Wed, 23 Dec 2026 07:03:33 +1300"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Se encienden alarmas en el sur del Atlántico por descenso del río Magdalena y del embalse del Guájaro: pescadores y ganaderos reportan afectaciones",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/se-encienden-alarmas-en-el-sur-del-atlantico-por-descenso-del-rio-magdalena-y-del-embalse-del-guajaro-pescadores-y-ganaderos-reportan-afectaciones-3611260",
-      "date": "2026-12-22T13:01:00-05:00"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Australians risk disease and death due to cooling costs in extreme heat",
-      "link": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098",
-      "date": "Tue, 22 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Children are quitting sport earlier as families feel cost pinch",
-      "link": "https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102",
-      "date": "Tue, 22 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Let's stop the hyperbole about falling property prices",
-      "link": "https://www.abc.net.au/news/2026-12-23/falling-property-prices-hyperbole-housing-correction/107523518",
-      "date": "Tue, 22 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "The AI revolution has an energy problem. Israel may have the answer - opinion",
-      "link": "https://www.jpost.com/opinion/article-919016",
-      "date": "Tue, 22 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "fuente": "Latinoamérica21",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "Negociar juntos o por separado: el dilema de las uniones aduaneras",
-      "link": "https://latinoamerica21.com/es/negociar-juntos-o-por-separado-el-dilema-de-las-uniones-aduaneras/",
-      "date": "Tue, 22 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "JD Vance booed at AmFest, dares hecklers to face him: 'Get your a‑‑ up here!'",
-      "link": "https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/",
-      "date": "Tue, 22 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Live updates: Administration's Red Cross building sale sparks protest; Trump, Eisenkot to meet",
-      "link": "https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/",
-      "date": "Tue, 22 Dec 2026 17:55:40 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Trump Says Deal Is Done Transferring Red Cross Building To His Library—As $25 Million Sale Draws Backlash",
-      "link": "https://www.forbes.com/sites/siladityaray/2026/12/22/trump-says-deal-is-done-transferring-red-cross-building-to-his-library-as-25-million-sale-draws-backlash/",
-      "date": "Tue, 22 Dec 2026 12:51:34 -0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "link": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 17:50:37 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Las 46 tarjetas bancarias y más de $4,5 millones: así cayó presunta banda dedicada al hurto en cajeros de Barbosa, esta era su forma de operar",
-      "link": "https://www.eltiempo.com/colombia/santander/las-46-tarjetas-bancarias-y-mas-de-4-5-millones-asi-cayo-presunta-banda-dedicada-al-hurto-en-cajeros-de-barbosa-esta-era-su-forma-de-operar-3611252",
-      "date": "2026-12-22T12:48:51-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "La trampa de las apps de citas en Medellín: así cayeron tres señalados de drogar y robar a sus víctimas",
-      "link": "https://www.eltiempo.com/colombia/medellin/la-trampa-de-las-apps-de-citas-en-medellin-asi-cayeron-tres-senalados-de-drogar-y-robar-a-sus-victimas-3611245",
-      "date": "2026-12-22T12:47:27-05:00"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Trade deals, better connectivity can boost UP's agri exports: Singh",
-      "link": "https://www.business-standard.com/specials/bs-events/trade-deals-better-connectivity-can-boost-up-s-agri-exports-singh-126122200905_1.html",
-      "date": "Tue, 22 Dec 2026 23:14:23 +0530"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Tuesday, December 22. Russia’s War On Ukraine: News And Information From Ukraine",
-      "link": "https://www.forbes.com/sites/katyasoldak/2026/12/22/tuesday-december-22-russias-war-on-ukraine-news-and-information-from-ukraine/",
-      "date": "Tue, 22 Dec 2026 12:44:07 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "‘Avengers: Doomsday’ Crosses $1 Billion Mark At Worldwide Box Office",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/22/avengers-doomsday-crosses-1-billion-mark-at-worldwide-box-office/",
-      "date": "Tue, 22 Dec 2026 12:43:23 -0500"
+      "date": "2026-12-22T15:41:44-05:00"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Trump says Red Cross building to become part of White House complex",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
-      "date": "Tue, 22 Dec 2026 17:42:26 +0000"
+      "title": "China’s top diplomat encourages EU to treat Beijing as partner, not rival",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+      "date": "Tue, 22 Dec 2026 20:37:46 +0000"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "'Infra expansion, robust law & order prerequisites for development'",
-      "link": "https://www.business-standard.com/specials/bs-events/infra-expansion-robust-law-order-prerequisites-for-development-126122201010_1.html",
-      "date": "Tue, 22 Dec 2026 23:08:51 +0530"
+      "title": "Troops kill three suspected bandits in Kogi operation",
+      "link": "https://www.premiumtimesng.com/news/top-news/934279-troops-kill-three-suspected-bandits-in-kogi-operation.html",
+      "date": "Tue, 22 Dec 2026 20:36:45 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Gaza rejects France's claim that Israeli blockade lifted",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-rejects-french-fms-claim-israeli-blockade-has-been-lifted",
-      "date": "Tue, 22 Dec 2026 17:37:57 +0000"
+      "title": "Israeli military kills child during raid on Tubas",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas",
+      "date": "Tue, 22 Dec 2026 20:34:47 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
-      "link": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
-      "date": "Tue, 22 Dec 2026 22:36:05 +0500"
+      "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+      "date": "Tue, 22 Dec 2026 20:31:23 +0000"
     },
     {
-      "fuente": "The Bulwark",
+      "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "The Nuclear Death Horse",
-      "link": "https://www.thebulwark.com/p/the-nuclear-death-horse",
-      "date": "Tue, 22 Dec 2026 17:33:25 GMT"
+      "title": "Newsom says he’ll make decision on political future 'in next few months'",
+      "link": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans/",
+      "date": "Tue, 22 Dec 2026 20:31:10 +0000"
     },
     {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Kevin Durant’s Lawyer Suggests He’ll Fight Nike’s Contract Termination, Report Says",
-      "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/22/kevin-durants-lawyer-suggests-hell-fight-nikes-contract-termination-report-says/",
-      "date": "Tue, 22 Dec 2026 12:31:22 -0500"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Georgia judge overturns state House Democrat's victory, narrowing party majority",
+      "link": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/",
+      "date": "Tue, 22 Dec 2026 20:29:54 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-      "link": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 17:30:41 +0000"
+      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+      "date": "Tue, 22 Dec 2026 20:27:52 +0000"
+    },
+    {
+      "fuente": "Crikey",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Andrew Hastie front and centre of Coalition’s AI fight with Labor",
+      "link": "https://www.crikey.com.au/2026/12/23/andrew-hastie-coalition-labor-cyberattacks-ai-heatwave-jess-wilson-one-nation/",
+      "date": "Tue, 22 Dec 2026 20:22:25 +0000"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Southland women's support service faces funding shortfall",
-      "link": "https://www.rnz.co.nz/news/regional/3314831/southland-women-s-support-service-faces-funding-shortfall",
-      "date": "Wed, 23 Dec 2026 06:19:46 +1300"
+      "title": "Five Eyes warned NZ to 'brace for impact' from AI cyber threats",
+      "link": "https://www.rnz.co.nz/news/political/3315689/five-eyes-warned-nz-to-brace-for-impact-from-ai-cyber-threats",
+      "date": "Wed, 23 Dec 2026 09:17:22 +1300"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Why did the University of Toronto reject its own report on discrimination against Muslims and Palestinians?",
+      "link": "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians",
+      "date": "Tue, 22 Dec 2026 20:12:30 +0000"
     },
     {
       "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Morning Shots with Bill Kristol and Sam Stein",
-      "link": "https://www.thebulwark.com/p/morning-shots-with-bill-kristol-and",
-      "date": "Tue, 22 Dec 2026 17:15:18 GMT"
+      "title": "Say Trump Topples the Cuban Regime. Then What?",
+      "link": "https://www.thebulwark.com/p/say-trump-rubio-topples-cuba-cuban-regime-then-what",
+      "date": "Tue, 22 Dec 2026 20:11:43 GMT"
     },
     {
-      "fuente": "Al Jazeera",
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "One critical after Pukekohe motorbike crash",
+      "link": "https://www.rnz.co.nz/news/regional/3315863/one-critical-after-pukekohe-motorbike-crash",
+      "date": "Wed, 23 Dec 2026 09:10:24 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Mariner, O'Sullivan sign with PNG Chiefs",
+      "link": "https://www.rnz.co.nz/news/pacific/3315838/mariner-o-sullivan-sign-with-png-chiefs",
+      "date": "Wed, 23 Dec 2026 09:05:32 +1300"
+    },
+    {
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 17:15:14 +0000"
+      "title": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+      "date": "Tue, 22 Dec 2026 20:04:36 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Ben Rhodes: Who Has Marco Rubio Not Betrayed?",
+      "link": "https://www.thebulwark.com/p/ben-rhodes-who-has-marco-rubio-not",
+      "date": "Tue, 22 Dec 2026 20:01:43 GMT"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "How Streaming Rights Shape What You Can Watch On Netflix",
+      "link": "https://www.forbes.com/sites/novikaishar/2026/12/22/how-streaming-rights-shape-what-you-can-watch-on-netflix/",
+      "date": "Tue, 22 Dec 2026 14:55:36 -0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+      "link": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+      "date": "Tue, 22 Dec 2026 19:52:41 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Beirut blast indictment accuses former PM Diab, over 50 officials of murder",
+      "link": "https://www.al-monitor.com/originals/2026/12/beirut-blast-indictment-accuses-former-pm-diab-over-50-officials-murder",
+      "date": "2026-12-22T14:46:27-0500"
+    },
+    {
+      "fuente": "Novastan",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Uzbekistan is investing in jobs abroad. What about jobs at home?",
+      "link": "https://novastan.org/en/uzbekistan/uzbekistan-labour-migration-job-creation/",
+      "date": "Tue, 22 Dec 2026 19:41:17 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Professional Pickleball Association Wraps Up 2026 In Malibu With Multiple First-Time Winners",
+      "link": "https://www.forbes.com/sites/toddboss/2026/12/22/professional-pickleball-association-wraps-up-2026-in-malibu-with-multiple-first-time-winners/",
+      "date": "Tue, 22 Dec 2026 14:39:36 -0500"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "FIR over deadly Pims fire not filed despite September reminder to interior ministry: health ministry",
-      "link": "https://www.dawn.com/news/2053054/fir-over-deadly-pims-fire-not-filed-despite-september-reminder-to-interior-ministry-health-ministry",
-      "date": "Tue, 22 Dec 2026 22:04:36 +0500"
+      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+      "link": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+      "date": "Wed, 23 Dec 2026 00:26:34 +0500"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "UK condemns Houthi attacks in Yemen's Taiz governorate",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate",
-      "date": "Tue, 22 Dec 2026 17:03:38 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Tony Blair and Netanyahu backed the Ellisons’s ambitions to dominate US media, report shows",
-      "link": "https://www.middleeasteye.net/news/tony-blair-and-netanyahu-backed-ellisons-ambitions-dominate-us-media",
-      "date": "Tue, 22 Dec 2026 17:01:18 +0000"
+      "title": "Hollinger Motorsport Completes IndyCar Lineup With Nolan Siegel",
+      "link": "https://www.forbes.com/sites/brucemartin/2026/12/22/hollinger-motorsport-completes-indycar-lineup-with-nolan-siegel/",
+      "date": "Tue, 22 Dec 2026 14:23:17 -0500"
     }
   ],
   "feeds_status": [
