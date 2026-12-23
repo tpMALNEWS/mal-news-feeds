@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-23T06:43:18.334Z",
+  "generated": "2026-12-23T09:40:11.078Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Sri Lanka, Pakistan to enhance cooperation to prevent cybercrime",
-      "link": "https://www.dawn.com/news/2053222/sri-lanka-pakistan-to-enhance-cooperation-to-prevent-cybercrime",
-      "date": "Wed, 23 Dec 2026 11:36:37 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Xiang Biao on why China needs a rethink to give young people purpose",
-      "link": "https://www.scmp.com/plus/economy/china-economy/article/3378935/xiang-biao-why-china-needs-rethink-give-young-people-purpose",
-      "date": "Wed, 23 Dec 2026 06:30:06 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Theft of rare birds devastates daughter of sanctuary founder",
-      "link": "https://www.abc.net.au/news/2026-12-23/critically-endangered-swift-parrots-stolen-tasmania/107532668",
-      "date": "Wed, 23 Dec 2026 06:25:51 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Search and rescue mission launched at Lion Rock area for missing 76-year-old man",
-      "link": "https://www.scmp.com/news/hong-kong/article/3379084/search-and-rescue-mission-launched-lion-rock-area-missing-76-year-old-man",
-      "date": "Wed, 23 Dec 2026 06:25:11 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "NUSTAR Cebu raises the bar for Philippine hospitality with global accolades",
-      "link": "https://www.rappler.com/brandrap/nustar-resort-cebu-awards-2026/",
-      "date": "Wed, 23 Dec 2026 14:23:15 +0800"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Auckland councillors vote to censure Mayor Wayne Brown",
-      "link": "https://www.rnz.co.nz/news/regions_auckland/3315086/auckland-councillors-vote-to-censure-mayor-wayne-brown",
-      "date": "Wed, 23 Dec 2026 19:21:59 +1300"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "FACT CHECK: Sara Duterte can’t run for president in 2028",
-      "link": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-cannot-run-president-2028/",
-      "date": "Wed, 23 Dec 2026 14:19:47 +0800"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Helicopter, boats called in to evacuate Three Capes bushwalkers",
-      "link": "https://www.abc.net.au/news/2026-12-23/three-caps-track-evacuation-over-bushfire/107532562",
-      "date": "Wed, 23 Dec 2026 06:17:50 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Renshaw in doubt for Boxing Day after battling through running session",
-      "link": "https://www.abc.net.au/news/2026-12-23/cricket-matt-renshaw-in-doubt-boxing-day-test-running-struggles/107532902",
-      "date": "Wed, 23 Dec 2026 06:06:26 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Breaking: Police investigating after suspected human remains found on Qld riverbank",
-      "link": "https://www.abc.net.au/news/2026-12-23/qld-human-remains-found-moore-park-beach/107532906",
-      "date": "Wed, 23 Dec 2026 06:00:27 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Indonesia chases manufacturing rival Vietnam with new EU trade deal",
-      "link": "https://www.scmp.com/week-asia/economics/article/3379074/indonesia-chases-manufacturing-rival-vietnam-new-eu-trade-deal",
-      "date": "Wed, 23 Dec 2026 06:00:10 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say",
-      "link": "https://www.scmp.com/business/markets/article/3379066/fdas-new-clinical-trial-rules-will-not-blunt-chinas-biotech-edge-analysts-say",
-      "date": "Wed, 23 Dec 2026 06:00:08 +0000"
-    },
-    {
-      "fuente": "Social Europe",
-      "region": "Europa",
-      "tipo": "opinion",
-      "title": "AI in 2027: The Next Chapter and Beyond",
-      "link": "https://www.socialeurope.eu/ai-in-2027-the-next-chapter-and-beyond",
-      "date": "Wed, 23 Dec 2026 06:00:00 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Netanyahu's thirst for power has become a threat to Israel's national security - opinion",
-      "link": "https://www.jpost.com/opinion/article-919076",
-      "date": "Wed, 23 Dec 2026 05:41:38 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "UCLA Hollywood Report Reveals Lack Of Diversity Onscreen And Behind The Camera",
-      "link": "https://www.forbes.com/sites/dominiquefluker/2026/12/23/ucla-hollywood-report-reveals-lack-of-diversity-onscreen-and-behind-the-camera/",
-      "date": "Wed, 23 Dec 2026 00:40:02 -0500"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Cotabato blast kills Marine, wounds another ahead of Christmas",
-      "link": "https://www.rappler.com/philippines/mindanao/cotabato-blast-marines-ahead-christmas-2026/",
-      "date": "Wed, 23 Dec 2026 13:39:56 +0800"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Africa: Limpopo Surviving Conjoined Twin Dies - South African News Briefs - December 23, 2026",
-      "link": "https://allafrica.com/stories/202612230109.html",
-      "date": "Wed, 23 Dec 2026 05:39:09 GMT"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Karachi's expanding urban sprawl threatens sea turtle nests",
-      "link": "https://www.dawn.com/news/2053220/karachis-expanding-urban-sprawl-threatens-sea-turtle-nests",
-      "date": "Wed, 23 Dec 2026 10:35:16 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
-      "link": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
-      "date": "Wed, 23 Dec 2026 10:33:43 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-      "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 05:32:08 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Nigeria Links Seven Individuals, Four Companies to Terrorism Financing",
-      "link": "https://allafrica.com/stories/202612230101.html",
-      "date": "Wed, 23 Dec 2026 05:25:46 GMT"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "[Dash of SAS] The verbal castration of Rodrigo Duterte",
-      "link": "https://www.rappler.com/voices/thought-leaders/dash-of-sas-verbal-castration-rodrigo-duterte-icc/",
-      "date": "Wed, 23 Dec 2026 13:22:45 +0800"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Clint Eastwood, 1930–2026",
-      "link": "https://www.thebulwark.com/p/clint-eastwood-19302026",
-      "date": "Wed, 23 Dec 2026 05:21:41 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 05:14:58 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Zimbabwe: Late Former Deputy Prime Minister Khupe Declared National Heroine",
-      "link": "https://allafrica.com/stories/202612230069.html",
-      "date": "Wed, 23 Dec 2026 05:14:10 GMT"
-    },
-    {
       "fuente": "Astana Times",
       "region": "Asia central",
       "tipo": "noticia",
-      "title": "Kazakh Akhal-Teke Horse Akzhan Featured on Cover of Spanish Equestrian Magazine",
-      "link": "https://astanatimes.com/2026/12/kazakh-akhal-teke-horse-akzhan-featured-on-cover-of-spanish-equestrian-magazine/",
-      "date": "2026-12-23T05:00:17Z"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Strong MLS Cup Ratings Show Linear TV’s Remaining Appeal, Limitations",
-      "link": "https://www.forbes.com/sites/ianquillen/2026/12/23/strong-mls-cup-ratings-show-linear-tvs-remaining-appeal-limitations/",
-      "date": "Wed, 23 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "School uniform colour in KP to be changed ‘to protect dignity’ of girl students",
-      "link": "https://www.dawn.com/news/2053120/school-uniform-colour-in-kp-to-be-changed-to-protect-dignity-of-girl-students",
-      "date": "Wed, 23 Dec 2026 09:57:22 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "US says all Somali refugees must leave by February 15 or face deportation",
-      "link": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 04:54:18 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Vale Clint Eastwood",
-      "link": "https://www.spectator.com.au/2026/12/vale-clint-eastwood/",
-      "date": "Wed, 23 Dec 2026 04:53:38 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Firefighters contain blaze on North Canterbury property",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3322941/firefighters-contain-blaze-on-north-canterbury-property",
-      "date": "Wed, 23 Dec 2026 17:53:00 +1300"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Congo-Kinshasa: Attacking the Messenger in DR Congo",
-      "link": "https://allafrica.com/stories/202612230038.html",
-      "date": "Wed, 23 Dec 2026 04:52:18 GMT"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "The Jewish cost of excluding the Arab parties - opinion",
-      "link": "https://www.jpost.com/opinion/article-919073",
-      "date": "Wed, 23 Dec 2026 04:44:07 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "UK man filmed threatening to ‘go to mosque and kill’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 04:38:18 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Delays expected as Auckland's Northern Motorway closes at Grafton",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3322558/delays-expected-as-auckland-s-northern-motorway-closes-at-grafton",
-      "date": "Wed, 23 Dec 2026 17:36:00 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Complaint against Nelson Mayor Nick Smith alleged a 'pattern of behaviour'",
-      "link": "https://www.rnz.co.nz/news/political/3322401/complaint-against-nelson-mayor-nick-smith-alleged-a-pattern-of-behaviour",
-      "date": "Wed, 23 Dec 2026 17:24:06 +1300"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Intra-EAEU Trade Expected to Grow 10% in 2026, Says Tokayev",
-      "link": "https://astanatimes.com/2026/12/intra-eaeu-trade-expected-to-grow-10-in-2026-says-tokayev/",
-      "date": "2026-12-23T04:16:13Z"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-      "link": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-      "date": "Wed, 23 Dec 2026 04:12:47 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Decisions of war belong to the government in office, not an outgoing prime minister - editorial",
-      "link": "https://www.jpost.com/opinion/article-919062",
-      "date": "Wed, 23 Dec 2026 04:00:26 GMT"
+      "title": "Tokayev Outlines EAEU Priorities, Calls for Stronger Transport and Industrial Cooperation",
+      "link": "https://astanatimes.com/2026/12/tokayev-tokayev-outlines-eaeu-priorities-calls-for-stronger-transport-and-industrial-cooperation/",
+      "date": "2026-12-23T09:34:30Z"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "2027: The health promises of Nigeria’s major presidential candidates",
-      "link": "https://www.premiumtimesng.com/health/health-interviews/934155-2027-the-health-promises-of-nigerias-major-presidential-candidates.html",
-      "date": "Wed, 23 Dec 2026 04:00:11 +0000"
+      "title": "Key fixes to make Nigeria’s primary healthcare centres work – Experts",
+      "link": "https://www.premiumtimesng.com/health/health-news/934356-key-fixes-to-make-nigerias-primary-healthcare-centres-work-experts.html",
+      "date": "Wed, 23 Dec 2026 09:33:18 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "FACT CHECK: Sara Duterte not reinstated as vice president",
+      "link": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-not-reinstated-as-vice-president/",
+      "date": "Wed, 23 Dec 2026 17:31:14 +0800"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+      "date": "Wed, 23 Dec 2026 09:31:02 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Home Affairs Department under fire after ‘human-error blunder’ exposes 1,800 email addresses",
+      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379128/home-affairs-department-under-fire-after-human-error-blunder-exposes-1800-email-addresses",
+      "date": "Wed, 23 Dec 2026 09:30:28 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "New Israel PM warns Iran after Trump says no war plans",
+      "link": "https://www.al-monitor.com/originals/2026/12/new-israel-pm-warns-iran-after-trump-says-no-war-plans",
+      "date": "2026-12-23T04:30:21-0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "NA speaker summons Islamabad IG after JUI-F claims secretary general Haideri arrested in Islamabad",
+      "link": "https://www.dawn.com/news/2053242/na-speaker-summons-islamabad-ig-after-jui-f-claims-secretary-general-haideri-arrested-in-islamabad",
+      "date": "Wed, 23 Dec 2026 14:29:24 +0500"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Ghana: Another 20 Lives Lost At Asitey - Beyond Reactive Rhetoric, Ghana's Daily Road Carnage Must Stop",
+      "link": "https://allafrica.com/stories/202612230173.html",
+      "date": "Wed, 23 Dec 2026 09:27:31 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 09:22:23 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Kavan The Kid’s AI Series Wins Two More Seasons As Hollywood Takes Notice",
+      "link": "https://www.forbes.com/sites/maureenkerr/2026/12/23/kavan-the-kids-ai-series-wins-two-more-seasons-as-hollywood-takes-notice/",
+      "date": "Wed, 23 Dec 2026 04:18:13 -0500"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "US Highlights $201 Million Fund to Boost Trans-Caspian Route, Sees Kazakhstan as Key Partner",
+      "link": "https://astanatimes.com/2026/12/us-highlights-201-million-fund-to-boost-trans-caspian-route-sees-kazakhstan-as-key-partner/",
+      "date": "2026-12-23T09:15:41Z"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Peter Obi asks Tinubu to order arrest of those behind alleged attacks on NDC supporters in Lagos",
+      "link": "https://www.premiumtimesng.com/news/top-news/934344-peter-obi-asks-tinubu-to-order-arrest-of-those-behind-alleged-attacks-on-ndc-supporters-in-lagos.html",
+      "date": "Wed, 23 Dec 2026 09:12:39 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
+      "link": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+      "date": "Wed, 23 Dec 2026 09:11:56 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 09:11:30 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Shinzo Abe statue triggers row over Taiwanese leaders’ stance on Japan",
+      "link": "https://www.scmp.com/news/china/politics/article/3379118/shinzo-abe-statute-triggers-row-over-taiwanese-leaders-stance-japan",
+      "date": "Wed, 23 Dec 2026 09:06:20 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Bus catches fire in Christchurch",
+      "link": "https://www.rnz.co.nz/news/emergency/3325882/bus-catches-fire-in-christchurch",
+      "date": "Wed, 23 Dec 2026 22:05:50 +1300"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Jigawa approves ₦478.8m cattle contract for livestock development",
+      "link": "https://www.premiumtimesng.com/promoted/934331-jigawa-approves-%e2%82%a6478-8m-cattle-contract-for-livestock-development.html",
+      "date": "Wed, 23 Dec 2026 09:05:47 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Hawke's Bay Expressway closed following crash",
+      "link": "https://www.rnz.co.nz/news/emergency/3325921/hawke-s-bay-expressway-closed-following-crash",
+      "date": "Wed, 23 Dec 2026 22:05:35 +1300"
+    },
+    {
+      "fuente": "Bank Underground",
+      "region": "Reino Unido",
+      "tipo": "opinion",
+      "title": "The Bank Underground Christmas Quiz 2026",
+      "link": "https://bankunderground.co.uk/2026/12/23/the-bank-underground-christmas-quiz-2026/",
+      "date": "Wed, 23 Dec 2026 09:00:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Beached whale in Port Augusta dies, prompting shark warning",
+      "link": "https://www.abc.net.au/news/2026-12-23/beached-whale-in-port-augusta-dies-prompting-shark-warning/107533346",
+      "date": "Wed, 23 Dec 2026 08:58:55 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Ogun 2027: Abiodun backs Adeola, assures of continuity in governance",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/934337-ogun-2027-abiodun-backs-adeola-assures-of-continuity-in-governance.html",
+      "date": "Wed, 23 Dec 2026 08:57:23 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR",
+      "link": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
+      "date": "Wed, 23 Dec 2026 13:56:22 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Astronaut Zeeshan Ali says Shenzhou-24 space mission ‘starting point of new chapter’ in Pak-China cooperation",
+      "link": "https://www.dawn.com/news/2053229/astronaut-zeeshan-ali-says-shenzhou-24-space-mission-starting-point-of-new-chapter-in-pak-china-cooperation",
+      "date": "Wed, 23 Dec 2026 13:52:05 +0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Legal Groups Demand Eric Trump’s Messages Over Controversial Red Cross Headquarters Sale",
+      "link": "https://www.forbes.com/sites/siladityaray/2026/12/23/legal-groups-demand-eric-trumps-messages-over-controversial-red-cross-headquarters-sale/",
+      "date": "Wed, 23 Dec 2026 03:45:15 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+      "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 08:42:43 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "China's MERS cases: Everything we know so far",
+      "link": "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far",
+      "date": "Wed, 23 Dec 2026 21:37:25 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 08:33:21 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+      "link": "https://allafrica.com/stories/202612230139.html",
+      "date": "Wed, 23 Dec 2026 08:23:31 GMT"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+      "link": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
+      "date": "Wed, 23 Dec 2026 13:20:29 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "DBM chief De Leon hurdles CA; Recto, Go bypassed",
+      "link": "https://www.rappler.com/philippines/dbm-kim-de-leon-hurdles-commission-appointments/",
+      "date": "Wed, 23 Dec 2026 16:17:55 +0800"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "13yo accused of carjacking bailed to facility in another town",
+      "link": "https://www.abc.net.au/news/2026-12-23/nt-youth-court-13yo-bailed-attack-on-grandma/107532558",
+      "date": "Wed, 23 Dec 2026 07:54:03 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike",
+      "link": "https://www.al-monitor.com/originals/2026/12/nepal-receives-bodies-four-peacekeepers-killed-israeli-strike",
+      "date": "2026-12-23T02:46:29-0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Two more arrests after alleged assault, firearms incident in Christchurch",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3325066/two-more-arrests-after-alleged-assault-firearms-incident-in-christchurch",
+      "date": "Wed, 23 Dec 2026 20:45:45 +1300"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Nuevo ataque con drones cargados de explosivos golpeó la estación de Policía de Arenal, en el sur de Bolívar, la noche del martes 22 de diciembre",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/nuevo-ataque-con-drones-cargados-de-explosivos-golpeo-la-estacion-de-policia-de-arenal-en-el-sur-de-bolivar-la-noche-del-martes-22-de-diciembre-3611390",
+      "date": "2026-12-23T02:39:26-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Airbnb, Sportsbet donated to Victorian Labor ahead of disastrous election",
+      "link": "https://www.abc.net.au/news/2026-12-23/billionaires-unions-business-donate-victoria-political-parties/107530984",
+      "date": "Wed, 23 Dec 2026 07:34:20 +0000"
+    },
+    {
+      "fuente": "Confidencial",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "2026: recuento de un año convulso",
+      "link": "https://confidencial.digital/opinion/2026-recuento-de-un-ano-convulso/",
+      "date": "Wed, 23 Dec 2026 07:30:00 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Tito Sotto’s long and winding road to the vice presidency",
+      "link": "https://www.rappler.com/newsbreak/in-depth/vice-president-tito-sotto-profile/",
+      "date": "Wed, 23 Dec 2026 15:29:50 +0800"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Passenger rail for Mount Barker 'pie in the sky', says transport minister",
+      "link": "https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034",
+      "date": "Wed, 23 Dec 2026 07:26:13 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "It’s official: Tito Sotto takes over as vice president from Sara Duterte",
+      "link": "https://www.rappler.com/philippines/tito-sotto-new-vice-president/",
+      "date": "Wed, 23 Dec 2026 15:25:40 +0800"
+    },
+    {
+      "fuente": "Confidencial",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "Indultos en Cuba",
+      "link": "https://confidencial.digital/opinion/indultos-en-cuba/",
+      "date": "Wed, 23 Dec 2026 07:20:00 +0000"
     }
   ],
   "feeds_status": [
