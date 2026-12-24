@@ -1,71 +1,95 @@
 {
-  "generated": "2026-12-24T12:39:09.485Z",
+  "generated": "2026-12-24T15:37:23.731Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Astana Times",
-      "region": "Asia central",
+      "fuente": "Business Standard",
+      "region": "India",
       "tipo": "noticia",
-      "title": "Central Asia, Russia Discuss Cooperation at Foreign Ministers’ Meeting",
-      "link": "https://astanatimes.com/2026/12/central-asia-russia-discuss-cooperation-at-foreign-ministers-meeting/",
-      "date": "2026-12-24T12:34:46Z"
+      "title": "Inflationary pressures becoming entrenched and broad-based: RBI Bulletin",
+      "link": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html",
+      "date": "Thu, 24 Dec 2026 20:59:50 +0530"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Gaza newborns at 'imminent risk' after generators fail at sole pediatric hospital",
-      "link": "https://www.middleeasteye.net/news/gaza-sole-functioning-pediatric-hospital-leaves-children-imminent-risk",
-      "date": "Thu, 24 Dec 2026 12:32:40 +0000"
+      "title": "Israeli drone attack wounds six Palestinians in Gaza City",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-attack-wounds-six-palestinians-gaza-city",
+      "date": "Thu, 24 Dec 2026 15:25:46 +0000"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Netanyahu needs to stop sabotaging US-Israel relations",
-      "link": "https://thehill.com/opinion/international/6299961-eisencot-trump-iran-strategy/",
-      "date": "Thu, 24 Dec 2026 12:30:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Business Standard",
+      "region": "India",
       "tipo": "noticia",
-      "title": "Israel kills six more Palestinians in Gaza as death toll reaches 74,968",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968",
-      "date": "Thu, 24 Dec 2026 12:25:11 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Democrats prepare to put Trump under the microscope",
-      "link": "https://thehill.com/newsletters/morning-report/6300955-trump-braces-democratic-probes/",
-      "date": "Thu, 24 Dec 2026 12:16:36 +0000"
+      "title": "NRI deposits attract $126.3 bn in net inflows during April-October FY27",
+      "link": "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html",
+      "date": "Thu, 24 Dec 2026 20:51:48 +0530"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
-      "link": "https://www.dawn.com/news/2053483/warner-joins-rawalpindiz-as-third-direct-overseas-signing-kings-retain-hasan-ali",
-      "date": "Thu, 24 Dec 2026 17:13:18 +0500"
+      "title": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
+      "link": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal",
+      "date": "Thu, 24 Dec 2026 20:21:02 +0500"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Burnham and Eisenkot commit to 'more constructive, collaborative' UK-Israel relationship",
-      "link": "https://www.middleeasteye.net/news/burnham-and-eisenkot-commit-more-constructive-collaborative-uk-israel-relationship",
-      "date": "Thu, 24 Dec 2026 12:10:28 +0000"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump orders EPA to finish four pesticide reviews by early 2029 amid MAHA ire over farm bill deadline extension",
+      "link": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/",
+      "date": "Thu, 24 Dec 2026 15:18:37 +0000"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 12:00:14 +0000"
+      "title": "Over 20 killed, 50 injured in suicide attack during funeral prayers in KP's Khyber",
+      "link": "https://www.dawn.com/news/2053455/over-20-killed-50-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+      "date": "Thu, 24 Dec 2026 20:18:22 +0500"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Bank of Maharashtra contributes ₹11 crore to CM's drought relief fund",
+      "link": "https://www.business-standard.com/economy/news/bank-of-maharashtra-contributes-11-crore-to-cm-s-drought-relief-fund-126122401242_1.html",
+      "date": "Thu, 24 Dec 2026 20:45:11 +0530"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Ratcliffe, Pulte clashed in heated Mar-a-Lago encounter over security clearance: Report",
+      "link": "https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation/",
+      "date": "Thu, 24 Dec 2026 15:15:00 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "India's net FDI inflows recover to $42 mn in October on lower outflows",
+      "link": "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
+      "date": "Thu, 24 Dec 2026 20:43:46 +0530"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Atacaron con drones y explosivos subestación de Policía en zona rural de Taminango, Nariño: lanzaron cerca de diez granadas en víspera de Navidad",
+      "link": "https://www.eltiempo.com/colombia/cali/atacan-con-drones-y-explosivos-subestacion-de-policia-en-zona-rural-de-taminango-narino-lanzaron-diez-granadas-en-la-accion-terrorista-en-navidad-3611732",
+      "date": "2026-12-24T10:13:38-05:00"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "How Nigeria’s political class benefits from violence, disorder – Author",
+      "link": "https://www.premiumtimesng.com/news/more-news/934578-how-nigerias-political-class-benefits-from-violence-disorder-author.html",
+      "date": "Thu, 24 Dec 2026 15:10:23 +0000"
     },
     {
       "fuente": "Dawn",
@@ -73,255 +97,231 @@
       "tipo": "noticia",
       "title": "Defence production bill sails through Senate following passage by NA",
       "link": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na",
-      "date": "Thu, 24 Dec 2026 17:00:13 +0500"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kyrgyzstan’s Electric Vehicle Imports Face 15% Duty in 2027",
-      "link": "https://timesca.com/kyrgyzstan-electric-vehicle-imports-duty-free-quota/",
-      "date": "Thu, 24 Dec 2026 12:00:11 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
-      "link": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date",
-      "date": "Thu, 24 Dec 2026 12:00:08 +0000"
-    },
-    {
-      "fuente": "Latinoamérica21",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "La paradoja energética: los conflictos que encarecen el petróleo aceleran su declive",
-      "link": "https://latinoamerica21.com/es/la-paradoja-energetica-los-conflictos-que-encarecen-el-petroleo-aceleran-su-declive/",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "You're a mean one, Mister Putin: Russia keeps weaponizing Christmas",
-      "link": "https://thehill.com/opinion/national-security/6293627-weaponized-christmas-ukraine-war/",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-      "link": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 11:49:04 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-      "link": "https://www.al-monitor.com/originals/2026/12/bombing-funeral-northwest-pakistan-kills-least-19-police-say",
-      "date": "2026-12-24T06:46:30-0500"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "EAEU Expands Trade Ties as Armenia Plans EU Referendum",
-      "link": "https://timesca.com/eaeu-expands-international-ties-armenia-membership/",
-      "date": "Thu, 24 Dec 2026 11:46:22 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli rabbi proposes ‘horrific massacre’ of French people to drive Islam out of France",
-      "link": "https://www.middleeasteye.net/news/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out-france",
-      "date": "Thu, 24 Dec 2026 11:46:08 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 11:43:44 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Anambra seals eye care centre, gives reasons",
-      "link": "https://www.premiumtimesng.com/news/more-news/934557-anambra-seals-eye-care-centre-gives-reasons.html",
-      "date": "Thu, 24 Dec 2026 11:41:27 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 11:32:38 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "At least 27 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber",
-      "link": "https://www.dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
-      "date": "Thu, 24 Dec 2026 16:32:01 +0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-      "link": "https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-turnaround",
-      "date": "2026-12-24T06:30:25-0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "How This 38-Year-Old Became The Food Industry’s Hottest Dealmaker",
-      "link": "https://www.forbes.com/sites/chloesorvino/2026/12/24/how-this-38-year-old-became-the-food-industrys-hottest-dealmaker/",
-      "date": "Thu, 24 Dec 2026 06:30:00 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "He Quit His Job To Start A Collectible Toy Shop. Now He Earns Six Figures Doing What He Loves",
-      "link": "https://www.forbes.com/sites/johnschroyer/2026/12/24/he-quit-his-job-to-start-a-collectible-toy-shop-now-he-earns-six-figures-doing-what-he-loves/",
-      "date": "Thu, 24 Dec 2026 06:30:00 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Homegrown Former All-Star Infielder Joins Phillies In New Role",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/24/homegrown-former-all-star-infielder-joins-phillies-in-new-role/",
-      "date": "Thu, 24 Dec 2026 06:30:00 -0500"
-    },
-    {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Turkmenistan Pledges Winter Aid to Ukraine",
-      "link": "https://timesca.com/turkmenistan-winter-aid-to-ukraine/",
-      "date": "Thu, 24 Dec 2026 11:18:54 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "US Lawmakers Urge Congress to End Jackson-Vanik Amendment for Kazakhstan",
-      "link": "https://astanatimes.com/2026/12/us-lawmakers-urge-congress-to-end-jackson-vanik-amendment-for-kazakhstan/",
-      "date": "2026-12-24T11:12:04Z"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "How Badly Is Arsenal Missing Injured Bukayo Saka?",
-      "link": "https://www.forbes.com/sites/grahamruthven/2026/12/24/how-badly-is-arsenal-missing-injured-bukayo-saka/",
-      "date": "Thu, 24 Dec 2026 06:07:58 -0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Court remands couple for alleged murder of mother, 71",
-      "link": "https://www.premiumtimesng.com/news/top-news/934551-court-remands-couple-for-alleged-murder-of-mother-71.html",
-      "date": "Thu, 24 Dec 2026 11:05:21 +0000"
+      "date": "Thu, 24 Dec 2026 20:03:42 +0500"
     },
     {
       "fuente": "The Moscow Times",
       "region": "Rusia",
       "tipo": "noticia",
-      "title": "Russia’s 2026 in Photos",
-      "link": "https://www.themoscowtimes.com/2026/12/24/russias-2026-in-photos-a812388",
-      "date": "Thu, 24 Dec 2026 11:05:00 GMT"
+      "title": "Russian–Irish Dual Citizen Sentenced to 6 Years Over ‘Anti-Russian’ Phone Contents",
+      "link": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612",
+      "date": "Thu, 24 Dec 2026 15:02:57 GMT"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Kazakhstan Feeds Saiga Meat to Prisoners as Antelope Population Soars",
-      "link": "https://timesca.com/kazakhstan-saiga-meat-prisoners-military/",
-      "date": "Thu, 24 Dec 2026 11:02:30 +0000"
+      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 15:00:34 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Barrister Jinnah, for the defence: The case against faceless courts",
-      "link": "https://www.dawn.com/news/2053269/barrister-jinnah-for-the-defence-the-case-against-faceless-courts",
-      "date": "Thu, 24 Dec 2026 16:01:25 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China protests to Japan after knifeman gets suspended jail term for embassy break-in",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term",
-      "date": "Thu, 24 Dec 2026 11:00:13 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Are Hong Kong’s restaurants cooking up their best Christmas since Covid?",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379271/are-hong-kongs-restaurants-cooking-their-best-christmas-covid",
-      "date": "Thu, 24 Dec 2026 11:00:11 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
-      "date": "Thu, 24 Dec 2026 11:00:09 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Scrooge’s Problem Wasn’t Capitalism",
-      "link": "https://www.nationalreview.com/article/scrooge-s-problem-wasn-t-capitalism",
-      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Think Twice About Cuba",
-      "link": "https://www.nationalreview.com/article/think-twice-about-cuba1",
-      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Europe’s Regulators Threaten American Capital Markets",
-      "link": "https://www.nationalreview.com/article/europe-s-regulators-threaten-american-capital-markets",
-      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "NASA Doesn’t Need $26 Billion — It Needs a Mission",
-      "link": "https://www.nationalreview.com/article/nasa-doesn-t-need-26-billion-it-needs-a-mission",
-      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
+      "title": "Grandsire, this will backfire: Netanyahu’s self-sabotaging moves – opinion",
+      "link": "https://www.jpost.com/opinion/article-919108",
+      "date": "Thu, 24 Dec 2026 15:00:00 GMT"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "House GOP fumes at Ted Cruz’s hardball tactics",
-      "link": "https://thehill.com/homenews/house/6299972-ted-cruz-house-gop-tension/",
-      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
+      "title": "AI is already fueling human trafficking — Congress must act",
+      "link": "https://thehill.com/opinion/criminal-justice/6280583-ai-is-already-fueling-human-trafficking-congress-must-act/",
+      "date": "Thu, 24 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "MLB’s Letter To Congress: Baseball’s Economic Overhaul",
+      "link": "https://www.forbes.com/sites/ericmacramalla/2026/12/24/mlbs-letter-to-congress-baseballs-economic-overhaul/",
+      "date": "Thu, 24 Dec 2026 09:58:37 -0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¿Contratos hechos a la medida? La SIC investiga posible direccionamiento en convenios del Inder Medellín durante la alcaldía de Daniel Quintero",
+      "link": "https://www.eltiempo.com/colombia/medellin/contratos-hechos-a-la-medida-la-sic-investiga-posible-direccionamiento-en-convenios-del-inder-medellin-durante-la-alcaldia-de-daniel-quintero-3611733",
+      "date": "2026-12-24T09:58:34-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Rawalpindi court partly accepts suit against use of the name 'Bahria' for Malik Riaz's housing society",
+      "link": "https://www.dawn.com/news/2053499/rawalpindi-court-partly-accepts-suit-against-use-of-the-name-bahria-for-malik-riazs-housing-society",
+      "date": "Thu, 24 Dec 2026 19:57:02 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Hipótesis del naufragio de lancha con 45 personas en el Pacífico que dejó cinco muertos y una menor desaparecida: esto se sabe del accidente",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/hipotesis-del-naufragio-de-lancha-con-45-personas-en-el-pacifico-que-dejo-cinco-muertos-y-una-menor-desaparecida-esto-se-sabe-del-accidente-3611726",
+      "date": "2026-12-24T09:52:27-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:47:19 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Terror en aguas del Pacífico: más de 40 personas quedaron a la deriva tras volcamiento de lancha; ellas eran las cinco víctimas que no sobrevivieron",
+      "link": "https://www.eltiempo.com/colombia/cali/terror-en-aguas-del-pacifico-mas-de-40-personas-quedaron-a-la-deriva-tras-volcamiento-de-lancha-ellas-eran-las-cinco-victimas-que-no-sobrevivieron-3611720",
+      "date": "2026-12-24T09:43:36-05:00"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli press review: Palestinian taxi drivers 'try not to look like Arabs' to avoid violence",
+      "link": "https://www.middleeasteye.net/news/israeli-press-review-palestinian-taxi-driver-arabs-avoid-violence",
+      "date": "Thu, 24 Dec 2026 14:42:26 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:39:19 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:36:36 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Singapore to bring criminal charges against Megaspeed",
+      "link": "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/",
+      "date": "Thu, 24 Dec 2026 14:27:24 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Russia Returns Bodies of 251 to Ukraine in Exchange Deal",
+      "link": "https://www.themoscowtimes.com/2026/12/24/russia-returns-bodies-of-251-to-ukraine-in-exchange-deal-a812611",
+      "date": "Thu, 24 Dec 2026 14:26:48 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Netanyahu-led protests reignite Israel's dilemma: Jewish or democratic?",
+      "link": "https://www.middleeasteye.net/news/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic",
+      "date": "Thu, 24 Dec 2026 14:26:40 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Police arrest suspect over alleged abduction, sexual assault of minor",
+      "link": "https://www.premiumtimesng.com/regional/nwest/934576-police-arrest-suspect-over-alleged-abduction-sexual-assault-of-minor.html",
+      "date": "Thu, 24 Dec 2026 14:20:56 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Gaza newborns at 'imminent risk' after generators fail at sole pediatric hospital",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-newborns-imminent-risk-after-generators-fail-sole-pediatric",
+      "date": "Thu, 24 Dec 2026 14:18:17 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Many Sides of Clint Eastwood",
+      "link": "https://www.thebulwark.com/p/the-many-sides-of-clint-eastwood-debut-reviewed",
+      "date": "Thu, 24 Dec 2026 14:15:40 GMT"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "My Christmas wish",
+      "link": "https://www.spectator.com.au/2026/12/my-christmas-wish-3/",
+      "date": "Thu, 24 Dec 2026 14:00:58 +0000"
+    },
+    {
+      "fuente": "The Narwhal",
+      "region": "Canadá",
+      "tipo": "noticia",
+      "title": "We nearly lost the ‘anti-famine’ kingnut tree. A quest to save it — and ourselves",
+      "link": "https://thenarwhal.ca/diana-bereseford-kroeger-kingnut-tree/?utm_source=rss",
+      "date": "Thu, 24 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Robert Pattinson’s Massive 2026 Was More Than 20 Years In The Making",
+      "link": "https://www.forbes.com/sites/oliviasingh/2026/12/24/robert-pattinsons-massive-2026-was-more-than-20-years-in-the-making/",
+      "date": "Thu, 24 Dec 2026 09:00:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "2026-2027 TGL Preview: Teams, Rosters, Schedule, How To Watch",
+      "link": "https://www.forbes.com/sites/jeffhartman/2026/12/24/2026-2027-tgl-preview-teams-rosters-schedule-how-to-watch/",
+      "date": "Thu, 24 Dec 2026 09:00:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Data Centers Aren't Going Anywhere In 2027",
+      "link": "https://www.forbes.com/sites/jeffreymarcus/2026/12/24/data-centers-arent-going-anywhere-in-2027/",
+      "date": "Thu, 24 Dec 2026 09:00:00 -0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+      "date": "Thu, 24 Dec 2026 13:59:06 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back",
+      "link": "https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back",
+      "date": "Thu, 24 Dec 2026 13:54:31 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Canterbury forest fire reignites, major FENZ response underway",
+      "link": "https://www.rnz.co.nz/news/emergency/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
+      "date": "Fri, 25 Dec 2026 02:37:07 +1300"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "NNPC, Indorama sign $1.65bn deal for Methanol plant",
+      "link": "https://www.premiumtimesng.com/business/business-news/934566-nnpc-indorama-sign-1-65bn-deal-for-methanol-plant.html",
+      "date": "Thu, 24 Dec 2026 13:34:24 +0000"
     }
   ],
   "feeds_status": [
