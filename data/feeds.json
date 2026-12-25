@@ -1,15 +1,231 @@
 {
-  "generated": "2026-12-25T03:40:14.401Z",
+  "generated": "2026-12-25T06:47:19.434Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Live: Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
+      "link": "https://www.rnz.co.nz/news/emergency/3351371/live-christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
+      "date": "Fri, 25 Dec 2026 19:43:40 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Malaysia’s Johari shrugs off Umno membership dispute, holds firm on cabinet role",
+      "link": "https://www.scmp.com/week-asia/politics/article/3379323/malaysias-johari-shrugs-umno-membership-dispute-holds-firm-cabinet-role",
+      "date": "Fri, 25 Dec 2026 06:40:42 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Chinese Princeton student freed; Christmas in Hong Kong: SCMP’s 7 highlights",
+      "link": "https://www.scmp.com/news/world/article/3379319/chinese-princeton-student-freed-christmas-hong-kong-scmps-7-highlights",
+      "date": "Fri, 25 Dec 2026 06:29:15 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "What summer? Sydney shivers through chilliest Christmas in years",
+      "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years",
+      "date": "Fri, 25 Dec 2026 06:23:28 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Trio's Secret Santa is Just as Crazy as You'd Expect",
+      "link": "https://www.thebulwark.com/p/the-trios-secret-santa-is-just-as",
+      "date": "Fri, 25 Dec 2026 06:16:56 GMT"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Ataque con drones contra una vivienda de la vereda La Paz, en El Tarra, Norte de Santander, dejó heridos a una joven y a un menor de edad",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-una-vivienda-de-la-vereda-la-paz-en-el-tarra-norte-de-santander-dejo-heridos-a-una-joven-y-a-un-menor-de-edad-3611864",
+      "date": "2026-12-25T01:16:04-05:00"
+    },
+    {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "US judge temporarily blocks Trump’s effort to deport Somali refugees",
-      "link": "https://www.dawn.com/news/2053598/us-judge-temporarily-blocks-trumps-effort-to-deport-somali-refugees",
-      "date": "Fri, 25 Dec 2026 08:36:54 +0500"
+      "title": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
+      "link": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals",
+      "date": "Fri, 25 Dec 2026 11:14:42 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Breaking: Electrolux e-commerce sites latest to be hacked by card-skimmers",
+      "link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+      "date": "Fri, 25 Dec 2026 06:14:39 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Sotto positions himself as bridge between executive, legislative",
+      "link": "https://www.rappler.com/philippines/vice-president-tito-sotto-liaison-palace-congress/",
+      "date": "Fri, 25 Dec 2026 14:09:05 +0800"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+      "date": "Fri, 25 Dec 2026 10:56:00 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 05:55:39 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 05:47:58 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day",
+      "link": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642",
+      "date": "Fri, 25 Dec 2026 05:47:37 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure",
+      "date": "Fri, 25 Dec 2026 05:33:55 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 05:28:55 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man drowns at Phillip Island in Christmas Day tragedy",
+      "link": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
+      "date": "Fri, 25 Dec 2026 05:03:54 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "From birth date to ham sandwiches: Unpacking myths about the Quaid",
+      "link": "https://www.dawn.com/news/2053479/from-birth-date-to-ham-sandwiches-unpacking-myths-about-the-quaid",
+      "date": "Fri, 25 Dec 2026 10:00:02 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+      "link": "https://www.rappler.com/philippines/christmas-day-2026-messages-marcos-jr-sara-duterte-tito-sotto/",
+      "date": "Fri, 25 Dec 2026 12:59:45 +0800"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 04:58:44 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Trump's offshoring review puts India's fast-growing GCC industry in focus",
+      "link": "https://www.business-standard.com/economy/news/trump-s-offshoring-review-puts-india-s-fast-growing-gcc-industry-in-focus-126122500135_1.html",
+      "date": "Fri, 25 Dec 2026 10:28:10 +0530"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "As the judiciary votes out the people, By Jibrin Ibrahim",
+      "link": "https://www.premiumtimesng.com/opinion/934648-as-the-judiciary-votes-out-the-people-by-jibrin-ibrahim.html",
+      "date": "Fri, 25 Dec 2026 04:33:26 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
+      "link": "https://www.business-standard.com/economy/news/donald-trump-offshoring-review-us-white-collar-jobs-gccs-india-impact-126122500115_1.html",
+      "date": "Fri, 25 Dec 2026 09:51:21 +0530"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Dark web content: Lahore man gets death for killing stepson after torture, rape",
+      "link": "https://www.dawn.com/news/2053595/dark-web-content-lahore-man-gets-death-for-killing-stepson-after-torture-rape",
+      "date": "Fri, 25 Dec 2026 09:13:12 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Plateau Violence: Displaced families celebrate Christmas away from home",
+      "link": "https://www.premiumtimesng.com/regional/north-central/934558-plateau-violence-displaced-families-celebrate-christmas-away-from-home.html",
+      "date": "Fri, 25 Dec 2026 04:00:38 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
+      "link": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/",
+      "date": "Fri, 25 Dec 2026 03:52:10 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Kebbi: A government of big budgets and poor delivery, By Bashir Jelani",
+      "link": "https://www.premiumtimesng.com/opinion/934642-kebbi-a-government-of-big-budgets-and-poor-delivery-by-bashir-jelani.html",
+      "date": "Fri, 25 Dec 2026 03:48:58 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties",
+      "date": "2026-12-24T22:46:27-0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Fides Cuyugan-Asensio: A new twinkling star in the heavens",
+      "link": "https://www.rappler.com/people/obituary/fides-cuyugan-asensio-tribute/",
+      "date": "Fri, 25 Dec 2026 11:44:45 +0800"
     },
     {
       "fuente": "Rappler",
@@ -20,52 +236,12 @@
       "date": "Fri, 25 Dec 2026 11:35:42 +0800"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-      "link": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-      "date": "Fri, 25 Dec 2026 03:20:07 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Jinnah still steers Pakistan’s foreign policy",
-      "link": "https://www.dawn.com/news/2053665/jinnah-still-steers-pakistans-foreign-policy",
-      "date": "Fri, 25 Dec 2026 08:18:01 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "5,000 people take to the streets in 1981 Hong Kong Christmas riot – SCMP archive",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3378418/5000-people-take-streets-1981-hong-kong-christmas-riot-scmp-archive",
-      "date": "Fri, 25 Dec 2026 03:15:06 +0000"
-    },
-    {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
       "title": "Nigeria election: What Bloomberg and the pollsters missed, By Azu Ishiekwene",
       "link": "https://www.premiumtimesng.com/opinion/934635-nigeria-election-what-bloomberg-and-the-pollsters-missed-by-azu-ishiekwene.html",
       "date": "Fri, 25 Dec 2026 03:10:51 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-      "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 03:07:41 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "The Quaid’s Unfinished Brief",
-      "link": "https://www.dawn.com/news/2053668/the-quaids-unfinished-brief",
-      "date": "Fri, 25 Dec 2026 08:07:23 +0500"
     },
     {
       "fuente": "The Hill",
@@ -76,60 +252,20 @@
       "date": "Fri, 25 Dec 2026 03:02:17 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
-      "link": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
-      "date": "Fri, 25 Dec 2026 03:00:13 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
-      "link": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
-      "date": "Fri, 25 Dec 2026 03:00:09 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "FACT CHECK: Rodrigo Duterte did not announce election bid after Sara’s ouster",
-      "link": "https://www.rappler.com/newsbreak/fact-check/rodrigo-duterte-no-announcement-election-bid-after-sara-ouster/",
-      "date": "Fri, 25 Dec 2026 11:00:00 +0800"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Japan takes brewing to the stars with ‘space beer​‌’",
-      "link": "https://www.rappler.com/science/earth-space/japan-takes-brewing-stars-space-beer/",
-      "date": "Fri, 25 Dec 2026 10:51:40 +0800"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "[Market Rider] The big question on San Miguel-led group’s Semirara bid",
-      "link": "https://www.rappler.com/business/market-rider-big-question-san-miguel-ramon-ang-group-semirara-coal-mine-bid/",
-      "date": "Fri, 25 Dec 2026 10:48:40 +0800"
+      "title": "Knicks Lock Up Karl-Anthony Towns With $220M Extension, Preserving Vital Cap Flexibility",
+      "link": "https://www.forbes.com/sites/adamzagoria/2026/12/24/knicks-give-karl-anthony-towns-4-year-220-million-extension-preserving-roster-flexibility/",
+      "date": "Thu, 24 Dec 2026 21:54:19 -0500"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Trump to sign bill restricting China's access to AI chips",
+      "title": "The US is tightening its grip on AI chips. Here's what it means",
       "link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
       "date": "Fri, 25 Dec 2026 02:45:23 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Senate pays tribute to Quaid, extends greetings to Christians",
-      "link": "https://www.dawn.com/news/2053634/senate-pays-tribute-to-quaid-extends-greetings-to-christians",
-      "date": "Fri, 25 Dec 2026 07:44:53 +0500"
     },
     {
       "fuente": "RNZ",
@@ -138,38 +274,6 @@
       "title": "New Plymouth pet names give food for thought",
       "link": "https://www.rnz.co.nz/news/community/3358567/new-plymouth-pet-names-give-food-for-thought",
       "date": "Fri, 25 Dec 2026 15:37:50 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 02:37:00 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 02:30:55 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Dramatic footage shows ute ramming police vehicles in escape bid near Darwin",
-      "link": "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618",
-      "date": "Fri, 25 Dec 2026 02:30:16 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Can Libya overcome its divisions and build a unified army?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 02:30:16 +0000"
     },
     {
       "fuente": "RNZ",
@@ -186,30 +290,6 @@
       "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
       "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
       "date": "Fri, 25 Dec 2026 02:05:23 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Who will reign supreme in our Christmas quiz tournament?",
-      "link": "https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316",
-      "date": "Fri, 25 Dec 2026 02:00:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Pope hopes 'peace of Christmas' will spread around the world",
-      "link": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-      "date": "Fri, 25 Dec 2026 01:53:12 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
-      "link": "https://www.rnz.co.nz/news/emergency/3351371/live-christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
-      "date": "Fri, 25 Dec 2026 14:47:11 +1300"
     },
     {
       "fuente": "RNZ",
@@ -242,86 +322,6 @@
       "title": "Estadounidense fue capturado por manejar en estado de ebriedad, atropellar a un motociclista y huir del lugar en San Gil, Santander: víctima murió",
       "link": "https://www.eltiempo.com/colombia/santander/estadounidense-fue-capturado-por-manejar-en-estado-de-ebriedad-atropellar-a-un-motociclista-y-huir-del-lugar-en-san-gil-santander-victima-murio-3611851",
       "date": "2026-12-24T19:50:11-05:00"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-      "link": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
-      "date": "Fri, 25 Dec 2026 00:38:42 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Inter Milan Pays Tribute To Local Legends Amid Team’s Football Success",
-      "link": "https://www.forbes.com/sites/leoccianocallao/2026/12/24/inter-milan-pays-tribute-to-local-legends-amid-teams-football-success/",
-      "date": "Thu, 24 Dec 2026 19:29:37 -0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
-      "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-      "date": "Fri, 25 Dec 2026 00:16:06 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Wishing you a goutish Christmas",
-      "link": "https://unherd.com/2026/12/wishing-you-a-goutish-christmas/?edition=us",
-      "date": "Fri, 25 Dec 2026 00:03:24 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Cardinal Dolan: My father’s Christmas lesson",
-      "link": "https://unherd.com/2026/12/my-fathers-christmas-lesson/?edition=us",
-      "date": "Fri, 25 Dec 2026 00:02:15 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "When Dawkins met Claude",
-      "link": "https://unherd.com/2026/12/when-dawkins-met-claude/?edition=us",
-      "date": "Fri, 25 Dec 2026 00:01:02 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "WSJ retracts column claimed that El-Sayed said 'Jews must be slaughtered'",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/wall-street-journal-retracts-column-claimed-el-sayed-said-jews-must-be",
-      "date": "Thu, 24 Dec 2026 23:57:05 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Gobernación de Antioquia e Hidroituango anuncian ayuda para reconstrucción de viviendas rurales afectadas por terremoto en Risaralda y Valle del Cauca",
-      "link": "https://www.eltiempo.com/colombia/medellin/gobernacion-de-antioquia-e-hidroituango-anuncian-ayuda-para-reconstruccion-de-viviendas-rurales-afectadas-por-terremoto-en-risaralda-y-valle-del-cauca-3611845",
-      "date": "2026-12-24T18:17:35-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan",
-      "date": "Thu, 24 Dec 2026 23:05:51 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Jake Paul Knocked Out Cold By Devastating Overhand Left In His First Fight Since Breaking His Jaw",
-      "link": "https://www.forbes.com/sites/brianmazique/2026/12/24/jake-paul-knocked-out-cold-by-devastating-overhand-left-in-his-first-fight-since-breaking-his-jaw/",
-      "date": "Thu, 24 Dec 2026 18:03:48 -0500"
     }
   ],
   "feeds_status": [
