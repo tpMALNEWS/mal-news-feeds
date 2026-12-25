@@ -1,23 +1,183 @@
 {
-  "generated": "2026-12-25T18:30:04.831Z",
+  "generated": "2026-12-25T21:25:54.480Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Palestinian 'shocked' by photo of Israeli officers smiling beside her unconscious body",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-shocked-photo-israeli-officers-smiling-beside-her",
-      "date": "Fri, 25 Dec 2026 18:28:21 +0000"
+      "title": "Canberra's most popular baby names from 2026 revealed",
+      "link": "https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756",
+      "date": "Fri, 25 Dec 2026 21:15:25 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "What to know about the three-week closure of Brisbane's Story Bridge",
+      "link": "https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736",
+      "date": "Fri, 25 Dec 2026 21:05:11 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Northern Marianas opposes proposed US Head Start immigration restrictions",
+      "link": "https://www.rnz.co.nz/news/pacific/3362521/northern-marianas-opposes-proposed-us-head-start-immigration-restrictions",
+      "date": "Sat, 26 Dec 2026 10:02:41 +1300"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Late slip on advertising stickers costs Kings on Christmas Day",
+      "link": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+      "date": "Fri, 25 Dec 2026 21:00:55 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "The year that showed Peter Malinauskas is no longer invincible",
+      "link": "https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128",
+      "date": "Fri, 25 Dec 2026 21:00:24 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Firefighters continue to battle West Melton blaze",
+      "link": "https://www.rnz.co.nz/news/emergency/3361170/firefighters-continue-to-battle-west-melton-blaze",
+      "date": "Sat, 26 Dec 2026 09:51:37 +1300"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "link": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
+      "date": "2026-12-25T15:46:27-0500"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october",
-      "date": "Fri, 25 Dec 2026 18:21:04 +0000"
+      "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
+      "date": "Fri, 25 Dec 2026 20:43:34 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Don't Blink! Three Ways AI Is Quietly Taking Money Out Of Your Pockets",
+      "link": "https://www.forbes.com/sites/dougmelville/2026/12/25/dont-blink-three-ways-ai-is-quietly-taking-money-out-of-your-pockets/",
+      "date": "Fri, 25 Dec 2026 15:37:35 -0500"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Democracy has spoken - Israel must now learn to live with the answer - opinion",
+      "link": "https://www.jpost.com/opinion/article-919137",
+      "date": "Fri, 25 Dec 2026 20:30:16 GMT"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Is calling for a Jewish majority in Israel really an act of racism? - opinion",
+      "link": "https://www.jpost.com/opinion/article-919238",
+      "date": "Fri, 25 Dec 2026 20:30:01 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "How Israeli universities are turning to India to offset academic boycotts in Europe",
+      "link": "https://www.middleeasteye.net/news/how-israeli-universities-are-looking-expand-their-footprint-india",
+      "date": "Fri, 25 Dec 2026 20:21:50 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 20:18:38 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "L.A.B Golf Tips Off NBA Partnership With Team-Themed VZN.1i Putters",
+      "link": "https://www.forbes.com/sites/mikefore/2026/12/25/lab-golf-tips-off-nba-partnership-with-team-themed-vzn1i-putters/",
+      "date": "Fri, 25 Dec 2026 15:16:05 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 20:12:52 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait",
+      "date": "Fri, 25 Dec 2026 20:03:08 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Diesel below $5 for first time in months",
+      "link": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
+      "date": "Fri, 25 Dec 2026 20:00:25 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Ocho personas quemadas en Navidad: la pólvora no da tregua en Antioquia y mantiene en alerta a los hospitales",
+      "link": "https://www.eltiempo.com/colombia/medellin/ocho-personas-quemadas-en-navidad-la-polvora-no-da-tregua-en-antioquia-y-mantiene-en-alerta-a-los-hospitales-3611914",
+      "date": "2026-12-25T14:51:27-05:00"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Exclusive-Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+      "link": "https://www.al-monitor.com/originals/2026/12/exclusive-serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon",
+      "date": "2026-12-25T14:46:27-0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 19:45:43 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "2026 in review: Racial tensions compounded by less political representation",
+      "link": "https://www.rnz.co.nz/news/chinese-english/3362155/2026-in-review-racial-tensions-compounded-by-less-political-representation",
+      "date": "Sat, 26 Dec 2026 08:39:36 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "2026 in review: Anti-Indian sentiment overshadows community success stories",
+      "link": "https://www.rnz.co.nz/news/indonz-featured/3362154/2026-in-review-anti-indian-sentiment-overshadows-community-success-stories",
+      "date": "Sat, 26 Dec 2026 08:38:35 +1300"
     },
     {
       "fuente": "Dawn",
@@ -25,7 +185,111 @@
       "tipo": "noticia",
       "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
       "link": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
-      "date": "Fri, 25 Dec 2026 23:15:49 +0500"
+      "date": "Sat, 26 Dec 2026 00:32:38 +0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied",
+      "date": "Fri, 25 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Interview: ‘I Play Rocky’ Editor On Recreating Iconic Fight Scene",
+      "link": "https://www.forbes.com/sites/markhughes/2026/12/25/interview-i-play-rocky-editor-on-recreating-iconic-fight-scene/",
+      "date": "Fri, 25 Dec 2026 14:29:31 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 19:15:44 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "LNGSHOT’s ‘S.W.I.S.H.’ Sells Over 384,000 Copies, Enters Billboard 200 As Standout K-Pop Rookie",
+      "link": "https://www.forbes.com/sites/jeffbenjamin/2026/12/25/lngshots-swish-sells-over-384000-copies-enters-billboard-200-as-standout-k-pop-rookie/",
+      "date": "Fri, 25 Dec 2026 14:15:00 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+      "link": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+      "date": "Fri, 25 Dec 2026 19:04:35 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "GTRI says India should stay out of US debate on offshoring of jobs",
+      "link": "https://www.business-standard.com/economy/news/gtri-says-india-should-stay-out-of-us-debate-on-offshoring-of-jobs-126122500509_1.html",
+      "date": "Sat, 26 Dec 2026 00:26:57 +0530"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Temblor en Colombia hoy 25 de diciembre de 2026: conozca epicentro, magnitud y más detalles",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-en-colombia-hoy-25-de-diciembre-de-2026-conozca-epicentro-magnitud-y-mas-detalles-3611910",
+      "date": "2026-12-25T13:55:20-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "King Charles III says new technology must not 'eclipse' our humanity",
+      "link": "https://www.dawn.com/news/2053746/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
+      "date": "Fri, 25 Dec 2026 23:54:03 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "138 officials served notices over social media activity",
+      "link": "https://www.dawn.com/news/2053741/138-officials-served-notices-over-social-media-activity",
+      "date": "Fri, 25 Dec 2026 23:46:50 +0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+      "link": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
+      "date": "2026-12-25T13:30:22-0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Así golpeó la violencia a la Navidad en el Caribe: cinco personas asesinadas durante Nochebuena en Barranquilla, Santa Marta y Cartagena",
+      "link": "https://www.eltiempo.com/colombia/barranquilla/asi-golpeo-la-violencia-a-la-navidad-en-el-caribe-cinco-personas-asesinadas-durante-nochebuena-en-barranquilla-santa-marta-y-cartagena-3611907",
+      "date": "2026-12-25T13:30:00-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Clamor en el norte del Cauca por Abel Carabalí, quien lleva 13 días secuestrado: organizaciones y comunidades exigen su liberación",
+      "link": "https://www.eltiempo.com/colombia/cali/clamor-en-el-norte-del-cauca-por-abel-carabali-quien-lleva-13-dias-secuestrado-organizaciones-y-comunidades-exigen-su-liberacion-3611906",
+      "date": "2026-12-25T13:25:35-05:00"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump shares Christmas message on crime, midterm losses",
+      "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+      "date": "Fri, 25 Dec 2026 18:11:20 +0000"
     },
     {
       "fuente": "The Hill",
@@ -36,84 +300,12 @@
       "date": "Fri, 25 Dec 2026 18:00:00 +0000"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "This Christmas, remember children in Ukraine and in detention centers",
-      "link": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
-      "date": "Fri, 25 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Firefighters continue to battle West Melton blaze",
-      "link": "https://www.rnz.co.nz/news/emergency/3361170/firefighters-continue-to-battle-west-melton-blaze",
-      "date": "Sat, 26 Dec 2026 06:59:16 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 17:57:12 +0000"
-    },
-    {
       "fuente": "Business Standard",
       "region": "India",
       "tipo": "noticia",
-      "title": "Gujarat offers up to ₹6,000 to households switching from LPG to PNG",
+      "title": "Guj rolls out policy to provide ₹6K to households switching from LPG to PNG",
       "link": "https://www.business-standard.com/economy/news/gujarat-offers-up-to-6-000-to-households-switching-from-lpg-to-png-126122500704_1.html",
-      "date": "Fri, 25 Dec 2026 23:22:06 +0530"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Air attack kills two at Yemen fuel port",
-      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 17:51:58 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Winter storms disrupt Christmas travel",
-      "link": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
-      "date": "Fri, 25 Dec 2026 17:40:34 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-      "link": "https://www.middleeasteye.net/news/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
-      "date": "Fri, 25 Dec 2026 17:39:13 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "ABC book lovers reveal what they're reading this summer",
-      "link": "https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860",
-      "date": "Fri, 25 Dec 2026 17:30:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G",
-      "link": "https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982",
-      "date": "Fri, 25 Dec 2026 17:30:00 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Una caja con tres balas y una amenaza de muerte: el nuevo capítulo de la convulsionada vida política de Ingrid Aguirre en Santa Marta",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/una-caja-con-tres-balas-y-una-amenaza-de-muerte-el-nuevo-capitulo-de-la-convulsionada-vida-politica-de-ingrid-aguirre-en-santa-marta-3611904",
-      "date": "2026-12-25T12:20:00-05:00"
+      "date": "Fri, 25 Dec 2026 23:22:32 +0530"
     },
     {
       "fuente": "The Bulwark",
@@ -124,204 +316,12 @@
       "date": "Fri, 25 Dec 2026 17:18:31 GMT"
     },
     {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Navidad tranquila en Cali: homicidios cayeron a la mitad y las riñas se desplomaron durante la celebración",
-      "link": "https://www.eltiempo.com/colombia/cali/navidad-tranquila-en-cali-homicidios-cayeron-a-la-mitad-y-las-rinas-se-desplomaron-durante-la-celebracion-3611903",
-      "date": "2026-12-25T12:17:06-05:00"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "2026 Recap: ‘Call of My Life’, ‘Monica 2’, ‘Agbara Nla’, others that shaped Nollywood’s biggest moments",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/934780-2026-recap-call-of-my-life-monica-2-agbara-nla-others-that-shaped-nollywoods-biggest-moments.html",
-      "date": "Fri, 25 Dec 2026 17:12:04 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Washington needs a simple rule: Pay for your policy priorities",
-      "link": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
-      "date": "Fri, 25 Dec 2026 17:00:00 +0000"
-    },
-    {
       "fuente": "Business Standard",
       "region": "India",
       "tipo": "noticia",
       "title": "Finance minister outlines five markers for India's 2047 development goal",
       "link": "https://www.business-standard.com/economy/news/finance-minister-outlines-five-markers-for-india-s-2047-development-goal-126122500827_1.html",
       "date": "Fri, 25 Dec 2026 22:27:10 +0530"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-      "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
-      "date": "Fri, 25 Dec 2026 16:56:47 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Kuwait says armed groups launched Thursday's drone attacks from Iraq",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says",
-      "date": "Fri, 25 Dec 2026 16:56:39 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Removing the native from the Nativity: How Jesus became a Palestinian political symbol - opinion",
-      "link": "https://www.jpost.com/opinion/article-919111",
-      "date": "Fri, 25 Dec 2026 16:55:12 GMT"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Police arrest suspect in Karachi's PECHS triple murder case",
-      "link": "https://www.dawn.com/news/2053736/police-arrest-suspect-in-karachis-pechs-triple-murder-case",
-      "date": "Fri, 25 Dec 2026 21:53:54 +0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Noche de Navidad en Medellín y el Valle de Aburrá: dos homicidios por intolerancia y más de 11.000 riñas atendidas",
-      "link": "https://www.eltiempo.com/colombia/medellin/noche-de-navidad-en-medellin-y-el-valle-de-aburra-dos-homicidios-por-intolerancia-y-mas-de-11-000-rinas-atendidas-3611899",
-      "date": "2026-12-25T11:50:36-05:00"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "From Ita-Osanyin to Okemosan: Abiodun reflects on God’s grace at Christmas",
-      "link": "https://www.premiumtimesng.com/news/934781-from-ita-osanyin-to-okemosan-abiodun-reflects-on-gods-grace-at-christmas.html",
-      "date": "Fri, 25 Dec 2026 16:49:57 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "‘Harry Potter’ Release Schedule—When Do New Episodes Drop On HBO Max?",
-      "link": "https://www.forbes.com/sites/monicamercuri/2026/12/25/harry-potter-release-schedule-when-do-new-episodes-drop-on-hbo-max/",
-      "date": "Fri, 25 Dec 2026 11:23:57 -0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 16:09:27 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Haftarat Parshat Vayechi: Two legacies, one people - opinion",
-      "link": "https://www.jpost.com/opinion/article-919245",
-      "date": "Fri, 25 Dec 2026 16:06:15 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "‘Que no haya elecciones en 2027’: alcalde de Cartagena Dumek Turbay propone ampliar periodos de alcaldes y gobernadores hasta 2030",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/que-no-haya-elecciones-en-2027-alcalde-de-cartagena-dumek-turbay-propone-ampliar-periodos-de-alcaldes-y-gobernadores-hasta-3611902",
-      "date": "2026-12-25T11:01:00-05:00"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "ANALYSIS: How Nigeria’s sports sector fared under Tinubu",
-      "link": "https://www.premiumtimesng.com/features-and-interviews/934742-analysis-how-nigerias-sports-sector-fared-under-tinubu.html",
-      "date": "Fri, 25 Dec 2026 16:00:04 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
-      "link": "https://www.dawn.com/news/2053734/ecp-hands-disputed-village-to-rawalpindi-tells-islamabad-to-correct-its-maps",
-      "date": "Fri, 25 Dec 2026 20:53:42 +0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "What Time Are The 2026 NFL Christmas Day Games? Here’s Where To Watch",
-      "link": "https://www.forbes.com/sites/monicamercuri/2026/12/25/nfl-christmas-day-football-is-back-with-three-big-matchups-on-netflix-and-fox/",
-      "date": "Fri, 25 Dec 2026 10:51:49 -0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Boxing Day weather: Sunshine or snuggling up?",
-      "link": "https://www.rnz.co.nz/news/weather/3361173/boxing-day-weather-sunshine-or-snuggling-up",
-      "date": "Sat, 26 Dec 2026 04:33:42 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'They're my babies': Selwyn locals stick by animals amid blaze",
-      "link": "https://www.rnz.co.nz/news/emergency/3361172/they-re-my-babies-selwyn-locals-stick-by-animals-amid-blaze",
-      "date": "Sat, 26 Dec 2026 04:33:42 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "‘Harry Potter’ TV Series Nabs Mostly Positive Reviews On Rotten Tomatoes",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/25/harry-potter-tv-series-season-1-nabs-positive-reviews-on-rotten-tomatoes/",
-      "date": "Fri, 25 Dec 2026 10:32:30 -0500"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Navalnaya Thanks Britain for Backing Navalny Allies in New Asylum Rules",
-      "link": "https://www.themoscowtimes.com/2026/12/25/navalnaya-thanks-britain-for-backing-navalny-allies-in-new-asylum-rules-a812619",
-      "date": "Fri, 25 Dec 2026 15:28:14 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "HAJJ 2027: Nigeria secures three-year transition to private Hajj operators",
-      "link": "https://www.premiumtimesng.com/news/top-news/934766-hajj-2027-nigeria-secures-three-year-transition-to-private-hajj-operators.html",
-      "date": "Fri, 25 Dec 2026 15:20:42 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "China vows to retaliate against US chip export controls",
-      "link": "https://www.dawn.com/news/2053733/china-vows-to-retaliate-against-us-chip-export-controls",
-      "date": "Fri, 25 Dec 2026 20:20:40 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 15:11:51 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Madonna Blocked From A New No. 1 By One Of Today’s Biggest Pop Stars",
-      "link": "https://www.forbes.com/sites/hughmcintyre/2026/12/25/madonna-blocked-from-a-new-no-1-by-one-of-todays-biggest-pop-stars/",
-      "date": "Fri, 25 Dec 2026 10:00:16 -0500"
     }
   ],
   "feeds_status": [
@@ -378,7 +378,7 @@
     {
       "fuente": "Premium Times",
       "error": null,
-      "n": 4
+      "n": 0
     },
     {
       "fuente": "Al Jazeera",
