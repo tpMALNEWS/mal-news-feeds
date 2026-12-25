@@ -1,143 +1,143 @@
 {
-  "generated": "2026-12-25T12:31:20.931Z",
+  "generated": "2026-12-25T15:31:48.601Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Iraqis return to deserted Saddam hometown after years away",
-      "link": "https://www.al-monitor.com/originals/2026/12/iraqis-return-deserted-saddam-hometown-after-years-away",
-      "date": "2026-12-25T07:30:29-0500"
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Navalnaya Thanks Britain for Backing Navalny Allies in New Asylum Rules",
+      "link": "https://www.themoscowtimes.com/2026/12/25/navalnaya-thanks-britain-for-backing-navalny-allies-in-new-asylum-rules-a812619",
+      "date": "Fri, 25 Dec 2026 15:28:14 GMT"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
-      "date": "Fri, 25 Dec 2026 12:30:08 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Palestinian 'shocked' by photo of Israeli officers smiling beside her unconscious body",
-      "link": "https://www.middleeasteye.net/news/palestinian-shocked-photo-israeli-officers-smiling-unconscious-body",
-      "date": "Fri, 25 Dec 2026 12:30:07 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran urges China to help shape ‘new regional order’ without US interference",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-china-help-shape-new-regional-order-without-us-interference",
-      "date": "Fri, 25 Dec 2026 12:19:45 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "How Aer Lingus And Others Are Wooing U.S. Travelers In 2027",
-      "link": "https://www.forbes.com/sites/marisagarcia/2026/12/25/how-aer-lingus-and-others-are-wooing-us-travelers-in-2027/",
-      "date": "Fri, 25 Dec 2026 07:17:08 -0500"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan Ranks Among World’s 50 Most Prosperous Countries in HelloSafe Index",
-      "link": "https://astanatimes.com/2026/12/kazakhstan-ranks-among-worlds-50-most-prosperous-countries-in-hellosafe-index/",
-      "date": "2026-12-25T12:17:01Z"
+      "title": "Nueve incendios en un día ponen en alerta los cerros de Medellín en plena Navidad",
+      "link": "https://www.eltiempo.com/colombia/medellin/nueve-incendios-en-un-dia-ponen-en-alerta-los-cerros-de-medellin-en-plena-navidad-3611883",
+      "date": "2026-12-25T10:22:58-05:00"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Christmas: Jonathan, Fayemi urge Nigerians to embrace love, unity",
-      "link": "https://www.premiumtimesng.com/news/top-news/934729-christmas-jonathan-fayemi-urge-nigerians-to-embrace-love-unity.html",
-      "date": "Fri, 25 Dec 2026 12:16:03 +0000"
+      "title": "HAJJ 2027: Nigeria secures three-year transition to private Hajj operators",
+      "link": "https://www.premiumtimesng.com/news/top-news/934766-hajj-2027-nigeria-secures-three-year-transition-to-private-hajj-operators.html",
+      "date": "Fri, 25 Dec 2026 15:20:42 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
-      "link": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals",
-      "date": "Fri, 25 Dec 2026 17:14:23 +0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Ahmed Musa joins new club in Nepal after exiting Kano Pillars",
-      "link": "https://www.premiumtimesng.com/sports/football/934730-ahmed-musa-joins-new-club-in-nepal-after-exiting-kano-pillars.html",
-      "date": "Fri, 25 Dec 2026 12:11:20 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
-      "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
-      "date": "Fri, 25 Dec 2026 12:10:54 +0000"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
-      "link": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
-      "date": "Fri, 25 Dec 2026 12:09:01 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 12:05:58 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 12:05:27 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Casino Online South Africa 2026: Top real money sites",
-      "link": "https://www.premiumtimesng.com/promoted/934719-casino-online-south-africa-2026-top-real-money-sites.html",
-      "date": "Fri, 25 Dec 2026 12:02:15 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
-      "date": "Fri, 25 Dec 2026 12:00:09 +0000"
+      "title": "China vows to retaliate against US chip export controls",
+      "link": "https://www.dawn.com/news/2053733/china-vows-to-retaliate-against-us-chip-export-controls",
+      "date": "Fri, 25 Dec 2026 20:20:40 +0500"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli protesters wave flag glorifying Jewish settler and mass murderer Baruch Goldstein",
-      "link": "https://www.middleeasteye.net/news/israeli-protesters-wave-flag-glorifying-jewish-settler-massacred-29-palestinians",
-      "date": "Fri, 25 Dec 2026 11:59:29 +0000"
+      "title": "Israeli forces wound five-year-old Palestinian child during raid near Jerusalem",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-wound-five-year-old-palestinian-child-during-raid-near",
+      "date": "Fri, 25 Dec 2026 15:19:22 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Europe’s far right says it is saving Christmas; but from whom?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 15:11:51 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger",
+      "link": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html",
+      "date": "Fri, 25 Dec 2026 15:11:31 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 15:10:00 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Ex-Super Eagles star Sone Aluko handed Ipswich Town interim coaching role",
+      "link": "https://www.premiumtimesng.com/sports/football/934763-ex-super-eagles-star-sone-aluko-handed-ipswich-town-interim-coaching-role.html",
+      "date": "Fri, 25 Dec 2026 15:03:28 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 15:02:20 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Madonna Blocked From A New No. 1 By One Of Today’s Biggest Pop Stars",
+      "link": "https://www.forbes.com/sites/hughmcintyre/2026/12/25/madonna-blocked-from-a-new-no-1-by-one-of-todays-biggest-pop-stars/",
+      "date": "Fri, 25 Dec 2026 10:00:16 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "King warns of 'great harm' of new technology",
+      "link": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+      "date": "Fri, 25 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Netanyahu's outrageous behavior continues to incite riots",
+      "link": "https://thehill.com/opinion/international/6297995-fake-blue-white-iran-strike-claims/",
+      "date": "Fri, 25 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "CEA pitches outcome-based scheme assessment, AI safeguards in governance",
+      "link": "https://www.business-standard.com/economy/news/cea-pitches-outcome-based-scheme-assessment-ai-safeguards-in-governance-126122500713_1.html",
+      "date": "Fri, 25 Dec 2026 20:28:44 +0530"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage",
+      "link": "https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html",
+      "date": "Fri, 25 Dec 2026 14:51:03 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+      "date": "Fri, 25 Dec 2026 14:46:57 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli bombardment in Gaza targeted area near church as Christian worshippers gathered",
-      "link": "https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve",
-      "date": "Fri, 25 Dec 2026 11:57:08 +0000"
+      "title": "Yemeni government forces say nearly 1,000 Houthis killed in latest operations",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-nearly-1000-houthis-killed-latest-operations",
+      "date": "Fri, 25 Dec 2026 14:44:14 +0000"
     },
     {
       "fuente": "Dawn",
@@ -145,183 +145,183 @@
       "tipo": "noticia",
       "title": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
       "link": "https://www.dawn.com/news/2053718/president-pm-praise-christian-communitys-contributions-to-pakistans-development-in-christmas-messages",
-      "date": "Fri, 25 Dec 2026 16:54:48 +0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-      "link": "https://www.al-monitor.com/originals/2026/12/pope-leo-issues-christmas-wake-call-over-ai-and-global-wars",
-      "date": "2026-12-25T06:46:28-0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Boy, 11, in intensive care with flu-linked brain infection despite vaccination",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379359/boy-11-intensive-care-flu-linked-brain-infection-despite-vaccination",
-      "date": "Fri, 25 Dec 2026 11:45:59 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Doctors seek intervention as Diphtheria kills 118 patients at Kano hospital",
-      "link": "https://www.premiumtimesng.com/health/health-news/934718-doctors-seek-intervention-as-diphtheria-kills-118-patients-at-kano-hospital.html",
-      "date": "Fri, 25 Dec 2026 11:45:58 +0000"
+      "date": "Fri, 25 Dec 2026 19:39:43 +0500"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 11:32:57 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "My Word: Lost for words in 2026 - opinion",
-      "link": "https://www.jpost.com/opinion/article-919285",
-      "date": "Fri, 25 Dec 2026 11:30:18 GMT"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Middle Israel: Oct. 7 inquiry must pursue the truth, not become a Netanyahu witch hunt - opinion",
-      "link": "https://www.jpost.com/opinion/article-919305",
-      "date": "Fri, 25 Dec 2026 11:29:37 GMT"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Putin Slams Regional Officials Over Heat, Water Outage in Freezing Arctic Town",
-      "link": "https://www.themoscowtimes.com/2026/12/25/putin-slams-regional-officials-over-heat-water-outage-in-freezing-arctic-town-a812616",
-      "date": "Fri, 25 Dec 2026 11:29:29 GMT"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
-      "link": "https://www.rnz.co.nz/news/emergency/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
-      "date": "Sat, 26 Dec 2026 00:28:36 +1300"
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 14:29:32 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
-      "link": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
-      "date": "Fri, 25 Dec 2026 16:28:21 +0500"
+      "title": "Bangladesh ex-PM Hasina to return home via land border on Monday: party",
+      "link": "https://www.dawn.com/news/2053731/bangladesh-ex-pm-hasina-to-return-home-via-land-border-on-monday-party",
+      "date": "Fri, 25 Dec 2026 19:15:34 +0500"
     },
     {
-      "fuente": "Al Jazeera",
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Virginia’s former governor struck deal to have Confederate statues displayed again: Report",
+      "link": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/",
+      "date": "Fri, 25 Dec 2026 14:14:25 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan Honors Fariza Ongarsynova, Poet of Truth and National Identity",
+      "link": "https://astanatimes.com/2026/12/kazakhstan-honors-fariza-ongarsynova-poet-of-truth-and-national-identity/",
+      "date": "2026-12-25T14:10:58Z"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
+      "link": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+      "date": "Fri, 25 Dec 2026 19:08:13 +0500"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Sins on the South China Sea",
+      "link": "https://www.spectator.com.au/2026/12/sins-on-the-south-china-sea/",
+      "date": "Fri, 25 Dec 2026 14:00:43 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Can China-Russia ties survive a shifting balance of power?",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
+      "date": "Fri, 25 Dec 2026 14:00:08 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Congress can shut down the persecutor lobby",
+      "link": "https://thehill.com/opinion/international/6287148-ban-foreign-persecutor-lobbyists/",
+      "date": "Fri, 25 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "2026 in review: Iran, Trump and the midterm elections",
+      "link": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6291410-2026-review-iran-trump-administration-2026-midterms-live-discussion/",
+      "date": "Fri, 25 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Marcos speaks hope, Duterte rejects reconciliation | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-25-2026/",
+      "date": "Fri, 25 Dec 2026 21:52:26 +0800"
+    },
+    {
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 11:17:31 +0000"
+      "title": "Israeli forces fire tear gas during Friday prayers in occupied West Bank",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-fire-tear-gas-during-friday-prayers-occupied-west-bank",
+      "date": "Fri, 25 Dec 2026 13:45:26 +0000"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "The Christmas Day Washington Recognized Central Asia",
-      "link": "https://timesca.com/the-christmas-day-washington-recognized-central-asia/",
-      "date": "Fri, 25 Dec 2026 11:15:53 +0000"
+      "title": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil",
+      "link": "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
+      "date": "Fri, 25 Dec 2026 13:26:45 +0000"
     },
     {
-      "fuente": "The Times of Central Asia",
+      "fuente": "Astana Times",
       "region": "Asia central",
       "tipo": "noticia",
-      "title": "The Two Bridges of Termez: How Soviet Troops Entered and Left Afghanistan via Uzbekistan",
-      "link": "https://timesca.com/the-two-bridges-of-termez-how-soviet-troops-entered-and-left-afghanistan-via-uzbekistan/",
-      "date": "Fri, 25 Dec 2026 11:03:48 +0000"
+      "title": "Ballet by Night, Crafts by Day: What to Do in Astana and Almaty",
+      "link": "https://astanatimes.com/2026/12/ballet-by-night-crafts-by-day-what-to-do-in-astana-and-almaty/",
+      "date": "2026-12-25T13:24:21Z"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Opinion: Five Doors, No Common Gate for Central Asian Trade With Europe",
-      "link": "https://timesca.com/five-doors-no-common-gate-for-central-asian-trade-with-europe/",
-      "date": "Fri, 25 Dec 2026 11:03:29 +0000"
+      "title": "Outback WA town evacuated as bushfire rips through farmland",
+      "link": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
+      "date": "Fri, 25 Dec 2026 13:12:21 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+      "link": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+      "date": "Fri, 25 Dec 2026 13:06:13 +0000"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Why Airlines Are Making More Room For Premium Economy In 2027",
-      "link": "https://www.forbes.com/sites/marisagarcia/2026/12/25/why-airlines-are-making-more-room-for-premium-economy-in-2027/",
-      "date": "Fri, 25 Dec 2026 06:00:21 -0500"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "God with Us",
-      "link": "https://www.nationalreview.com/article/god-with-us",
-      "date": "Fri, 25 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "The Light Still Shines, No Matter How Dark the World Becomes",
-      "link": "https://www.nationalreview.com/article/the-light-still-shines-no-matter-how-dark-the-world-becomes",
-      "date": "Fri, 25 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "<i>Possible Love </i>Solves the<i> Parasite </i>Puzzle",
-      "link": "https://www.nationalreview.com/article/possible-love-solves-the-parasite-puzzle",
-      "date": "Fri, 25 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Ranking the Top 8 potential Democratic candidates for president",
-      "link": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
-      "date": "Fri, 25 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
-      "link": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
-      "date": "Fri, 25 Dec 2026 11:00:00 +0000"
+      "title": "What’s Santa Giving Wall Street? His Rally Could Determine How History Sees 2026 Stock Market",
+      "link": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/25/whats-santa-giving-wall-street-his-rally-could-determine-how-history-sees-2026-stock-market/",
+      "date": "Fri, 25 Dec 2026 08:00:00 -0500"
     },
     {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
-      "title": "Blue Jays’ 1-Game Veteran Dies At 54 After ‘Worst Year Of His Life,’ Wife Announces",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/25/blue-jays-1-game-veteran-dies-at-54-after-worst-year-of-his-life-wife-announces/",
-      "date": "Fri, 25 Dec 2026 06:00:00 -0500"
+      "title": "He Defied The Taliban. Now He’s Fighting For Afghan Girls’ Education",
+      "link": "https://www.forbes.com/sites/lisachambers/2026/12/25/he-defied-the-taliban-now-hes-fighting-for-afghan-girls-education/",
+      "date": "Fri, 25 Dec 2026 08:00:00 -0500"
     },
     {
-      "fuente": "AllAfrica",
-      "region": "África",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "South Africa: Police Follow Leads After Shauwn Mkhize's Influencer Stepdaughter Is Murdered in Joburg",
-      "link": "https://allafrica.com/stories/202612250024.html",
-      "date": "Fri, 25 Dec 2026 10:53:16 GMT"
+      "title": "Michael Jackson’s Biggest Album Reaches A Milestone He’s Only Managed Once Before",
+      "link": "https://www.forbes.com/sites/hughmcintyre/2026/12/25/michael-jacksons-biggest-album-reaches-a-milestone-hes-only-managed-once-before/",
+      "date": "Fri, 25 Dec 2026 08:00:00 -0500"
     },
     {
-      "fuente": "The Times of Central Asia",
-      "region": "Asia central",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Pannier and Hillard’s Spotlight on Central Asia: New Episode Coming Monday",
-      "link": "https://timesca.com/tune-in-pannier-and-hillards-spotlight-on-central-asia-comes-to-the-times-of-central-asia/",
-      "date": "Fri, 25 Dec 2026 10:38:35 +0000"
+      "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
+      "date": "Fri, 25 Dec 2026 12:52:44 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Higher nominal GDP growth may give Centre, states fiscal room: RBI paper",
+      "link": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html",
+      "date": "Fri, 25 Dec 2026 18:21:58 +0530"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+      "link": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+      "date": "Fri, 25 Dec 2026 12:46:46 GMT"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iraqis return to deserted Saddam hometown after years away",
+      "link": "https://www.al-monitor.com/originals/2026/12/iraqis-return-deserted-saddam-hometown-after-years-away",
+      "date": "2026-12-25T07:30:29-0500"
     }
   ],
   "feeds_status": [
