@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-26T09:26:36.416Z",
+  "generated": "2026-12-26T12:29:41.242Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "The Right and Left can agree: Israel must maintain its Somaliland ties under Eisenkot - opinion",
+      "link": "https://www.jpost.com/opinion/article-919229",
+      "date": "Sat, 26 Dec 2026 12:24:22 GMT"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israel’s government has changed - will Europe’s attitude change, too? - opinion",
+      "link": "https://www.jpost.com/opinion/article-919133",
+      "date": "Sat, 26 Dec 2026 12:24:15 GMT"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "FOOTBALL: THE GREAT DANE OF PAKISTAN",
+      "link": "https://www.dawn.com/news/2052143/football-the-great-dane-of-pakistan",
+      "date": "Sat, 26 Dec 2026 17:22:18 +0500"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Trump embraces Eisenkot while Netanyahu struggles to accept political defeat - opinion",
+      "link": "https://www.jpost.com/opinion/article-919398",
+      "date": "Sat, 26 Dec 2026 12:18:39 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli settler violence turns school into a daily ordeal for Palestinian children",
+      "link": "https://www.middleeasteye.net/news/israeli-settler-violence-turns-school-daily-ordeal-palestinian-children",
+      "date": "Sat, 26 Dec 2026 12:18:17 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Temblor en Colombia hoy 26 de diciembre 2026: conozca epicentro, magnitud y más detalles",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-en-colombia-hoy-26-de-diciembre-2026-conozca-epicentro-magnitud-y-mas-detalles-3611968",
+      "date": "2026-12-26T07:11:30-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+      "link": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+      "date": "Sat, 26 Dec 2026 12:09:19 +0000"
+    },
+    {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "DOTr investigates holiday fare surges on ride-hailing apps",
-      "link": "https://www.rappler.com/philippines/dotr-investigates-fare-surges-ride-hailing-apps-december-2026/",
-      "date": "Sat, 26 Dec 2026 17:25:02 +0800"
+      "title": "Sarah Geronimo, Matteo Guidicelli celebrate first Christmas as parents",
+      "link": "https://www.rappler.com/people/sarah-geronimo-matteo-guidicelli-celebrate-first-christmas-parents/",
+      "date": "Sat, 26 Dec 2026 20:06:06 +0800"
     },
     {
-      "fuente": "Astana Times",
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "FM Sitharaman calls for outcome-based assessment of public expenditure",
+      "link": "https://www.business-standard.com/economy/news/fm-sitharaman-calls-for-outcome-based-assessment-of-public-expenditure-126122600546_1.html",
+      "date": "Sat, 26 Dec 2026 17:33:16 +0530"
+    },
+    {
+      "fuente": "Latinoamérica21",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "Ecuador y sus elecciones permanentes",
+      "link": "https://latinoamerica21.com/es/ecuador-y-sus-elecciones-permanentes/",
+      "date": "Sat, 26 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Saudi-led coalition destroys missile headed towards Riyadh",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh",
+      "date": "Sat, 26 Dec 2026 11:56:05 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 11:50:13 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+      "link": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
+      "date": "2026-12-26T06:46:26-0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "PSL's overseas splurge driven by market reality, says Multan Sultans owner",
+      "link": "https://www.dawn.com/news/2053922/psls-overseas-splurge-driven-by-market-reality-says-multan-sultans-owner",
+      "date": "Sat, 26 Dec 2026 16:45:45 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Tinubu condoles with Cross River over deadly Christmas stampede",
+      "link": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
+      "date": "Sat, 26 Dec 2026 11:43:58 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Pastor Bolaji Idowu: Police confirm Callistus Obinna’s arrest",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/934933-pastor-bolaji-idowu-police-confirm-callistus-obinnas-arrest.html",
+      "date": "Sat, 26 Dec 2026 11:42:35 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Heavy snowfall brings GB to a standstill, leaving roads blocked and locals stranded",
+      "link": "https://www.dawn.com/news/2053917/heavy-snowfall-brings-gb-to-a-standstill-leaving-roads-blocked-and-locals-stranded",
+      "date": "Sat, 26 Dec 2026 16:38:41 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+      "link": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes",
+      "date": "Sat, 26 Dec 2026 16:37:14 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 11:35:49 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "India’s women Gen Z protesters fighting for change",
+      "link": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "America’s Top Architects: A Colorado Snowboarding Retreat With An Industrial Edge",
+      "link": "https://www.forbes.com/sites/fredalbert/2026/12/26/americas-top-architects-a-colorado-snowboarding-retreat-with-an-industrial-edge/",
+      "date": "Sat, 26 Dec 2026 06:30:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Best Of Forbes Illustrations For 2026",
+      "link": "https://www.forbes.com/sites/forbesstaff/2026/12/26/best-of-forbes-illustrations-for-2026/",
+      "date": "Sat, 26 Dec 2026 06:30:00 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Sixers fielder left bloodied in 'nasty' BBL match collision",
+      "link": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
+      "date": "Sat, 26 Dec 2026 11:22:44 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Police arrest ADC senatorial candidate, three others over killing at APC office in Kebbi",
+      "link": "https://www.premiumtimesng.com/news/headlines/934932-police-arrest-adc-senatorial-candidate-three-others-over-killing-at-apc-office-in-kebbi.html",
+      "date": "Sat, 26 Dec 2026 11:20:13 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Air strikes hit Yemeni capital of Sanaa",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa",
+      "date": "Sat, 26 Dec 2026 11:10:37 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "How The Boeing 737 MAX 10 Will Change Flying In 2027",
+      "link": "https://www.forbes.com/sites/marisagarcia/2026/12/26/how-the-boeing-737-max-10-will-change-flying-in-2027/",
+      "date": "Sat, 26 Dec 2026 06:00:17 -0500"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump Accounts Spur a New Form of Philanthropy",
+      "link": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "A Federal Judge’s Failure to Impose Life Sentence on Luigi Mangione",
+      "link": "https://www.nationalreview.com/article/a-federal-judge-s-failure-to-impose-life-sentence-on-luigi-mangione",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Tolkien and Lewis Were Rebels with a Cause",
+      "link": "https://www.nationalreview.com/article/tolkien-and-lewis-were-rebels-with-a-cause",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Christmas Has Come and Gone — Let’s Bite Some Bullets",
+      "link": "https://www.nationalreview.com/article/christmas-has-come-and-gone-let-s-bite-some-bullets",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "5 Republicans most likely to succeed Trump as president",
+      "link": "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump and Federal Reserve set for confrontation in 2027",
+      "link": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
       "region": "Asia central",
       "tipo": "noticia",
-      "title": "Kazakhstan, US Mark 35 Years of Diplomatic Ties as Partnership Expands",
-      "link": "https://astanatimes.com/2026/12/kazakhstan-us-mark-35-years-of-diplomatic-ties-as-partnership-expands/",
-      "date": "2026-12-26T09:24:04Z"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Yuletide: Nigerian passengers lament rising domestic airfares",
-      "link": "https://www.premiumtimesng.com/news/top-news/934908-yuletide-nigerian-passengers-lament-rising-domestic-airfares.html",
-      "date": "Sat, 26 Dec 2026 09:19:30 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 09:08:28 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Gov Bago urges harmony, vigilance during festivities",
-      "link": "https://www.premiumtimesng.com/news/more-news/934894-gov-bago-urges-harmony-vigilance-during-festivities.html",
-      "date": "Sat, 26 Dec 2026 09:07:25 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others",
-      "link": "https://www.premiumtimesng.com/news/top-news/934895-kukah-honours-imam-for-sheltering-262-christians-remembers-abducted-leah-martyred-deborah-others.html",
-      "date": "Sat, 26 Dec 2026 09:03:02 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
-      "link": "https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say",
-      "date": "Sat, 26 Dec 2026 09:02:24 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border",
-      "link": "https://www.dawn.com/news/2053910/murder-case-registered-after-tiktoker-found-shot-dead-at-home-near-charsadda-mardan-border",
-      "date": "Sat, 26 Dec 2026 13:52:56 +0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Zamfara: Police rescue 21 abducted children",
-      "link": "https://www.premiumtimesng.com/news/top-news/934898-zamfara-police-rescue-21-abducted-children.html",
-      "date": "Sat, 26 Dec 2026 08:52:36 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 08:46:41 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-      "link": "https://www.dawn.com/news/2053913/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
-      "date": "Sat, 26 Dec 2026 13:40:47 +0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Telstra services being restored after mobile user issue",
-      "link": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
-      "date": "Sat, 26 Dec 2026 08:37:57 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "West Melton fire will take 'possibly weeks' to control - Christopher Luxon",
-      "link": "https://www.rnz.co.nz/news/emergency/3361170/west-melton-fire-will-take-possibly-weeks-to-control-christopher-luxon",
-      "date": "Sat, 26 Dec 2026 21:30:26 +1300"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Search and rescue operation underway as car goes off Darwin wharf",
-      "link": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216",
-      "date": "Sat, 26 Dec 2026 08:21:33 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Morning recap",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183",
-      "date": "Sat, 26 Dec 2026 08:06:35 +0000"
+      "title": "My Father Signed the Soviet Union’s Death Certificate",
+      "link": "https://timesca.com/my-father-signed-the-soviet-unions-death-certificate/",
+      "date": "Sat, 26 Dec 2026 10:59:59 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Hong Kong issues frost warning on higher ground, inland New Territories on Sunday",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
-      "date": "Sat, 26 Dec 2026 08:04:13 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
-      "link": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
-      "date": "Sat, 26 Dec 2026 08:00:07 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Force-pitality: mainland Chinese tourist loses valuables, spends night at police station",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3379395/force-pitality-mainland-chinese-tourist-loses-valuables-spends-night-police-station",
-      "date": "Sat, 26 Dec 2026 07:58:53 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 07:55:15 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
-      "link": "https://www.al-monitor.com/originals/2026/12/indonesia-denies-planning-buy-s-400-air-defence-turkey",
-      "date": "2026-12-26T02:46:27-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
-      "link": "https://www.al-monitor.com/originals/2026/12/desert-skies-gulf-buyers-libyas-falcons-offer-lifeline-hard-workers",
-      "date": "2026-12-26T02:46:27-0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli artillery attack kills two Palestinians in northern Gaza",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza",
-      "date": "Sat, 26 Dec 2026 07:46:23 +0000"
+      "title": "Tesla car hit by Rolls-Royce outside Tsim Sha Tsui shopping centre, police say",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379405/tesla-car-hit-rolls-royce-outside-tsim-sha-tsui-shopping-centre-police-say",
+      "date": "Sat, 26 Dec 2026 10:57:46 +0000"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Pope Leo urges world to 'wake up' in Christmas message",
-      "link": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
-      "date": "Sat, 26 Dec 2026 07:43:34 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey",
-      "date": "Sat, 26 Dec 2026 07:41:09 +0000"
+      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+      "link": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+      "date": "Sat, 26 Dec 2026 10:56:53 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "How a ground robot helps Ukraine evacuate civilians from frontline village",
-      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village",
-      "date": "Sat, 26 Dec 2026 07:40:08 +0000"
+      "title": "Cousin of slain chef Jacky Liang to break news to victim’s mother in China",
+      "link": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
+      "date": "Sat, 26 Dec 2026 10:50:28 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong’s Muslims call for more mosques as small but significant population grows",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379403/hong-kongs-muslims-call-more-mosques-small-significant-population-grows",
+      "date": "Sat, 26 Dec 2026 10:41:53 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 07:30:35 +0000"
+      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+      "link": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 10:31:39 +0000"
     },
     {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Boxing Day penalty rates mean nothing if shops are closed",
-      "link": "https://www.spectator.com.au/2026/12/boxing-day-penalty-rates-mean-nothing-if-shops-are-closed/",
-      "date": "Sat, 26 Dec 2026 07:15:40 +0000"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "La esperanza: el horizonte de lo posible",
-      "link": "https://confidencial.digital/opinion/la-esperanza-el-horizonte-de-lo-posible/",
-      "date": "Sat, 26 Dec 2026 07:15:00 +0000"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "Las cartas de Trump sobre Cuba",
-      "link": "https://confidencial.digital/opinion/las-cartas-de-trump-sobre-cuba/",
-      "date": "Sat, 26 Dec 2026 07:10:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Boxing Day rain saves Australia from another probing batting exam",
-      "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
-      "date": "Sat, 26 Dec 2026 07:06:29 +0000"
+      "title": "‘Focker In-Law’ Sputters At Box Office And Shifts To Digital This Week",
+      "link": "https://www.forbes.com/sites/timlammers/2026/12/26/focker-in-law-sputters-at-box-office-and-shifts-to-digital-this-week/",
+      "date": "Sat, 26 Dec 2026 05:30:45 -0500"
     },
     {
-      "fuente": "Confidencial",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "Ser indígena LGBTIQA+ en Nicaragua",
-      "link": "https://confidencial.digital/opinion/ser-indigena-lgbtiqa-en-nicaragua/",
-      "date": "Sat, 26 Dec 2026 07:05:00 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Police shoot fugitive dead in exchange of fire near Warkworth",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3364239/police-shoot-fugitive-dead-in-exchange-of-fire-near-warkworth",
-      "date": "Sat, 26 Dec 2026 19:44:56 +1300"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Illegal coal mine blast kills eight in India: reports",
-      "link": "https://www.dawn.com/news/2053905/illegal-coal-mine-blast-kills-eight-in-india-reports",
-      "date": "Sat, 26 Dec 2026 11:27:01 +0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "What it means to be a kaitiaki: The people embodying the world's most beautiful word",
-      "link": "https://www.rnz.co.nz/news/te-manu-korihi/3354255/what-it-means-to-be-a-kaitiaki-the-people-embodying-the-world-s-most-beautiful-word",
-      "date": "Sat, 26 Dec 2026 19:06:44 +1300"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Priest’s sexist remarks during Simbang Gabi spark outcry, prompt suspension",
-      "link": "https://www.rappler.com/philippines/filipino-priest-sexist-remarks-simbang-gabi-draw-scrutiny/",
-      "date": "Sat, 26 Dec 2026 13:51:15 +0800"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "US warship spotted off Cuba as fears of military strike mount",
-      "link": "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
-      "date": "Sat, 26 Dec 2026 10:44:42 +0500"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Sara Duterte must be the one to practice delicadeza — Castro",
-      "link": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
-      "date": "Sat, 26 Dec 2026 13:37:53 +0800"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "El trabajo de cuidar y emprender: las historias de Rosa y Margín",
-      "link": "https://www.eltiempo.com/colombia/el-trabajo-de-cuidar-y-emprender-las-historias-de-rosa-y-margin-3611956",
-      "date": "2026-12-26T00:24:04-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Supermarket website outages leave shoppers with disabilities struggling to access groceries",
-      "link": "https://www.rnz.co.nz/news/science-and-technology/3364960/supermarket-website-outages-leave-shoppers-with-disabilities-struggling-to-access-groceries",
-      "date": "Sat, 26 Dec 2026 18:17:55 +1300"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Temblor en Colombia hoy, 25 de diciembre: estos fueron los sismos registrados durante Navidad y sus magnitudes",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-en-colombia-hoy-25-de-diciembre-estos-fueron-los-sismos-registrados-durante-navidad-y-sus-magnitudes-3611960",
-      "date": "2026-12-25T23:22:32-05:00"
+      "title": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
+      "link": "https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
+      "date": "Sat, 26 Dec 2026 10:28:37 +0000"
     }
   ],
   "feeds_status": [
