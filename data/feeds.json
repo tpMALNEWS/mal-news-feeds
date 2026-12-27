@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T03:38:35.784Z",
+  "generated": "2026-12-27T06:33:19.861Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
@@ -7,89 +7,281 @@
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Tehran Quad & Afghanistan",
-      "link": "https://www.dawn.com/news/2054079/tehran-quad-amp-afghanistan",
-      "date": "Sun, 27 Dec 2026 08:34:45 +0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "date": "Sun, 27 Dec 2026 16:26:02 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Hackers 'retrieve information' in attack on police system",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system",
-      "date": "Sun, 27 Dec 2026 16:23:48 +1300"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Preaching unity",
-      "link": "https://www.dawn.com/news/2054074/preaching-unity",
-      "date": "Sun, 27 Dec 2026 08:23:28 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 03:21:40 +0000"
+      "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
+      "link": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor",
+      "date": "Sun, 27 Dec 2026 11:20:49 +0500"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
-      "link": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
-      "date": "Sun, 27 Dec 2026 03:20:06 +0000"
+      "title": "China recovers final volume of 2,300-year-old classical text from the US",
+      "link": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
+      "date": "Sun, 27 Dec 2026 06:20:40 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Farmers threaten nationwide protests, hunger strikes",
-      "link": "https://www.dawn.com/news/2054048/farmers-threaten-nationwide-protests-hunger-strikes",
-      "date": "Sun, 27 Dec 2026 08:18:09 +0500"
+      "title": "Don’t rely too much on AI, says entrepreneur who rebuilt late activist Webb’s database",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379429/dont-rely-too-much-ai-says-entrepreneur-who-rebuilt-late-activist-webbs-database",
+      "date": "Sun, 27 Dec 2026 06:18:23 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Shah Mahmood Qureshi's May 9 bail verdict reserved for Jan 8",
-      "link": "https://www.dawn.com/news/2054049/shah-mahmood-qureshis-may-9-bail-verdict-reserved-for-jan-8",
-      "date": "Sun, 27 Dec 2026 08:15:43 +0500"
+      "title": "338 Million YouTube Views In, Is Bill Maher’s Club Random The Future Of “Late Night”?",
+      "link": "https://www.forbes.com/sites/dougmelville/2026/12/27/338-million-youtube-views-in-is-bill-mahers-club-random-the-future-of-late-night/",
+      "date": "Sun, 27 Dec 2026 01:16:35 -0500"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 03:11:59 +0000"
+      "title": "Perth AI freeway cameras fine 2600 drivers in two weeks",
+      "link": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074",
+      "date": "Sun, 27 Dec 2026 06:13:45 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli military claims 'militant' killed in strike in southern Syria",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria",
-      "date": "Sun, 27 Dec 2026 03:00:19 +0000"
+      "title": "'Assassination's won't break will of Palestinians': Hamas condemns top fighter's killing",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/assassinations-wont-break-will-palestinians-hamas-condemns-top-fighters",
+      "date": "Sun, 27 Dec 2026 06:08:01 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 06:03:04 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
-      "date": "Sun, 27 Dec 2026 03:00:10 +0000"
+      "title": "Hangzhou Wahaha heiress Kelly Zong Fuli resurfaces after inheritance feud",
+      "link": "https://www.scmp.com/business/money/wealth/article/3379402/hangzhou-wahaha-heiress-kelly-zong-fuli-resurfaces-after-inheritance-feud",
+      "date": "Sun, 27 Dec 2026 06:00:13 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "From crisis management to energy security: India's oil sector outlook 2027",
+      "link": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html",
+      "date": "Sun, 27 Dec 2026 11:25:32 +0530"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away",
+      "date": "Sun, 27 Dec 2026 18:50:39 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Two charged after Warkworth police shooting",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3372834/two-charged-after-warkworth-police-shooting",
+      "date": "Sun, 27 Dec 2026 18:46:39 +1300"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Indian border traders fear disruption from Hasina's promised return",
+      "link": "https://www.dawn.com/news/2054128/indian-border-traders-fear-disruption-from-hasinas-promised-return",
+      "date": "Sun, 27 Dec 2026 10:30:50 +0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Man dead in incident at Rotorua's Okere Falls",
+      "link": "https://www.rnz.co.nz/news/regions_bay-of-plenty/3372721/man-dead-in-incident-at-rotorua-s-okere-falls",
+      "date": "Sun, 27 Dec 2026 18:24:40 +1300"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Senate urged to pass measure abolishing travel tax",
+      "link": "https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/",
+      "date": "Sun, 27 Dec 2026 13:20:23 +0800"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hezbollah to suspend airport blockade for chief of staff's funeral",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral",
+      "date": "Sun, 27 Dec 2026 05:18:53 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Israeli military kills Hezbollah commander, group says",
+      "link": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says",
+      "date": "Sun, 27 Dec 2026 10:14:54 +0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained",
+      "link": "https://www.rnz.co.nz/news/emergency/3370145/live-hundreds-displaced-16-homes-destroyed-as-west-melton-fire-not-fully-contained",
+      "date": "Sun, 27 Dec 2026 18:07:35 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 05:06:12 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Broken record: The first India-Pakistan war, Gilgit wins freedom, and forced conversions",
+      "link": "https://www.dawn.com/news/2053902/broken-record-the-first-india-pakistan-war-gilgit-wins-freedom-and-forced-conversions",
+      "date": "Sun, 27 Dec 2026 10:00:01 +0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli strike on Gaza kills child, wounds several others",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others",
+      "date": "Sun, 27 Dec 2026 04:54:53 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Secuestro de adolescente de 17 años en Ocaña: dos hombres se lo llevaron en una camioneta blanca",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/secuestro-de-adolescente-de-17-anos-en-ocana-dos-hombres-se-lo-llevaron-en-una-camioneta-blanca-3612083",
+      "date": "2026-12-26T23:54:32-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Así enfrentan las principales ciudades de Colombia la ola de calor",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/asi-enfrentan-las-principales-ciudades-de-colombia-la-ola-de-calor-3612020",
+      "date": "2026-12-26T23:51:00-05:00"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
+      "link": "https://www.rappler.com/philippines/analysts-warn-sara-ouster-does-not-extinguish-duterte-base-map-scenarios-2028/",
+      "date": "Sun, 27 Dec 2026 12:47:32 +0800"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israeli military kills Hezbollah commander, group says",
+      "link": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-hezbollah-commander-group-says",
+      "date": "2026-12-26T23:46:28-0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike",
+      "date": "Sun, 27 Dec 2026 04:31:53 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong must adopt ‘bottom-line thinking’ to weather global risks: Paul Chan",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379436/hong-kong-must-adopt-bottom-line-thinking-weather-global-risks-paul-chan",
+      "date": "Sun, 27 Dec 2026 04:31:45 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Atacar la minería ilegal y cerrar Caregato: inicia el plan integral para salvar la Mojana del Gobierno de Abelardo De La Espriella",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/atacar-la-mineria-ilegal-y-cerrar-caregato-inicia-el-plan-integral-para-salvar-la-mojana-del-gobierno-de-abelardo-de-la-espriella-3611590",
+      "date": "2026-12-26T23:30:00-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "‘Unidos logramos soluciones de fondo’: el llamado del empresariado tras el devastador terremoto del 10 de agosto en el Valle del Cauca",
+      "link": "https://www.eltiempo.com/colombia/cali/unidos-logramos-soluciones-de-fondo-el-llamado-del-empresariado-tras-el-devastador-terremoto-del-10-de-agosto-en-el-valle-del-cauca-3612048",
+      "date": "2026-12-26T23:30:00-05:00"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "2026: The year that was, in photos",
+      "link": "https://www.rappler.com/world/2026-biggest-news-in-photos/",
+      "date": "Sun, 27 Dec 2026 12:23:41 +0800"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 04:11:01 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Southern Lebanon needs a security strategy, not another ineffective UN mission - editorial",
+      "link": "https://www.jpost.com/opinion/article-919413",
+      "date": "Sun, 27 Dec 2026 03:56:12 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 03:55:34 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Newcombe says de Minaur can crack world's top four",
+      "link": "https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112",
+      "date": "Sun, 27 Dec 2026 03:50:03 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Grave fears' for kayaker who went missing on Boxing Day",
+      "link": "https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946",
+      "date": "Sun, 27 Dec 2026 03:37:02 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "US raises pressure on Cuba amid signs of possible military action",
+      "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+      "date": "Sun, 27 Dec 2026 03:34:16 +0000"
     },
     {
       "fuente": "Rappler",
@@ -100,46 +292,6 @@
       "date": "Sun, 27 Dec 2026 11:00:00 +0800"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Until when do we pay the price of resilience?",
-      "link": "https://www.rappler.com/people/neighbors/stop-exploiting-filipinos-resilience-deliver-better-services/",
-      "date": "Sun, 27 Dec 2026 11:00:00 +0800"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Crash partly blocks SH1 at Karapiro",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3372484/crash-partly-blocks-sh1-at-karapiro",
-      "date": "Sun, 27 Dec 2026 15:56:31 +1300"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-197-air-raids-sanaa-11",
-      "date": "Sun, 27 Dec 2026 02:51:15 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
-      "date": "Sun, 27 Dec 2026 02:43:20 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli police say 29 people arrested in anti-government protests, 31 officers injured",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31",
-      "date": "Sun, 27 Dec 2026 02:36:47 +0000"
-    },
-    {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
@@ -148,84 +300,12 @@
       "date": "Sun, 27 Dec 2026 02:36:05 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Woman dead and man fighting for life following house fire south of Brisbane",
-      "link": "https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054",
-      "date": "Sun, 27 Dec 2026 02:31:34 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 02:30:37 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Hong Kong records coldest morning of winter so far",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
-      "date": "Sun, 27 Dec 2026 02:29:42 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
-      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3379426/china-delivery-rider-adopts-lost-dog-makes-it-viral-owner-demands-pet-back-share-profits",
-      "date": "Sun, 27 Dec 2026 02:26:44 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
-      "link": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
-      "date": "Sun, 27 Dec 2026 02:16:06 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained",
-      "link": "https://www.rnz.co.nz/news/emergency/3370145/live-hundreds-displaced-16-homes-destroyed-as-west-melton-fire-not-fully-contained",
-      "date": "Sun, 27 Dec 2026 14:55:18 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 01:53:44 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Electrolux says 18,000 customers' credit card details may be stolen",
-      "link": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
-      "date": "Sun, 27 Dec 2026 01:41:29 +0000"
-    },
-    {
       "fuente": "Forbes Business",
       "region": "Global",
       "tipo": "noticia",
       "title": "Cédric Doumbé Saw One Thing Inside The Ring After Knocking Out Jake Paul That Proved How Little Respect He Got",
       "link": "https://www.forbes.com/sites/brianmazique/2026/12/26/cdric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got/",
       "date": "Sat, 26 Dec 2026 20:39:29 -0500"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "My uncle is a farmer, and he buys rice to feed his family",
-      "link": "https://www.rappler.com/people/neighbors/nueva-ecija-farmers-debts-lack-government-support/",
-      "date": "Sun, 27 Dec 2026 09:15:00 +0800"
     },
     {
       "fuente": "Forbes Business",
@@ -242,86 +322,6 @@
       "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
       "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
       "date": "Sun, 27 Dec 2026 00:23:35 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "EPL: Ajayi enjoys Liverpool draw; Iwobi, Bassey suffer Boxing Day defeat",
-      "link": "https://www.premiumtimesng.com/news/more-news/935032-epl-ajayi-enjoys-liverpool-draw-iwobi-bassey-suffer-boxing-day-defeat.html",
-      "date": "Sun, 27 Dec 2026 00:15:24 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Ratboys, Friko, Florry (And Santa) Wrap Up 2026 On Stage In Chicago",
-      "link": "https://www.forbes.com/sites/jimryan1/2026/12/26/ratboys-friko-florry-and-santa-wrap-up-2026-on-stage-in-chicago/",
-      "date": "Sat, 26 Dec 2026 19:12:55 -0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "VP Shettima revisits Plateau attack victims, says FG to begin reconstruction",
-      "link": "https://www.premiumtimesng.com/news/top-news/935031-vp-shettima-revisits-plateau-attack-victims-says-fg-to-begin-reconstruction.html",
-      "date": "Sun, 27 Dec 2026 00:10:03 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Vale, Alvin Plantinga",
-      "link": "https://www.spectator.com.au/2026/12/vale-alvin-plantinga/",
-      "date": "Sat, 26 Dec 2026 23:57:54 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "NFL Week 16 Sunday Night Football Best Player Props—Cowboys Vs. Jaguars",
-      "link": "https://www.forbes.com/sites/joshshepardson/2026/12/26/nfl-week-16-sunday-night-football-best-player-props-cowboys-vs-jaguars/",
-      "date": "Sat, 26 Dec 2026 18:54:15 -0500"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "A Menswear Expert Roasts Washington’s Worst-Dressed Politicians (w/ Dan Hakimi)",
-      "link": "https://www.thebulwark.com/p/joe-on-hill-fashion-substack",
-      "date": "Sat, 26 Dec 2026 23:36:44 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Atacaron con una granada estación de Policía de Saravena, Arauca; el artefacto fue lanzado desde un dron y no explotó",
-      "link": "https://www.eltiempo.com/colombia/atacaron-con-una-granada-estacion-de-policia-de-saravena-arauca-el-artefacto-fue-lanzado-desde-un-dron-y-no-exploto-3612049",
-      "date": "2026-12-26T18:25:40-05:00"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Texas state Rep. wins reelection by 5 votes after recount",
-      "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
-      "date": "Sat, 26 Dec 2026 23:14:56 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Cornyn launches a Substack as he prepares to exit Senate",
-      "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
-      "date": "Sat, 26 Dec 2026 22:00:15 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-      "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-      "date": "Sat, 26 Dec 2026 22:00:00 +0000"
     }
   ],
   "feeds_status": [
@@ -378,7 +378,7 @@
     {
       "fuente": "Premium Times",
       "error": null,
-      "n": 4
+      "n": 0
     },
     {
       "fuente": "Al Jazeera",
