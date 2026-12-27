@@ -1,8 +1,240 @@
 {
-  "generated": "2026-12-27T00:30:26.210Z",
+  "generated": "2026-12-27T03:38:35.784Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Tehran Quad & Afghanistan",
+      "link": "https://www.dawn.com/news/2054079/tehran-quad-amp-afghanistan",
+      "date": "Sun, 27 Dec 2026 08:34:45 +0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+      "date": "Sun, 27 Dec 2026 16:26:02 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Hackers 'retrieve information' in attack on police system",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system",
+      "date": "Sun, 27 Dec 2026 16:23:48 +1300"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Preaching unity",
+      "link": "https://www.dawn.com/news/2054074/preaching-unity",
+      "date": "Sun, 27 Dec 2026 08:23:28 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 03:21:40 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+      "link": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
+      "date": "Sun, 27 Dec 2026 03:20:06 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Farmers threaten nationwide protests, hunger strikes",
+      "link": "https://www.dawn.com/news/2054048/farmers-threaten-nationwide-protests-hunger-strikes",
+      "date": "Sun, 27 Dec 2026 08:18:09 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Shah Mahmood Qureshi's May 9 bail verdict reserved for Jan 8",
+      "link": "https://www.dawn.com/news/2054049/shah-mahmood-qureshis-may-9-bail-verdict-reserved-for-jan-8",
+      "date": "Sun, 27 Dec 2026 08:15:43 +0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 03:11:59 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli military claims 'militant' killed in strike in southern Syria",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria",
+      "date": "Sun, 27 Dec 2026 03:00:19 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
+      "link": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+      "date": "Sun, 27 Dec 2026 03:00:10 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[Two Pronged] Did releasing my sexual urges help me overcome my depression?",
+      "link": "https://www.rappler.com/people/human-interest/two-pronged-mental-health-sexually-active/",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0800"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Until when do we pay the price of resilience?",
+      "link": "https://www.rappler.com/people/neighbors/stop-exploiting-filipinos-resilience-deliver-better-services/",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0800"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Crash partly blocks SH1 at Karapiro",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3372484/crash-partly-blocks-sh1-at-karapiro",
+      "date": "Sun, 27 Dec 2026 15:56:31 +1300"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-197-air-raids-sanaa-11",
+      "date": "Sun, 27 Dec 2026 02:51:15 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
+      "date": "Sun, 27 Dec 2026 02:43:20 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli police say 29 people arrested in anti-government protests, 31 officers injured",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31",
+      "date": "Sun, 27 Dec 2026 02:36:47 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Bunnings email raises possibility data breach is larger than first thought",
+      "link": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+      "date": "Sun, 27 Dec 2026 02:36:05 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Woman dead and man fighting for life following house fire south of Brisbane",
+      "link": "https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054",
+      "date": "Sun, 27 Dec 2026 02:31:34 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 02:30:37 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong records coldest morning of winter so far",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
+      "date": "Sun, 27 Dec 2026 02:29:42 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3379426/china-delivery-rider-adopts-lost-dog-makes-it-viral-owner-demands-pet-back-share-profits",
+      "date": "Sun, 27 Dec 2026 02:26:44 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
+      "link": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
+      "date": "Sun, 27 Dec 2026 02:16:06 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained",
+      "link": "https://www.rnz.co.nz/news/emergency/3370145/live-hundreds-displaced-16-homes-destroyed-as-west-melton-fire-not-fully-contained",
+      "date": "Sun, 27 Dec 2026 14:55:18 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 01:53:44 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Electrolux says 18,000 customers' credit card details may be stolen",
+      "link": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+      "date": "Sun, 27 Dec 2026 01:41:29 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Cédric Doumbé Saw One Thing Inside The Ring After Knocking Out Jake Paul That Proved How Little Respect He Got",
+      "link": "https://www.forbes.com/sites/brianmazique/2026/12/26/cdric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got/",
+      "date": "Sat, 26 Dec 2026 20:39:29 -0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "My uncle is a farmer, and he buys rice to feed his family",
+      "link": "https://www.rappler.com/people/neighbors/nueva-ecija-farmers-debts-lack-government-support/",
+      "date": "Sun, 27 Dec 2026 09:15:00 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Jake Paul Said He Would Retire If Cédric Doumbé Beat Him — Then Posted A Very Different Message While On Concussion Protocol",
+      "link": "https://www.forbes.com/sites/brianmazique/2026/12/26/jake-paul-said-he-would-retire-if-cdric-doumb-beat-him---then-posted-a-very-different-message-while-on-concussion-protocol/",
+      "date": "Sat, 26 Dec 2026 19:42:22 -0500"
+    },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
@@ -10,14 +242,6 @@
       "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
       "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
       "date": "Sun, 27 Dec 2026 00:23:35 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Quick dismissals leave Australia reeling on third Test, day two",
-      "link": "https://www.rnz.co.nz/news/sport/3371460/live-quick-dismissals-leave-australia-reeling-on-third-test-day-two",
-      "date": "Sun, 27 Dec 2026 13:17:54 +1300"
     },
     {
       "fuente": "Premium Times",
@@ -28,20 +252,12 @@
       "date": "Sun, 27 Dec 2026 00:15:24 +0000"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 00:12:17 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
-      "date": "Sun, 27 Dec 2026 00:10:51 +0000"
+      "title": "Ratboys, Friko, Florry (And Santa) Wrap Up 2026 On Stage In Chicago",
+      "link": "https://www.forbes.com/sites/jimryan1/2026/12/26/ratboys-friko-florry-and-santa-wrap-up-2026-on-stage-in-chicago/",
+      "date": "Sat, 26 Dec 2026 19:12:55 -0500"
     },
     {
       "fuente": "Premium Times",
@@ -50,46 +266,6 @@
       "title": "VP Shettima revisits Plateau attack victims, says FG to begin reconstruction",
       "link": "https://www.premiumtimesng.com/news/top-news/935031-vp-shettima-revisits-plateau-attack-victims-says-fg-to-begin-reconstruction.html",
       "date": "Sun, 27 Dec 2026 00:10:03 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "US military repositions key aircraft near Cuba",
-      "link": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
-      "date": "Sun, 27 Dec 2026 00:07:02 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Helicopter flights in 47C heat no stress for these new rangers",
-      "link": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
-      "date": "Sun, 27 Dec 2026 00:00:27 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "‘Too much trouble’: why Japan is walking away from its new year traditions",
-      "link": "https://www.scmp.com/week-asia/people/article/3379337/too-much-trouble-why-japan-walking-away-its-new-year-traditions",
-      "date": "Sun, 27 Dec 2026 00:00:09 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 00:00:02 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 00:00:00 +0000"
     },
     {
       "fuente": "The Spectator Australia",
@@ -108,60 +284,12 @@
       "date": "Sat, 26 Dec 2026 18:54:15 -0500"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 23:53:03 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement",
-      "link": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
-      "date": "Sat, 26 Dec 2026 23:48:17 +0000"
-    },
-    {
       "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
       "title": "A Menswear Expert Roasts Washington’s Worst-Dressed Politicians (w/ Dan Hakimi)",
       "link": "https://www.thebulwark.com/p/joe-on-hill-fashion-substack",
       "date": "Sat, 26 Dec 2026 23:36:44 GMT"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The niche publications taking back control of video game journalism",
-      "link": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936",
-      "date": "Sat, 26 Dec 2026 23:35:09 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained",
-      "link": "https://www.rnz.co.nz/news/emergency/3370145/live-hundreds-displaced-16-homes-destroyed-as-west-melton-fire-not-fully-contained",
-      "date": "Sun, 27 Dec 2026 12:34:39 +1300"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israel says it targeted Hezbollah chief of staff in strike south of Beirut",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut",
-      "date": "Sat, 26 Dec 2026 23:31:44 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The art of a summer roadside stall",
-      "link": "https://www.rnz.co.nz/life/relationships/family/kids-the-art-of-a-summer-roadside-stall",
-      "date": "Sun, 27 Dec 2026 12:30:50 +1300"
     },
     {
       "fuente": "El Tiempo",
@@ -172,76 +300,12 @@
       "date": "2026-12-26T18:25:40-05:00"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fire",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire",
-      "date": "Sat, 26 Dec 2026 23:18:05 +0000"
-    },
-    {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
       "title": "Texas state Rep. wins reelection by 5 votes after recount",
       "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
       "date": "Sat, 26 Dec 2026 23:14:56 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took",
-      "date": "Sat, 26 Dec 2026 23:09:53 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-      "date": "Sat, 26 Dec 2026 22:40:34 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Brain Computer Interface (BCI) Technology Is Rapidly Advancing",
-      "link": "https://www.forbes.com/sites/saibala/2026/12/26/brain-computer-interface-bci-technology-is-rapidly-advancing/",
-      "date": "Sat, 26 Dec 2026 17:30:37 -0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Poland says Russian drone crashed on its territory",
-      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
-      "date": "Sat, 26 Dec 2026 22:15:27 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Flights cancelled as police respond to security incident at Auckland Airport",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3370968/flights-cancelled-as-police-respond-to-security-incident-at-auckland-airport",
-      "date": "Sun, 27 Dec 2026 11:14:27 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "The NBA Moved Its Cup Final To A College Arena. Do Players Like It?",
-      "link": "https://www.forbes.com/sites/tonyeast/2026/12/26/the-nba-moved-its-cup-final-to-a-college-arena-do-players-like-it/",
-      "date": "Sat, 26 Dec 2026 17:07:38 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Judge Blocks Trump’s Effort To Pause Ruling Against Transgender Troop Ban",
-      "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/judge-blocks-trumps-effort-to-pause-ruling-against-transgender-troop-ban/",
-      "date": "Sat, 26 Dec 2026 17:07:19 -0500"
     },
     {
       "fuente": "The Hill",
@@ -252,76 +316,12 @@
       "date": "Sat, 26 Dec 2026 22:00:15 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
-      "link": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
-      "date": "Sat, 26 Dec 2026 22:00:10 +0000"
-    },
-    {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
       "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
       "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
       "date": "Sat, 26 Dec 2026 22:00:00 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Would Charlie Kirk approve of AmFest turning into BlameFest? - opinion",
-      "link": "https://www.jpost.com/opinion/article-919143",
-      "date": "Sat, 26 Dec 2026 21:48:23 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "¡Honor en vida! El artista Bobby Cruz recibió escultura y máxima distinción en la Feria de Cali",
-      "link": "https://www.eltiempo.com/colombia/cali/honor-en-vida-el-artista-bobby-cruz-recibio-escultura-y-maxima-distincion-en-la-feria-de-cali-3612039",
-      "date": "2026-12-26T16:45:15-05:00"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "It's great Joe Rogan condemned antisemitism, but it's terrible that he then spread it - opinion",
-      "link": "https://www.jpost.com/opinion/article-919254",
-      "date": "Sat, 26 Dec 2026 21:36:01 GMT"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Thousands rally in Tel Aviv against Israel's new govt",
-      "link": "https://www.al-monitor.com/originals/2026/12/thousands-rally-tel-aviv-against-israels-new-govt",
-      "date": "2026-12-26T16:30:27-0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "2027 Elections: NPFL extends mid-season break to 14 February",
-      "link": "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html",
-      "date": "Sat, 26 Dec 2026 21:08:21 +0000"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Polish Army Says Airspace Breached by Russian Drone",
-      "link": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
-      "date": "Sat, 26 Dec 2026 20:55:51 GMT"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-      "link": "https://www.al-monitor.com/originals/2026/12/pro-netanyahu-protesters-clash-israeli-police-set-fires",
-      "date": "2026-12-26T15:46:27-0500"
     }
   ],
   "feeds_status": [
