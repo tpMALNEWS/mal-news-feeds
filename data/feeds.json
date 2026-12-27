@@ -1,103 +1,167 @@
 {
-  "generated": "2026-12-27T09:26:42.252Z",
+  "generated": "2026-12-27T12:29:25.938Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Beyond The Valley cancels first two days due to extreme weather",
+      "link": "https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488",
+      "date": "Sun, 27 Dec 2026 12:21:39 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
+      "link": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-and-khanki-in-low-flood-after-rains-release-of-water-from-india",
+      "date": "Sun, 27 Dec 2026 17:12:10 +0500"
+    },
+    {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "JUST IN: Obinna: ‘I’ve never had sexual relations with any man’ – Pastor Bolaji Idowu",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/935059-just-in-obinna-ive-never-had-sexual-relations-with-any-man-pastor-bolaji-idowu.html",
-      "date": "Sun, 27 Dec 2026 09:22:23 +0000"
+      "title": "ADC warns Tinubu against excluding Atiku, other candidates from elections",
+      "link": "https://www.premiumtimesng.com/news/top-news/935086-adc-warns-tinubu-against-excluding-atiku-other-candidates-from-elections.html",
+      "date": "Sun, 27 Dec 2026 12:07:49 +0000"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 09:15:20 +0000"
+      "title": "Nepal helicopter crash kills 4",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
+      "date": "Sun, 27 Dec 2026 12:07:11 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Pulse device turns China’s artillery shells into smart guided warheads at low cost",
+      "link": "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
+      "date": "Sun, 27 Dec 2026 12:00:06 +0000"
     },
     {
       "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Netanyahu's dangerous Iran gamble risks sacrificing Israel's security for political gain - opinion",
-      "link": "https://www.jpost.com/opinion/article-919463",
-      "date": "Sun, 27 Dec 2026 09:14:45 GMT"
+      "title": "Black op(s)tical illusion: Iran using media to collect intelligence – opinion",
+      "link": "https://www.jpost.com/opinion/article-919253",
+      "date": "Sun, 27 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Nearly 50% jump in mainland Chinese visitors to Hong Kong as Huanggang draws crowds",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379457/nearly-50-jump-mainland-chinese-visitors-hong-kong-huanggang-draws-crowds",
+      "date": "Sun, 27 Dec 2026 11:49:03 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Cathay Pacific London-bound flight diverts to Chengdu over technical issue",
+      "link": "https://www.scmp.com/news/hong-kong/transport/article/3379458/cathay-pacific-london-bound-flight-diverts-chengdu-over-technical-issue",
+      "date": "Sun, 27 Dec 2026 11:48:30 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "link": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+      "date": "2026-12-27T06:46:28-0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Will Israel lose its genocide case at the ICJ? Lawyer for Palestine and The Gambia explains",
+      "link": "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains",
+      "date": "Sun, 27 Dec 2026 11:43:57 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 11:35:26 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 11:34:26 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Wave of US military aircraft positioning near Cuba: analysis",
+      "link": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis",
+      "date": "Sun, 27 Dec 2026 16:31:08 +0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
+      "link": "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander",
+      "date": "2026-12-27T06:30:22-0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Ousted Cofounder Of Data Center Developer Fermi On Why He’s Suing An Oil Tycoon And Alleging Extortion",
+      "link": "https://www.forbes.com/sites/christopherhelman/2026/12/27/ousted-cofounder-of-data-center-developer-fermi-on-why-hes-suing-an-oil-tycoon-and-alleging-extortion/",
+      "date": "Sun, 27 Dec 2026 06:30:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Red Sox $55 Million Starter Moves Toward Joining New Team During Lockout",
+      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/27/red-sox-55-million-starter-moves-toward-joining-new-team-during-lockout/",
+      "date": "Sun, 27 Dec 2026 06:30:00 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The Year’s Best Photography In Forbes",
+      "link": "https://www.forbes.com/sites/forbesstaff/2026/12/27/the-years-best-photography-in-forbes/",
+      "date": "Sun, 27 Dec 2026 06:30:00 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 11:29:28 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 11:24:35 +0000"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Peter Obi, PREMIUM TIMES and the test of Editorial Independence",
-      "link": "https://www.premiumtimesng.com/opinion/935056-peter-obi-premium-times-and-the-test-of-editorial-independence.html",
-      "date": "Sun, 27 Dec 2026 09:11:35 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Sotto seeks smaller vice presidential security detail",
-      "link": "https://www.rappler.com/philippines/tito-sotto-vice-president-security/",
-      "date": "Sun, 27 Dec 2026 17:06:45 +0800"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 09:00:30 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
-      "link": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks",
-      "date": "Sun, 27 Dec 2026 09:00:06 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
-      "link": "https://www.rappler.com/philippines/mindanao/beyond-duterte-family-regional-identity/",
-      "date": "Sun, 27 Dec 2026 17:00:00 +0800"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-      "date": "Sun, 27 Dec 2026 08:59:17 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video",
-      "date": "Sun, 27 Dec 2026 08:59:14 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 08:56:23 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 08:54:58 +0000"
+      "title": "Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi",
+      "link": "https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html",
+      "date": "Sun, 27 Dec 2026 11:23:48 +0000"
     },
     {
       "fuente": "El Tiempo",
@@ -105,31 +169,71 @@
       "tipo": "noticia",
       "title": "Reportan temblor en Antioquia de magnitud 3,5 este sábado 26 de diciembre: conozca el epicentro y los detalles del sismo",
       "link": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-temblor-en-antioquia-de-magnitud-3-5-este-sabado-26-de-diciembre-conozca-el-epicentro-y-los-detalles-del-sismo-3612086",
-      "date": "2026-12-27T03:46:40-05:00"
+      "date": "2026-12-27T06:01:47-05:00"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "How Europe’s 2027 elections could reshape its ties with Moscow and Beijing",
-      "link": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
-      "date": "Sun, 27 Dec 2026 08:30:09 +0000"
+      "title": "How The Airbus A321XLR Is Reshaping Long-Haul Travel In 2027",
+      "link": "https://www.forbes.com/sites/marisagarcia/2026/12/27/how-the-airbus-a321xlr-is-reshaping-long-haul-travel-in-2027/",
+      "date": "Sun, 27 Dec 2026 06:00:23 -0500"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Helicopter crash kills 4 in eastern Nepal: police",
-      "link": "https://www.dawn.com/news/2054137/helicopter-crash-kills-4-in-eastern-nepal-police",
-      "date": "Sun, 27 Dec 2026 13:24:07 +0500"
+      "fuente": "Latinoamérica21",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "Clima de época: estamos ante un mundo menos democrático",
+      "link": "https://latinoamerica21.com/es/clima-de-epoca-estamos-ante-un-mundo-menos-democratico/",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
-      "link": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
-      "date": "Sun, 27 Dec 2026 16:22:19 +0800"
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "What’s on the Holiday Menu? Squabbling with a Side of Yams",
+      "link": "https://www.nationalreview.com/article/what-s-on-the-holiday-menu-squabbling-with-a-side-of-yams",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Mitch McConnell’s Judicial Legacy",
+      "link": "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Christmas Reminds Us that Family Is the Most Fundamental Human Experience",
+      "link": "https://www.nationalreview.com/article/christmas-reminds-us-that-family-is-the-most-fundamental-human-experience",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "2026 in Books: The Year of the Conservative Woman",
+      "link": "https://www.nationalreview.com/article/2026-in-books-the-year-of-the-conservative-woman",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump's SAVE America Act crusade failed. The GOP is still paying the price",
+      "link": "https://thehill.com/homenews/senate/6301705-senate-save-act-failure/",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Schumer’s biggest 2027 headache? Half a dozen White House hopefuls in his caucus",
+      "link": "https://thehill.com/homenews/6298392-schumers-biggest-2027-headache-half-a-dozen-white-house-hopefuls-in-his-caucus/",
+      "date": "Sun, 27 Dec 2026 11:00:00 +0000"
     },
     {
       "fuente": "Dawn",
@@ -137,191 +241,87 @@
       "tipo": "noticia",
       "title": "14 travellers stranded in AJK's Leepa Valley after heavy snowfall rescued by army personnel: state media",
       "link": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media",
-      "date": "Sun, 27 Dec 2026 13:11:31 +0500"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Govt plans nationwide FTA outreach from January 5 to boost export gains",
-      "link": "https://www.business-standard.com/economy/news/govt-plans-nationwide-fta-outreach-from-january-5-to-boost-export-gains-126122700250_1.html",
-      "date": "Sun, 27 Dec 2026 13:37:12 +0530"
+      "date": "Sun, 27 Dec 2026 15:43:27 +0500"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Morning recap",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-184",
-      "date": "Sun, 27 Dec 2026 08:06:49 +0000"
+      "title": "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut",
+      "link": "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut",
+      "date": "Sun, 27 Dec 2026 10:43:07 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Lawal leads APC campaign to Maradun, cites N40bn projects",
+      "link": "https://www.premiumtimesng.com/promoted/935077-lawal-leads-apc-campaign-to-maradun-cites-n40bn-projects.html",
+      "date": "Sun, 27 Dec 2026 10:31:09 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli strike injures two rescue workers in Lebanon",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-injures-two-rescue-workers-lebanon",
+      "date": "Sun, 27 Dec 2026 10:30:44 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+      "link": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
+      "date": "Sun, 27 Dec 2026 10:30:38 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
+      "link": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+      "date": "Sun, 27 Dec 2026 15:07:11 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets",
+      "link": "https://www.premiumtimesng.com/news/top-news/935066-inside-abujas-decaying-federal-secretariat-where-workers-pay-to-print-documents-use-toilets.html",
+      "date": "Sun, 27 Dec 2026 10:05:43 +0000"
     },
     {
       "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Eisenkot must learn from Bennett and Lapid's mistakes, take fight to Netanyahu - opinion",
-      "link": "https://www.jpost.com/opinion/article-919446",
-      "date": "Sun, 27 Dec 2026 08:06:13 GMT"
+      "title": "No progress on the progressive front: ‘Palestinianism’ merely oppresses Palestinians – opinion",
+      "link": "https://www.jpost.com/opinion/article-919268",
+      "date": "Sun, 27 Dec 2026 10:04:41 GMT"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Boomers duo hit the scoreboard in frustrating NBA defeats",
-      "link": "https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390",
-      "date": "Sun, 27 Dec 2026 07:59:30 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
+      "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-intercepts-two-houthi-drones-over-saudi-arabia",
-      "date": "Sun, 27 Dec 2026 07:57:12 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Australia stumbles into untimely transition, with NZ poised to profit",
-      "link": "https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056",
-      "date": "Sun, 27 Dec 2026 07:52:18 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'It's hard, it's frustrating': West Melton fire evacuees face another night away",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3372653/it-s-hard-it-s-frustrating-west-melton-fire-evacuees-face-another-night-away",
-      "date": "Sun, 27 Dec 2026 20:46:55 +1300"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
-      "link": "https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788",
-      "date": "Sun, 27 Dec 2026 07:39:27 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Competitive ploughing gains Sport NZ recognition status",
-      "link": "https://www.rnz.co.nz/news/sport/3372993/competitive-ploughing-gains-sport-nz-recognition-status",
-      "date": "Sun, 27 Dec 2026 20:31:38 +1300"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Warning about invasive pest plant Chilean needle grass in Hawke's Bay",
-      "link": "https://www.rnz.co.nz/news/environment/3372984/warning-about-invasive-pest-plant-chilean-needle-grass-in-hawke-s-bay",
-      "date": "Sun, 27 Dec 2026 20:27:19 +1300"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Pastor Bolaji Idowu appears before Lagos police, command explains Obinna’s arrest",
-      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/935048-pastor-bolaji-idowu-appears-before-lagos-police-command-explains-obinnas-arrest.html",
-      "date": "Sun, 27 Dec 2026 07:23:43 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Two tankers catch fire after hitting naval mines, Iran says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says",
-      "date": "Sun, 27 Dec 2026 07:21:11 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Citadel Academy win KidSport Charity Cup after marathon penalty shootout",
-      "link": "https://www.premiumtimesng.com/sports/football/935043-citadel-academy-win-kidsport-charity-cup-after-marathon-penalty-shootout.html",
-      "date": "Sun, 27 Dec 2026 07:18:20 +0000"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
       "tipo": "opinion",
-      "title": "América Latina necesita a Lula",
-      "link": "https://confidencial.digital/opinion/america-latina-necesita-a-lula/",
-      "date": "Sun, 27 Dec 2026 07:15:00 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Marcos signs measure creating specialty hospital for seniors",
-      "link": "https://www.rappler.com/philippines/marcos-signs-geriatric-center-act/",
-      "date": "Sun, 27 Dec 2026 15:14:15 +0800"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "América Latina no puede dejar pasar su oportunidad histórica en la ONU",
-      "link": "https://confidencial.digital/opinion/america-latina-no-puede-dejar-pasar-su-oportunidad-historica-en-la-onu/",
-      "date": "Sun, 27 Dec 2026 07:10:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Palestinian died from wounds sustained in Israeli strike on Gaza",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-died-wounds-sustained-israeli-strike-gaza",
-      "date": "Sun, 27 Dec 2026 07:04:05 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Government crackdown leads to record number of NDIS fraudsters jailed",
-      "link": "https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994",
-      "date": "Sun, 27 Dec 2026 06:38:45 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
-      "link": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor",
-      "date": "Sun, 27 Dec 2026 11:20:49 +0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "338 Million YouTube Views In, Is Bill Maher’s Club Random The Future Of “Late Night”?",
-      "link": "https://www.forbes.com/sites/dougmelville/2026/12/27/338-million-youtube-views-in-is-bill-mahers-club-random-the-future-of-late-night/",
-      "date": "Sun, 27 Dec 2026 01:16:35 -0500"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "From crisis management to energy security: India's oil sector outlook 2027",
-      "link": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html",
-      "date": "Sun, 27 Dec 2026 11:25:32 +0530"
+      "title": "Eisenkot must not allow foreign capitals to dictate the West Bank's future - opinion",
+      "link": "https://www.jpost.com/opinion/article-919249",
+      "date": "Sun, 27 Dec 2026 10:04:32 GMT"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Two charged after Warkworth police shooting",
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/3372834/two-charged-after-warkworth-police-shooting",
-      "date": "Sun, 27 Dec 2026 18:46:39 +1300"
+      "title": "Social media is helping fund athlete careers, but at what cost?",
+      "link": "https://www.rnz.co.nz/news/sport/3373229/social-media-is-helping-fund-athlete-careers-but-at-what-cost",
+      "date": "Sun, 27 Dec 2026 23:02:37 +1300"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "Indian border traders fear disruption from Hasina's promised return",
-      "link": "https://www.dawn.com/news/2054128/indian-border-traders-fear-disruption-from-hasinas-promised-return",
-      "date": "Sun, 27 Dec 2026 10:30:50 +0500"
+      "title": "Ataque con explosivo lanzado desde un dron contra base militar en Cubará, Boyacá, deja dos soldados heridos: anuncian consejo de seguridad",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-explosivo-lanzado-desde-un-dron-contra-base-militar-en-cubara-boyaca-deja-dos-soldados-heridos-anuncian-consejo-de-seguridad-3612087",
+      "date": "2026-12-27T04:39:09-05:00"
     }
   ],
   "feeds_status": [
