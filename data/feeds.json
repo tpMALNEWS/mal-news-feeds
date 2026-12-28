@@ -1,23 +1,183 @@
 {
-  "generated": "2026-12-28T09:48:08.977Z",
+  "generated": "2026-12-28T12:41:32.144Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "Finland Confirms Downed Object Was Russian Cruise Missile",
-      "link": "https://www.themoscowtimes.com/2026/12/28/finland-confirms-downed-object-was-russian-cruise-missile-a812625",
-      "date": "Mon, 28 Dec 2026 09:45:21 GMT"
+      "title": "Sotto: Ex-OVP must answer for 70.2-M disallowances | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-28-2026/",
+      "date": "Mon, 28 Dec 2026 20:35:48 +0800"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "After fatal stampede, Ebonyi govt vows to tackle poverty",
-      "link": "https://www.premiumtimesng.com/news/top-news/935256-after-fatal-stampede-ebonyi-govt-vows-to-tackle-poverty.html",
-      "date": "Mon, 28 Dec 2026 09:43:45 +0000"
+      "title": "2027: Atiku, ADC dismiss claims of phone ban at polling units",
+      "link": "https://www.premiumtimesng.com/regional/north-central/935282-2027-atiku-adc-dismiss-claims-of-phone-ban-at-polling-units.html",
+      "date": "Mon, 28 Dec 2026 12:33:49 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US strikes Cuba: What we know so far",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 12:30:11 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Why some star CEOs get away with breaking the rules",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3379167/why-some-star-ceos-get-away-breaking-rules",
+      "date": "Mon, 28 Dec 2026 12:30:06 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Tajikistan’s Diaspora to Play Greater Role in Local Development",
+      "link": "https://timesca.com/tajikistan-diaspora-local-development/",
+      "date": "Mon, 28 Dec 2026 12:26:09 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "PPP calls for ‘respecting’ its views on new provinces, condemns ‘deliberate twisting of facts’",
+      "link": "https://www.dawn.com/news/2054362/ppp-calls-for-respecting-its-views-on-new-provinces-condemns-deliberate-twisting-of-facts",
+      "date": "Mon, 28 Dec 2026 17:25:50 +0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "'Another illegal war': US military attack on Cuba draws global condemnation",
+      "link": "https://www.middleeasteye.net/news/another-illegal-war-us-military-aggression-cuba-draws-global-condemnation",
+      "date": "Mon, 28 Dec 2026 12:24:47 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "MERS Cases in Western China Put Central Asian Health Authorities on Alert",
+      "link": "https://timesca.com/mers-cases-in-western-china-put-central-asian-health-authorities-on-alert/",
+      "date": "Mon, 28 Dec 2026 12:19:14 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Japan and Central Asia Agree to Expand Legal Cooperation",
+      "link": "https://timesca.com/japan-central-asia-legal-cooperation/",
+      "date": "Mon, 28 Dec 2026 12:16:18 +0000"
+    },
+    {
+      "fuente": "The Times of Central Asia",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kyrgyzstan Signs UN Agreement to Protect Lake Issyk-Kul",
+      "link": "https://timesca.com/kyrgyzstan-lake-issyk-kul-conservation-fund/",
+      "date": "Mon, 28 Dec 2026 12:15:23 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Hong Kong helper who hit boy, 3, spared jail after his parents ask for leniency",
+      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379580/hong-kong-helper-who-hit-boy-3-spared-jail-after-his-parents-ask-leniency",
+      "date": "Mon, 28 Dec 2026 12:14:36 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¿Quién es el patrullero procesado por presuntamente apropiarse de 11'650.000 pesos tras el terremoto en Cali y quién era la víctima dueña del dinero?",
+      "link": "https://www.eltiempo.com/colombia/cali/quien-es-el-patrullero-procesado-por-presuntamente-apropiarse-de-11-650-000-pesos-tras-el-terremoto-en-cali-y-quien-era-la-victima-duena-del-dinero-3612209",
+      "date": "2026-12-28T07:13:00-05:00"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "How Damu Fund is Changing Approach to State Support for Business",
+      "link": "https://astanatimes.com/2026/12/how-damu-fund-is-changing-approach-to-state-support-for-business/",
+      "date": "2026-12-28T12:10:09Z"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "The US attack on Cuba: what, where and why it was carried out",
+      "link": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
+      "date": "Mon, 28 Dec 2026 12:07:11 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
+      "link": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+      "date": "Mon, 28 Dec 2026 12:03:56 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The Oil Market Could Be Collateral Damage In The Cuba Attack",
+      "link": "https://www.forbes.com/sites/michaellynch/2026/12/28/the-oil-market-could-be-collateral-damage-in-the-cuba-attack/",
+      "date": "Mon, 28 Dec 2026 07:00:15 -0500"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "The current manifestations of anti-Arab racism in Israel - opinion",
+      "link": "https://www.jpost.com/opinion/article-919484",
+      "date": "Mon, 28 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "fuente": "Latinoamérica21",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "Por qué Brasil apuesta por negociar en solitario un acuerdo comercial con Canadá",
+      "link": "https://latinoamerica21.com/es/por-que-brasil-apuesta-por-negociar-en-solitario-un-acuerdo-comercial-con-canada/",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Congress just made e-bikes safer — here's why that matters",
+      "link": "https://thehill.com/opinion/congress-blog/energy-environment/6277503-congress-just-made-e-bikes-safer-heres-why-that-matters/",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Which College Football Playoff Teams Get The Biggest NIL Tax Breaks?",
+      "link": "https://www.forbes.com/sites/nathangoldman/2026/12/28/which-college-football-playoff-teams-gets-the-best-nil-tax-breaks/",
+      "date": "Mon, 28 Dec 2026 07:00:00 -0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Cuba’s Diaz-Canel rejects US justification for strike, says military ready to respond",
+      "link": "https://www.rappler.com/world/latin-america/cuba-president-reaction-us-strikes-december-28-2026/",
+      "date": "Mon, 28 Dec 2026 19:58:42 +0800"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 11:53:44 +0000"
     },
     {
       "fuente": "Dawn",
@@ -25,151 +185,63 @@
       "tipo": "noticia",
       "title": "Trump says US military launched 'precision strike' against Cuba targeting drone, missile programme",
       "link": "https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba-targeting-drone-missile-programme",
-      "date": "Mon, 28 Dec 2026 14:39:53 +0500"
+      "date": "Mon, 28 Dec 2026 16:48:44 +0500"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "US launches unprovoked military attack on Cuba after months of economic strangulation",
-      "link": "https://www.middleeasteye.net/news/us-launches-unprovoked-military-attack-cuba-after-months-economic-strangulation",
-      "date": "Mon, 28 Dec 2026 09:33:12 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Gunmen kill 10, injure six in fresh Benue attack",
-      "link": "https://www.premiumtimesng.com/regional/north-central/935241-gunmen-kill-10-injure-six-in-fresh-benue-attack.html",
-      "date": "Mon, 28 Dec 2026 09:24:38 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nasarawa governor pardons 15 inmates on 67th birthday",
-      "link": "https://www.premiumtimesng.com/news/more-news/935239-nasarawa-governor-pardons-15-inmates-on-67th-birthday.html",
-      "date": "Mon, 28 Dec 2026 09:17:15 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "The year of accountability: Unpacking politics and justice in 2026",
-      "link": "https://www.rappler.com/voices/thought-leaders/year-accountability-unpacking-politics-justice-2026/",
-      "date": "Mon, 28 Dec 2026 17:12:21 +0800"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Russia Won't Agree to Permanent Ceasefire, Lavrov Tells TASS",
-      "link": "https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624",
-      "date": "Mon, 28 Dec 2026 09:06:49 GMT"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 09:06:26 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
-      "link": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-      "date": "Mon, 28 Dec 2026 09:01:07 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli settler violence and settlement expansion reach record highs in 2026",
-      "link": "https://www.middleeasteye.net/news/israeli-settler-violence-2026-reach-record-highs",
-      "date": "Mon, 28 Dec 2026 09:00:09 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Starbucks opens more Xinjiang stores as China’s coffee competition heats up",
-      "link": "https://www.scmp.com/business/companies/article/3379479/starbucks-opens-more-xinjiang-stores-chinas-coffee-competition-heats",
-      "date": "Mon, 28 Dec 2026 09:00:06 +0000"
-    },
-    {
-      "fuente": "Voxeurop",
-      "region": "Europa",
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
       "tipo": "opinion",
-      "title": "The far right in 2027: electorally strong, politically weakened",
-      "link": "https://voxeurop.eu/en/far-right-2027-electorally-strong-politically-weakened/",
-      "date": "Mon, 28 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "AI lifts Hong Kong exports 43% in November, though shifting trade policies pose risks",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379551/ai-lifts-hong-kong-exports-43-november-though-shifting-trade-policies-pose-risks",
-      "date": "Mon, 28 Dec 2026 08:57:43 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Burabai Opens Winter Tourism Season With Festival Attracting 3,000 Visitors",
-      "link": "https://astanatimes.com/2026/12/burabai-opens-winter-tourism-season-with-festival-attracting-3000-visitors/",
-      "date": "2026-12-28T08:56:19Z"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Hong Kong braces for 400,000 revellers at longest New Year’s Eve fireworks on record",
-      "link": "https://www.scmp.com/news/hong-kong/transport/article/3379550/hong-kong-braces-400000-revellers-longest-new-years-eve-fireworks-record",
-      "date": "Mon, 28 Dec 2026 08:56:09 +0000"
+      "title": "Australian populism and Reform’s shock collapse in the polls",
+      "link": "https://www.spectator.com.au/2026/12/australian-populism-and-reforms-shock-collapse-in-the-polls/",
+      "date": "Mon, 28 Dec 2026 11:43:04 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 08:55:21 +0000"
+      "title": "World reacts to US military attack on Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 11:43:04 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Who is Radomir Saicic, Serbia’s new president?",
+      "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 11:40:55 +0000"
     },
     {
       "fuente": "Premium Times",
       "region": "África",
       "tipo": "noticia",
-      "title": "Kebbi government: Long on rhetoric but short on answers, By Bashir Jelani",
-      "link": "https://www.premiumtimesng.com/opinion/935215-kebbi-government-long-on-rhetoric-but-short-on-answers-by-bashir-jelani.html",
-      "date": "Mon, 28 Dec 2026 08:39:21 +0000"
+      "title": "Emir of Ilorin prays for Atiku to win 2027 presidential election",
+      "link": "https://www.premiumtimesng.com/news/top-news/935279-emir-of-ilorin-prays-for-atiku-to-win-2027-presidential-election.html",
+      "date": "Mon, 28 Dec 2026 11:36:51 +0000"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "‘Asked to be there’: Mar-Leni reunite at Tricia Robredo’s church wedding",
-      "link": "https://www.rappler.com/newsbreak/inside-track/mar-roxas-leni-robredo-reunion-tricia-church-wedding/",
-      "date": "Mon, 28 Dec 2026 16:37:34 +0800"
+      "title": "Hong Kong man pleads guilty over 2019 bow plot after bomb-trial acquittal",
+      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379574/hong-kong-man-pleads-guilty-over-2019-bow-plot-after-bomb-trial-acquittal",
+      "date": "Mon, 28 Dec 2026 11:35:50 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "PM expresses commitment to resolving business community's woes in meeting with FPCCI chief",
-      "link": "https://www.dawn.com/news/2054352/pm-expresses-commitment-to-resolving-business-communitys-woes-in-meeting-with-fpcci-chief",
-      "date": "Mon, 28 Dec 2026 13:36:28 +0500"
+      "title": "10 Great Stocks For 2027, And Only One Is A Mag Seven",
+      "link": "https://www.forbes.com/sites/brandonkochkodin/2026/12/28/10-great-stocks-for-2027-and-only-one-is-a-mag-seven/",
+      "date": "Mon, 28 Dec 2026 06:30:00 -0500"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "Forbes Business",
+      "region": "Global",
       "tipo": "noticia",
-      "title": "Smoke rises and explosions heard above Cuba after US strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 08:35:44 +0000"
+      "title": "Musk’s SpaceX-Tesla Megamerger Isn’t Dead. It’s Just Shelved",
+      "link": "https://www.forbes.com/sites/alanohnsman/2026/12/28/musks-spacex-tesla-megamerger-isnt-dead-its-just-shelved/",
+      "date": "Mon, 28 Dec 2026 06:30:00 -0500"
     },
     {
       "fuente": "Dawn",
@@ -177,151 +249,79 @@
       "tipo": "noticia",
       "title": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
       "link": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
-      "date": "Mon, 28 Dec 2026 13:26:45 +0500"
+      "date": "Mon, 28 Dec 2026 16:11:13 +0500"
     },
     {
       "fuente": "Rappler",
       "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "MMFF 2026 Best Actress award lets Kim Chiu end year on high note",
-      "link": "https://www.rappler.com/people/actors/kim-chiu-best-actress-metro-manila-film-festival-2026/",
-      "date": "Mon, 28 Dec 2026 16:24:10 +0800"
+      "title": "Court allows Gawad Kalinga founder Tony Meloto to post bail",
+      "link": "https://www.rappler.com/philippines/court-resolution-allows-gawad-kalinga-founder-tony-meloto-bail/",
+      "date": "Mon, 28 Dec 2026 19:10:22 +0800"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
       "tipo": "noticia",
-      "title": "Breaking: Two dead, one critical after jet ski hits swimmers at Melbourne beach",
-      "link": "https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472",
-      "date": "Mon, 28 Dec 2026 08:15:03 +0000"
+      "title": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+      "link": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+      "date": "Mon, 28 Dec 2026 11:06:02 GMT"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Premium Times",
+      "region": "África",
       "tipo": "noticia",
-      "title": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
-      "link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822",
-      "date": "Mon, 28 Dec 2026 08:08:25 +0000"
+      "title": "No ban on video recording at polling units in Lagos – Police",
+      "link": "https://www.premiumtimesng.com/news/top-news/935274-no-ban-on-video-recording-at-polling-units-in-lagos-police.html",
+      "date": "Mon, 28 Dec 2026 11:01:59 +0000"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "NGCP’s 10-year proposal seeks to halve electricity rates by 2036",
-      "link": "https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/",
-      "date": "Mon, 28 Dec 2026 16:04:53 +0800"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
-      "link": "https://www.dawn.com/news/2054337/ousted-prime-minister-sheikh-hasina-says-denied-entry-into-bangladesh",
-      "date": "Mon, 28 Dec 2026 13:04:15 +0500"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan Ranks Among Global Leaders in Digitalization, Education and Economic Indicators in 2026",
-      "link": "https://astanatimes.com/2026/12/kazakhstan-ranks-among-global-leaders-in-digitalization-education-and-economic-indicators-in-2026/",
-      "date": "2026-12-28T07:54:12Z"
-    },
-    {
-      "fuente": "Al Jazeera",
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 07:51:47 +0000"
+      "title": "Blair’s UK government crafted guidance for media on ‘Islamic terrorism’, documents suggest",
+      "link": "https://www.middleeasteye.net/news/blairs-uk-government-crafted-guidance-media-islamic-terrorism-documents-suggest",
+      "date": "Mon, 28 Dec 2026 11:00:31 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Business Standard",
+      "region": "India",
       "tipo": "noticia",
-      "title": "Australia's fast bowlers go searching for trademark magic, but come up empty",
-      "link": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452",
-      "date": "Mon, 28 Dec 2026 07:50:01 +0000"
+      "title": "India's industrial output grows 2.8% in November, shows govt data",
+      "link": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html",
+      "date": "Mon, 28 Dec 2026 16:30:26 +0530"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Airnorth cancels multiple flights as engineers take protected action",
-      "link": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870",
-      "date": "Mon, 28 Dec 2026 07:46:59 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "South Africa: NCC Warns Hospitality Sector - Automatic 10% Service Charges On Bills Are Unlawful",
-      "link": "https://allafrica.com/stories/202612280138.html",
-      "date": "Mon, 28 Dec 2026 07:35:25 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
+      "fuente": "Rest of World",
       "region": "Global",
       "tipo": "noticia",
-      "title": "10 Underrated K-Pop Songs That Could Be Next ‘Reverse Run’ Hit",
-      "link": "https://www.forbes.com/sites/jeffbenjamin/2026/12/28/10-underrated-k-pop-songs-that-could-be-next-reverse-run-hit/",
-      "date": "Mon, 28 Dec 2026 02:30:56 -0500"
+      "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+      "link": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds",
+      "date": "Mon, 28 Dec 2026 11:00:06 +0000"
     },
     {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Tracking the hacks: Spark, Skinny websites taken down, re-instated after 'suspicious activity'",
-      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "date": "Mon, 28 Dec 2026 20:27:44 +1300"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
+      "fuente": "National Review",
+      "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Nadie habla por los migrantes, solo de las remesas: la vulnerabilidad de los nicas en el exterior",
-      "link": "https://confidencial.digital/opinion/nadie-habla-por-los-migrantes-solo-de-las-remesas-la-vulnerabilidad-de-los-nicas-en-el-exterior/",
-      "date": "Mon, 28 Dec 2026 07:20:00 +0000"
+      "title": "The Sinner’s Hope",
+      "link": "https://www.nationalreview.com/article/the-sinner-s-hope",
+      "date": "Mon, 28 Dec 2026 11:00:00 +0000"
     },
     {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "From Constitution to Kurultai: Kazakhstan’s 2026, Month by Month",
-      "link": "https://astanatimes.com/2026/12/from-constitution-to-kurultai-kazakhstans-2026-month-by-month/",
-      "date": "2026-12-28T07:17:43Z"
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "GDP Is a Great Measurement of Society’s Success",
+      "link": "https://www.nationalreview.com/article/gdp-is-a-great-measurement-of-society-s-success",
+      "date": "Mon, 28 Dec 2026 11:00:00 +0000"
     },
     {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Astana to Host 48th World Chess Olympiad in 2030",
-      "link": "https://astanatimes.com/2026/12/astana-to-host-48th-world-chess-olympiad-in-2030/",
-      "date": "2026-12-28T07:14:32Z"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "NFL Week 16 Monday Night Football Best Player Props—Lions Vs. Giants",
-      "link": "https://www.forbes.com/sites/joshshepardson/2026/12/28/nfl-week-16-monday-night-football-best-player-props-lions-vs-giants/",
-      "date": "Mon, 28 Dec 2026 02:08:39 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Turkey’s Biggest Step In 2026 Was Toward Kurdish Peace",
-      "link": "https://www.forbes.com/sites/guneyyildiz/2026/12/28/turkeys-biggest-step-in-2026-was-toward-kurdish-peace/",
-      "date": "Mon, 28 Dec 2026 02:00:00 -0500"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Bakura Has Benefited From Projects in Health, Education, Infrastructure, Security Worth N30bn - Gov Lawal",
-      "link": "https://allafrica.com/stories/202612280135.html",
-      "date": "Mon, 28 Dec 2026 06:37:05 GMT"
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "A Better Way to Reform Childcare Policy",
+      "link": "https://www.nationalreview.com/article/a-better-way-to-reform-childcare-policy",
+      "date": "Mon, 28 Dec 2026 11:00:00 +0000"
     }
   ],
   "feeds_status": [
