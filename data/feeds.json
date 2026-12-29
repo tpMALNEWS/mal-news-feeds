@@ -1,183 +1,79 @@
 {
-  "generated": "2026-12-29T15:38:20.054Z",
+  "generated": "2026-12-29T18:36:21.070Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "PTI urges govt to ‘clarify stance’ on new provinces before NA, stresses consensus",
-      "link": "https://www.dawn.com/news/2054577/pti-urges-govt-to-clarify-stance-on-new-provinces-before-na-stresses-consensus",
-      "date": "Tue, 29 Dec 2026 20:35:31 +0500"
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Waltz defends 'damn right' Cuba strikes to skeptical UN",
+      "link": "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/",
+      "date": "Tue, 29 Dec 2026 18:32:47 +0000"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "FOR THE RECORD: 2027 Budget Speech by President Bola Tinubu",
-      "link": "https://www.premiumtimesng.com/news/headlines/935527-for-the-record-2027-budget-speech-by-president-bola-tinubu.html",
-      "date": "Tue, 29 Dec 2026 15:34:52 +0000"
+      "title": "Farmers saving money, time by feeding business data to AI",
+      "link": "https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648",
+      "date": "Tue, 29 Dec 2026 18:31:56 +0000"
     },
     {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Heating Begins Returning to Arctic Town After Major Utilities Outage",
-      "link": "https://www.themoscowtimes.com/2026/12/29/heating-begins-returning-to-arctic-town-after-major-utilities-outage-a812636",
-      "date": "Tue, 29 Dec 2026 15:33:46 GMT"
+      "title": "ABC book lovers reveal the word-of-mouth hit they're reading this summer",
+      "link": "https://www.abc.net.au/news/2026-12-30/books-to-read-this-summer-zan-rowe-geraldine-doogue/107523532",
+      "date": "Tue, 29 Dec 2026 18:30:00 +0000"
     },
     {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Detalles que reveló el alcalde de Arauca del atentado contra el periodista José Antonio Hurtado: habló de amenazas y denunció recorte de los escoltas",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/detalles-que-revelo-el-alcalde-de-arauca-del-atentado-contra-el-periodista-jose-antonio-hurtado-hablo-de-amenazas-y-denuncio-recorte-de-los-escoltas-3612493",
-      "date": "2026-12-29T10:25:52-05:00"
+      "title": "Quiz: Join our magical mystery tour around the world",
+      "link": "https://www.abc.net.au/news/2026-12-30/travel-quiz-december-30/107540406",
+      "date": "Tue, 29 Dec 2026 18:30:00 +0000"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Nigeria fails to condemn US airstrike on Cuba but urges de-escalation",
-      "link": "https://www.premiumtimesng.com/news/top-news/935519-nigeria-fails-to-condemn-us-airstrike-on-cuba-but-urges-de-escalation.html",
-      "date": "Tue, 29 Dec 2026 15:13:13 +0000"
+      "title": "Doctor Tash Tile ran 800km unsupported so communities could access laundries",
+      "link": "https://www.abc.net.au/news/2026-12-30/tash-tile-running-800km-to-raise-funds-for-preventable-disease/107480694",
+      "date": "Tue, 29 Dec 2026 18:30:00 +0000"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Gombe integrates 32,000 Almajiri children into formal education system",
-      "link": "https://www.premiumtimesng.com/regional/nnorth-east/935514-gombe-integrates-32000-almajiri-children-into-formal-education-system.html",
-      "date": "Tue, 29 Dec 2026 15:05:45 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Kano gets new police commissioner",
-      "link": "https://www.premiumtimesng.com/regional/nwest/935511-kano-gets-new-police-commissioner.html",
-      "date": "Tue, 29 Dec 2026 15:00:47 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Cayó ‘Paturro’, el temido jefe de zona de 'La Terraza' en Medellín: es señalado de participar en el crimen de su propio jefe",
-      "link": "https://www.eltiempo.com/colombia/medellin/cayo-paturro-el-temido-jefe-de-zona-de-la-terraza-en-medellin-es-senalado-de-participar-en-el-crimen-de-su-propio-jefe-3612500",
-      "date": "2026-12-29T10:00:05-05:00"
-    },
-    {
-      "fuente": "The Jerusalem Post",
+      "fuente": "Middle East Eye",
       "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Netanyahu's Orwellian chutzpah - opinion",
-      "link": "https://www.jpost.com/opinion/article-919578",
-      "date": "Tue, 29 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "'Festivus' report exposes wasted money from the rest of us",
-      "link": "https://thehill.com/opinion/congress-blog/6304947-festivus-report-government-waste/",
-      "date": "Tue, 29 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Govt announces power relief package for industries in bid to boost exports",
-      "link": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
-      "date": "Tue, 29 Dec 2026 19:59:26 +0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Incoming House Armed Services chair sees 'no justification' for Cuba strikes",
-      "link": "https://thehill.com/homenews/house/6305692-adam-smith-house-democrats-us-cuba-strikes-criticism/",
-      "date": "Tue, 29 Dec 2026 14:58:24 +0000"
+      "title": "Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
+      "date": "Tue, 29 Dec 2026 18:22:50 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
-      "link": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
-      "date": "Tue, 29 Dec 2026 14:51:06 +0000"
+      "title": "German police identify suspect in building collapse that killed 2",
+      "link": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2",
+      "date": "Tue, 29 Dec 2026 18:21:34 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Fresh plea in FCC seeks to declare Punjab Local Govt Act unconstitutional over devolution",
-      "link": "https://www.dawn.com/news/2054575/fresh-plea-in-fcc-seeks-to-declare-punjab-local-govt-act-unconstitutional-over-devolution",
-      "date": "Tue, 29 Dec 2026 19:50:45 +0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Hong Kong showcases heavy-lift cargo drones as part of low-altitude economy push",
-      "link": "https://www.scmp.com/news/hong-kong/transport/article/3379712/hong-kong-showcases-heavy-lift-cargo-drones-part-low-altitude-economy-push",
-      "date": "Tue, 29 Dec 2026 14:50:10 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "2026 Drone Firsts: Swarms, Airborne Assault And Casualty Evacuation",
-      "link": "https://www.forbes.com/sites/davidhambling/2026/12/29/2026-drone-firsts-swarms-airborne-assault-and-casualty-evacuation/",
-      "date": "Tue, 29 Dec 2026 09:47:56 -0500"
+      "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+      "link": "https://www.dawn.com/news/2054591/sheikh-hasinas-failed-return-threatens-indias-bangladesh-reset",
+      "date": "Tue, 29 Dec 2026 23:17:30 +0500"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Rubio faces new spotlight after Cuba strikes: Join the live discussion",
-      "link": "https://thehill.com/homenews/campaign/fight-for-2028/6305631-marco-rubio-cuba-strikes-gop-2028-live-discussion/",
-      "date": "Tue, 29 Dec 2026 14:47:32 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 14:41:51 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "New Team Linked To Yankees’ $325 Million Superstar During Lockout Hoax",
-      "link": "https://www.forbes.com/sites/peterchawaga/2026/12/29/new-team-linked-to-yankees-325-million-superstar-during-lockout-hoax/",
-      "date": "Tue, 29 Dec 2026 09:41:11 -0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "South Africa beat England by 191 runs in second Test to level the series",
-      "link": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 14:39:27 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Tecnoquímicas invertirá $23.965 millones en la rehabilitación de 19 sedes educativas afectadas por el terremoto en Cauca y Valle del Cauca",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/tecnoquimicas-invertira-23-965-millones-en-la-rehabilitacion-de-19-sedes-educativas-afectadas-por-el-terremoto-en-cauca-y-valle-del-cauca-3612489",
-      "date": "2026-12-29T09:34:52-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Armada Nacional salva a tres adultos y una menor que eran arrastrados hacia mar abierto en Santa Marta en horas de la noche",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/armada-nacional-salva-a-tres-adultos-y-una-menor-que-eran-arrastrados-hacia-mar-abierto-en-santa-marta-en-horas-de-la-noche-3612488",
-      "date": "2026-12-29T09:31:33-05:00"
+      "title": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+      "link": "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/",
+      "date": "Tue, 29 Dec 2026 18:16:50 +0000"
     },
     {
       "fuente": "Dawn",
@@ -185,143 +81,247 @@
       "tipo": "noticia",
       "title": "Bangladesh summons Indian envoy over ousted Sheikh Hasina’s 'staged' return bid",
       "link": "https://www.dawn.com/news/2054539/bangladesh-summons-indian-envoy-over-ousted-sheikh-hasinas-staged-return-bid",
-      "date": "Tue, 29 Dec 2026 19:28:43 +0500"
+      "date": "Tue, 29 Dec 2026 23:16:29 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¿Qué se sabe del estado de salud de José Antonio Hurtado? Periodista herido durante un atentado en el que murió uno de sus escoltas en Arauca",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/que-se-sabe-del-estado-de-salud-de-jose-antonio-hurtado-periodista-herido-durante-un-atentado-en-el-que-murio-uno-de-sus-escoltas-en-arauca-3612542",
+      "date": "2026-12-29T13:15:59-05:00"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "The Pacific Highway: The global fight against the cartels",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3373089/the-pacific-highway-the-global-fight-against-the-cartels",
+      "date": "Wed, 30 Dec 2026 07:15:12 +1300"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Watch live: UN Security Council weighs fallout from US strikes on Cuba",
-      "link": "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/",
-      "date": "Tue, 29 Dec 2026 14:27:51 +0000"
+      "title": "Ensure, other Abbott products recalled over possible spoilage",
+      "link": "https://thehill.com/business/6305171-abbott-products-ensure-recalled-spoilage/",
+      "date": "Tue, 29 Dec 2026 18:11:01 +0000"
     },
     {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
-      "link": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-      "date": "Tue, 29 Dec 2026 14:26:03 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
+      "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "The Imminent Threat Is Inside the Oval",
-      "link": "https://www.thebulwark.com/p/the-imminent-threat-is-inside-the-oval-trump-cuba-impeachment",
-      "date": "Tue, 29 Dec 2026 14:25:58 GMT"
+      "title": "Harris urges Democrats to hold Trump accountable for Cuba strikes",
+      "link": "https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/",
+      "date": "Tue, 29 Dec 2026 18:06:54 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Videos de la emergencia en la costa de Nariño por inundaciones e incremento de mareas que destruyeron 27 casas: gobernador declaró 'calamidad pública'",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/videos-de-la-emergencia-en-la-costa-de-narino-por-inundaciones-e-incremento-de-mareas-que-destruyeron-27-casas-gobernador-declaro-calamidad-publica-3612501",
+      "date": "2026-12-29T13:03:00-05:00"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-      "link": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 14:24:30 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Netflix’s Best New Show Has Dual 100% Rotten Tomatoes Scored Seasons",
-      "link": "https://www.forbes.com/sites/paultassi/2026/12/29/netflixs-best-new-show-has-dual-100-rotten-tomatoes-scored-seasons/",
-      "date": "Tue, 29 Dec 2026 09:18:25 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "The O-1A For Tech Founders: How To Build A Case When You Control The Company",
-      "link": "https://www.forbes.com/sites/forbesbooksauthors/2026/12/29/the-o-1a-for-tech-founders-how-to-build-a-case-when-you-control-the-company/",
-      "date": "Tue, 29 Dec 2026 09:15:00 -0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Taipei alarmed after Trump describes Taiwan as part of China",
-      "link": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256",
-      "date": "Tue, 29 Dec 2026 14:05:21 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "The inauspicious eye: three faiths, one diagnosis",
-      "link": "https://www.spectator.com.au/2026/12/the-inauspicious-eye-three-faiths-one-diagnosis/",
-      "date": "Tue, 29 Dec 2026 14:00:38 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
-      "date": "Tue, 29 Dec 2026 14:00:15 +0000"
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 18:01:22 +0000"
     },
     {
       "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "The 'neuralyzer effect': Making Israelis forget the Kaplan protests - opinion",
-      "link": "https://www.jpost.com/opinion/article-919470",
-      "date": "Tue, 29 Dec 2026 14:00:00 GMT"
+      "title": "The collapse of the Islamic Republic's military doctrine in Iraq - opinion",
+      "link": "https://www.jpost.com/opinion/article-919564",
+      "date": "Tue, 29 Dec 2026 18:00:00 GMT"
     },
     {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions | The wRap",
-      "link": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
-      "date": "Tue, 29 Dec 2026 22:00:00 +0800"
+      "title": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
+      "link": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+      "date": "Tue, 29 Dec 2026 22:56:29 +0500"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Trump is bombing Cuba to save his presidency",
-      "link": "https://www.middleeasteye.net/opinion/trump-bombing-cuba-save-his-presidency",
-      "date": "Tue, 29 Dec 2026 13:58:01 +0000"
+      "title": "Hafizabad wheat scandal caused a loss of Rs6bn to national exchequer, NA panel told",
+      "link": "https://www.dawn.com/news/2054584/hafizabad-wheat-scandal-caused-a-loss-of-rs6bn-to-national-exchequer-na-panel-told",
+      "date": "Tue, 29 Dec 2026 22:54:59 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "World powers urge US to halt Cuba strikes at emergency UN Security Council session",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+      "date": "Tue, 29 Dec 2026 17:48:20 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 13:49:17 +0000"
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 17:43:02 +0000"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Screw It. Impeach Him.",
+      "link": "https://www.thebulwark.com/p/screw-it-impeach-him-trump",
+      "date": "Tue, 29 Dec 2026 17:35:57 GMT"
+    },
+    {
+      "fuente": "The Moscow Times Opinion",
+      "region": "Rusia",
+      "tipo": "opinion",
+      "title": "Trump's Strikes on Cuba Echo All the Way to Moscow",
+      "link": "https://www.themoscowtimes.com/2026/12/29/trumps-strikes-on-cuba-echo-all-the-way-to-moscow-a812638",
+      "date": "Tue, 29 Dec 2026 17:34:02 GMT"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "India's proposed GI law overhaul to pave the way for a pact with the EU",
-      "link": "https://www.business-standard.com/economy/news/india-s-proposed-gi-law-overhaul-to-pave-the-way-for-a-pact-with-the-eu-126122901007_1.html",
-      "date": "Tue, 29 Dec 2026 19:13:39 +0530"
+      "title": "Fijan tarifas del transporte público en Bucaramanga y su área metropolitana para 2027: así quedaron",
+      "link": "https://www.eltiempo.com/colombia/santander/fijan-tarifas-del-transporte-publico-en-bucaramanga-y-su-area-metropolitana-para-2027-asi-quedaron-3612546",
+      "date": "2026-12-29T12:31:10-05:00"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Over 100 international law experts condemn US attack on Cuba as ‘act of aggression’",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-international-law-experts-condemn-us-attack-cuba-act-aggression",
-      "date": "Tue, 29 Dec 2026 13:42:46 +0000"
+      "title": "Yemeni government forces say they have ‘neutralised’ 863 Houthi fighters",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters",
+      "date": "Tue, 29 Dec 2026 17:27:09 +0000"
     },
     {
-      "fuente": "ABC News Australia",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Mujer señalada de atropellar a un perro en Cúcuta desató indignación al pedir que no lo humanizaran: 'Dejen de humanizar las cosas'",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/mujer-supuestamente-atropello-a-un-perro-en-cucuta-y-desato-indignacion-al-pedir-que-no-lo-humanizaran-no-es-un-ser-humano-3612543",
+      "date": "2026-12-29T12:26:29-05:00"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates",
+      "link": "https://www.premiumtimesng.com/news/top-news/935547-2027-adc-appeals-leadership-judgement-at-supreme-court-warns-inec-against-delisting-candidates.html",
+      "date": "Tue, 29 Dec 2026 17:17:42 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "2027 Budget: Tinubu promises more student loans, vocational training",
+      "link": "https://www.premiumtimesng.com/news/top-news/935545-2027-budget-tinubu-promises-more-student-loans-vocational-training.html",
+      "date": "Tue, 29 Dec 2026 17:13:26 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 17:04:51 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Tinubu proposes raising tax-free income threshold to N1.2 million, cutting corporate tax to 25%",
+      "link": "https://www.premiumtimesng.com/business/business-news/935542-tinubu-proposes-raising-tax-free-income-threshold-to-n1-2-million-cutting-corporate-tax-to-25.html",
+      "date": "Tue, 29 Dec 2026 17:04:14 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump Is the Real Imminent Threat | Morning Shots",
+      "link": "https://www.thebulwark.com/p/trump-is-the-real-imminent-threat",
+      "date": "Tue, 29 Dec 2026 17:04:14 GMT"
+    },
+    {
+      "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Pope Leo welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158",
-      "date": "Tue, 29 Dec 2026 13:37:38 +0000"
+      "title": "The Pacific Highway: The global fight against the cartels",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3373089/the-pacific-highway-the-global-fight-against-the-cartels",
+      "date": "Wed, 30 Dec 2026 06:02:01 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "NZ ethnographer and filmmaker works on info flow to combat sorcery violence in PNG",
+      "link": "https://www.rnz.co.nz/news/pacific/3382891/nz-ethnographer-and-filmmaker-works-on-info-flow-to-combat-sorcery-violence-in-png",
+      "date": "Wed, 30 Dec 2026 06:02:01 +1300"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "How motorists can register for FG’s ethanol-blended petrol trial – NMDPRA",
+      "link": "https://www.premiumtimesng.com/business/business-news/935540-how-motorists-can-register-for-fgs-ethanol-blended-petrol-trial-nmdpra.html",
+      "date": "Tue, 29 Dec 2026 16:58:36 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli forces shell and open fire on two southern Lebanese towns",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns",
-      "date": "Tue, 29 Dec 2026 13:37:17 +0000"
+      "title": "After Gaza exposes manpower limits, Israel plans army of robots to replace soldiers in combat",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/after-gaza-exposes-manpower-limits-israel-plans-army-robots-replace",
+      "date": "Tue, 29 Dec 2026 16:56:26 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trump says Iran ‘desperate’ for war to end, blames Democrats for obstructing deal",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal",
+      "date": "Tue, 29 Dec 2026 16:54:37 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Admiralty MTR flashes ‘station closed’ and fire alert, but trains run as normal",
+      "link": "https://www.scmp.com/news/hong-kong/transport/article/3379723/admiralty-mtr-flashes-station-closed-and-fire-alert-trains-run-normal",
+      "date": "Tue, 29 Dec 2026 16:52:30 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+      "date": "Tue, 29 Dec 2026 16:51:25 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 16:47:17 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iraq orders 2 armed groups to sever ties with Iran-backed militia: What to know",
+      "link": "https://www.al-monitor.com/originals/2026/12/iraq-orders-2-armed-groups-sever-ties-iran-backed-militia-what-know",
+      "date": "2026-12-29T11:35:38-0500"
     }
   ],
   "feeds_status": [
