@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T07:00:34.935Z",
+  "generated": "2026-12-29T09:42:00.475Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
@@ -7,97 +7,289 @@
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Tianqi Lithium raises Albemarle supply cap as China battles battery industry overcapacity",
-      "link": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
-      "date": "Tue, 29 Dec 2026 07:00:09 +0000"
+      "title": "CUHK launches AI platform to boost gut health research and find better probiotics",
+      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
+      "date": "Tue, 29 Dec 2026 09:39:21 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Salman hits back at ECB chief over big-money signings by PSL",
-      "link": "https://www.dawn.com/news/2054415/salman-hits-back-at-ecb-chief-over-big-money-signings-by-psl",
-      "date": "Tue, 29 Dec 2026 11:59:29 +0500"
+      "title": "Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz",
+      "link": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
+      "date": "Tue, 29 Dec 2026 14:38:05 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
+      "link": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
+      "date": "Tue, 29 Dec 2026 14:35:12 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Temblor hoy en Colombia | Sismo de magnitud 4,4 en Los Santos, Santander, la madrugada del martes 29 de diciembre: epicentro, profundidad y detalles",
+      "link": "https://www.eltiempo.com/colombia/santander/temblor-hoy-en-colombia-sismo-de-magnitud-4-4-en-los-santos-santander-la-madrugada-del-martes-29-de-diciembre-epicentro-profundidad-y-detalles-3612431",
+      "date": "2026-12-29T04:30:21-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Shadab to lead Islamabad United again in PSL 12",
+      "link": "https://www.dawn.com/news/2054554/shadab-to-lead-islamabad-united-again-in-psl-12",
+      "date": "Tue, 29 Dec 2026 14:29:58 +0500"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Pastor Bolaji: Obinna breaks silence after release, launches $25,000 GoFundMe",
+      "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/935424-pastor-bolaji-obinna-breaks-silence-after-release-launches-25000-gofundme.html",
+      "date": "Tue, 29 Dec 2026 09:29:38 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan and China Expand Cultural Cooperation with New Center in Astana",
+      "link": "https://astanatimes.com/2026/12/kazakhstan-and-china-expand-cultural-cooperation-with-new-center-in-astana/",
+      "date": "2026-12-29T09:27:05Z"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Superhero efforts' from firefighters as SA survives another day of catastrophic danger",
+      "link": "https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640",
+      "date": "Tue, 29 Dec 2026 09:26:31 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "How the Philippines’ Sabah claim costs its citizens legal help",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379651/how-philippines-sabah-claim-costs-its-citizens-legal-help",
-      "date": "Tue, 29 Dec 2026 06:59:14 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Pakistan monitors developments in Cuba as Havana remains defiant despite threats of further US attacks",
-      "link": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks",
-      "date": "Tue, 29 Dec 2026 11:57:42 +0500"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Atiku Mourns Imo Plane Crash Victims, Prays for Survivor",
-      "link": "https://allafrica.com/stories/202612290152.html",
-      "date": "Tue, 29 Dec 2026 06:52:07 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Imo Crash - Four Crew Members Killed, Female Co-Pilot Rescued - Keyamo",
-      "link": "https://allafrica.com/stories/202612290153.html",
-      "date": "Tue, 29 Dec 2026 06:52:07 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Nigeria: Ethanol Petrol - Uncertainty As Govt Begins 6-Month Pilot in Lagos, Abuja",
-      "link": "https://allafrica.com/stories/202612290151.html",
-      "date": "Tue, 29 Dec 2026 06:52:06 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Somalia: Somali Security Adviser Meets Turkish Defence Industries Chief in Mogadishu",
-      "link": "https://allafrica.com/stories/202612290149.html",
-      "date": "Tue, 29 Dec 2026 06:52:05 GMT"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "BON Awards 2026: ‘The Herd’ dominates as Scarlet Gomez, Bucci Franklin win big (FULL LIST)",
-      "link": "https://www.premiumtimesng.com/entertainment/nollywood/935380-bon-awards-2026-the-herd-dominates-as-scarlet-gomez-bucci-franklin-win-big-full-list.html",
-      "date": "Tue, 29 Dec 2026 06:50:10 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "How aircraft going to pick Jay-Jay Okocha, other dignitaries crashed in Imo – ex-NNPC official",
-      "link": "https://www.premiumtimesng.com/business/business-news/935384-how-aircraft-going-to-pick-jay-jay-okocha-other-dignitaries-crashed-in-imo-ex-nnpc-official.html",
-      "date": "Tue, 29 Dec 2026 06:43:53 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "No new wars, says Albanese",
-      "link": "https://www.spectator.com.au/2026/12/no-new-wars-says-albanese/",
-      "date": "Tue, 29 Dec 2026 06:34:46 +0000"
+      "title": "Repeat offender jailed 10 weeks over HK$10,000 Wang Fuk Court fire relief scam",
+      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379669/repeat-offender-jailed-10-weeks-over-hk10000-wang-fuk-court-fire-relief-scam",
+      "date": "Tue, 29 Dec 2026 09:17:11 +0000"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-      "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 06:31:25 +0000"
+      "title": "Seven killed as ethnic violence flares in India’s Manipur",
+      "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 09:17:09 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Gunmen kill 21 in Zamfara a day before APC’s presidential campaign there",
+      "link": "https://www.premiumtimesng.com/news/top-news/935420-gunmen-kill-21-in-zamfara-a-day-before-apcs-presidential-campaign-there.html",
+      "date": "Tue, 29 Dec 2026 09:14:19 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Cuban strikes a 'real throwback' to US imperialism a century ago - expert",
+      "link": "https://www.rnz.co.nz/news/world/3382806/cuban-strikes-a-real-throwback-to-us-imperialism-a-century-ago-expert",
+      "date": "Tue, 29 Dec 2026 22:10:18 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+      "link": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 09:08:44 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Dozens killed, scores injured in Niger trailer crash",
+      "link": "https://www.premiumtimesng.com/regional/north-central/935417-dozens-killed-scores-injured-in-niger-trailer-crash.html",
+      "date": "Tue, 29 Dec 2026 09:05:50 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 09:05:38 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Middle East Eye's picks of the year 2026",
+      "link": "https://www.middleeasteye.net/news/middle-east-eye-picks-year-2026",
+      "date": "Tue, 29 Dec 2026 09:00:29 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Cuba strikes underline a Trump return to quasi‑feudal imperialism in Latin America",
+      "link": "https://www.rappler.com/world/latin-america/cuba-strikes-trump-quasi-feudal-imperialism-latin-america/",
+      "date": "Tue, 29 Dec 2026 17:00:00 +0800"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Police arrest 18 suspects over kidnapping, fuel theft, other crimes in Niger",
+      "link": "https://www.premiumtimesng.com/regional/north-central/935415-police-arrest-18-suspects-over-kidnapping-fuel-theft-other-crimes-in-niger.html",
+      "date": "Tue, 29 Dec 2026 08:57:42 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report",
+      "link": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
+      "date": "Tue, 29 Dec 2026 13:56:22 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+      "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+      "date": "Tue, 29 Dec 2026 08:46:24 +0000"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan’s IT Exports Grow 45-Fold in Six Years",
+      "link": "https://astanatimes.com/2026/12/kazakhstans-it-exports-grow-45-fold-in-six-years/",
+      "date": "2026-12-29T08:36:25Z"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
+      "link": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776",
+      "date": "Tue, 29 Dec 2026 08:31:45 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Cuba strikes show gloves are off in US imperial ambitions",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3379624/cuba-strikes-show-gloves-are-us-imperial-ambitions",
+      "date": "Tue, 29 Dec 2026 08:30:06 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Police search for Peter Matiu-Webby last seen on Christmas morning",
+      "link": "https://www.rnz.co.nz/news/regions_auckland/3382808/police-search-for-peter-matiu-webby-last-seen-on-christmas-morning",
+      "date": "Tue, 29 Dec 2026 21:24:06 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Police hunt 3 suspects over metal pipe attack on elderly woman after toilet row",
+      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379664/police-hunt-3-suspects-over-metal-pipe-attack-elderly-woman-after-toilet-row",
+      "date": "Tue, 29 Dec 2026 08:23:14 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "‘Patay ang hanapbuhay’: Pamarawan fishers hit by Super El Niño, bay projects",
+      "link": "https://www.rappler.com/people/human-interest/bulacan-isla-pamarawan-fishers-super-el-nino-bay-projects/",
+      "date": "Tue, 29 Dec 2026 16:15:00 +0800"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Victoria 'got lucky' in catastrophic conditions with minimal fire damage",
+      "link": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584",
+      "date": "Tue, 29 Dec 2026 08:13:29 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Africa: African Leaders, Activists Reject U.S. Threat of Invasion of Cuba",
+      "link": "https://allafrica.com/stories/202612290167.html",
+      "date": "Tue, 29 Dec 2026 08:00:59 GMT"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Nigeria: Xejet Embraer ERJ145 Crashes in Owerri, Four Confirmed Dead, One Rescued Alive",
+      "link": "https://allafrica.com/stories/202612290166.html",
+      "date": "Tue, 29 Dec 2026 08:00:09 GMT"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "TAPOS NA; SIMULA NA | Ang boto ng Bangsamoro",
+      "link": "https://www.rappler.com/video/documentaries/bangsamoro-parliamentary-elections-barmm-2026/",
+      "date": "Tue, 29 Dec 2026 15:57:30 +0800"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Cote d'Ivoire: Côte d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
+      "link": "https://allafrica.com/stories/202612290165.html",
+      "date": "Tue, 29 Dec 2026 07:55:44 GMT"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 07:52:57 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Israel is not the Netanyahu's playtoy, it's time to put an end to this monster he created - opinion",
+      "link": "https://www.jpost.com/opinion/article-919653",
+      "date": "Tue, 29 Dec 2026 07:49:30 GMT"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "South Korean parliament approves expanded naval mission near Hormuz",
+      "link": "https://www.al-monitor.com/originals/2026/12/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
+      "date": "2026-12-29T02:46:32-0500"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Nigeria: Economists Seek Food Import Waiver Sustenance, Local Manufacturing to Curb Inflation",
+      "link": "https://allafrica.com/stories/202612290163.html",
+      "date": "Tue, 29 Dec 2026 07:42:31 GMT"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Pico y placa en Cali para este martes 29 de diciembre de 2026: consulte las restricciones y los horarios de la medida",
+      "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-este-martes-29-de-diciembre-de-2026-consulte-las-restricciones-y-los-horarios-de-la-medida-3612301",
+      "date": "2026-12-29T02:30:00-05:00"
     },
     {
       "fuente": "RNZ",
@@ -105,223 +297,31 @@
       "tipo": "noticia",
       "title": "Pud-loving punters delighted by gargantuan pavlova",
       "link": "https://www.rnz.co.nz/news/business/3382803/pud-loving-punters-delighted-by-gargantuan-pavlova",
-      "date": "Tue, 29 Dec 2026 19:30:50 +1300"
+      "date": "Tue, 29 Dec 2026 20:29:34 +1300"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "'Staged event': Bangladesh raises concern over possible India role in Sheikh Hasina's return bid",
-      "link": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-sheikh-hasinas-return-bid",
-      "date": "Tue, 29 Dec 2026 11:27:59 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-      "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 06:25:22 +0000"
-    },
-    {
-      "fuente": "Confidencial",
+      "fuente": "El Tiempo",
       "region": "LATAM",
-      "tipo": "opinion",
-      "title": "La cuenta regresiva de la crisis del murillismo en 2027",
-      "link": "https://confidencial.digital/opinion/la-cuenta-regresiva-de-la-crisis-del-murillismo-en-2027/",
-      "date": "Tue, 29 Dec 2026 06:15:00 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
       "tipo": "noticia",
-      "title": "UnionDigital customers lose banking access during Christmas",
-      "link": "https://www.rappler.com/business/uniondigital-bank-outage-christmas/",
-      "date": "Tue, 29 Dec 2026 14:10:28 +0800"
+      "title": "Rescatan a mujer secuestrada durante 21 días en zona rural de Entrerríos, Antioquia: captores exigían $1.000 millones a su familia por liberarla",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/rescatan-a-mujer-secuestrada-durante-21-dias-en-zona-rural-de-entrerrios-antioquia-captores-exigian-1-000-millones-a-su-familia-por-liberarla-3612429",
+      "date": "2026-12-29T02:11:46-05:00"
     },
     {
-      "fuente": "ABC News Australia",
+      "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Jet ski driver arrested after crash seriously injures two people",
-      "link": "https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282",
-      "date": "Tue, 29 Dec 2026 06:03:53 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "‘Stop using my name’: Awoniyi warns supporters against attacking Ilorin Emir",
-      "link": "https://www.premiumtimesng.com/news/top-news/935377-stop-using-my-name-awoniyi-warns-supporters-against-attacking-ilorin-emir.html",
-      "date": "Tue, 29 Dec 2026 06:00:44 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Man arrested on suspected drug offences after 32-year-old collapses in flat",
-      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379648/german-man-arrested-suspected-drug-offences-after-younger-man-collapses-flat",
-      "date": "Tue, 29 Dec 2026 05:51:57 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
-      "link": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
-      "date": "Tue, 29 Dec 2026 05:47:26 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Trump is bungling Cold War II",
-      "link": "https://unherd.com/2026/12/trump-is-bungling-cold-war-ii/?edition=us",
-      "date": "Tue, 29 Dec 2026 05:46:12 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 05:45:00 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "3 killed as Gilgit-Baltistan remains paralysed due to heavy snowfall",
-      "link": "https://www.dawn.com/news/2054425/3-killed-as-gilgit-baltistan-remains-paralysed-due-to-heavy-snowfall",
-      "date": "Tue, 29 Dec 2026 10:41:14 +0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Families left in lurch after suspicious fire destroys childcare centre",
-      "link": "https://www.abc.net.au/news/2026-12-29/families-gather-after-canberra-childcare-centre-destroyed/107542600",
-      "date": "Tue, 29 Dec 2026 05:37:33 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Live: AFL tributes flow for 'most loved' Hawks player Jarman Impey",
-      "link": "https://www.abc.net.au/news/2026-12-29/jarman-impey-tributes-after-boating-death-on-murray-river/107543176",
-      "date": "Tue, 29 Dec 2026 05:33:02 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Firebugs could be forced to pay cost of firefighting efforts",
-      "link": "https://www.abc.net.au/news/2026-12-29/fire-bugs-could-be-forced-to-pay-cost-of-firefighting-efforts/107543044",
-      "date": "Tue, 29 Dec 2026 05:27:18 +0000"
+      "title": "Call to standardise bridge building to cut costs for councils",
+      "link": "https://www.rnz.co.nz/news/community/3382807/call-to-standardise-bridge-building-to-cut-costs-for-councils",
+      "date": "Tue, 29 Dec 2026 20:11:26 +1300"
     },
     {
       "fuente": "Astana Times",
       "region": "Asia central",
       "tipo": "noticia",
-      "title": "Central Asia’s Investment Ambitions Need Energy Security",
-      "link": "https://astanatimes.com/2026/12/central-asias-investment-ambitions-need-energy-security/",
-      "date": "2026-12-29T05:25:33Z"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Thousands march in Havana to condemn US military strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 05:22:18 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "ABS-CBN gets SEC nod for its P6-B rescue, but P2-B remains unpaid",
-      "link": "https://www.rappler.com/business/abs-cbn-gets-sec-nod-six-billion-peso-rescue-two-remains-unpaid/",
-      "date": "Tue, 29 Dec 2026 13:17:36 +0800"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Inflation outlook: Food prices, weak winter sowing cloud 2027 outlook",
-      "link": "https://www.business-standard.com/economy/news/inflation-outlook-food-prices-weak-winter-sowing-cloud-2027-outlook-126122900174_1.html",
-      "date": "Tue, 29 Dec 2026 10:38:05 +0530"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Homicide investigation launched: One dead, one injured near Ohakune",
-      "link": "https://www.rnz.co.nz/news/regional/3379479/homicide-investigation-launched-one-dead-one-injured-near-ohakune",
-      "date": "Tue, 29 Dec 2026 18:06:32 +1300"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "2026 marks a new era of climate governance…or is it?",
-      "link": "https://www.rappler.com/voices/thought-leaders/2026-new-era-climate-governance/",
-      "date": "Tue, 29 Dec 2026 13:00:00 +0800"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-      "date": "2026-12-28T23:46:29-0500"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Four dead, one injured as aircraft crashes in Imo",
-      "link": "https://www.premiumtimesng.com/business/business-news/935370-four-dead-one-injured-as-aircraft-crashes-in-imo.html",
-      "date": "Tue, 29 Dec 2026 04:44:45 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Central Asia Emerges as Key Destination for Eurasian and Asian Investment",
-      "link": "https://astanatimes.com/2026/12/central-asia-emerges-as-key-destination-for-eurasian-and-asian-investment/",
-      "date": "2026-12-29T04:41:37Z"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "West Melton fire: Hundreds of hotspots targeted, as dry conditions loom",
-      "link": "https://www.rnz.co.nz/news/regional/3382253/west-melton-fire-hundreds-of-hotspots-targeted-as-dry-conditions-loom",
-      "date": "Tue, 29 Dec 2026 17:39:42 +1300"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "Indian refiners boost duty-free sugar imports after global prices slump",
-      "link": "https://www.business-standard.com/economy/news/indian-refiners-boosts-duty-free-sugar-imports-after-global-prices-slump-126122900153_1.html",
-      "date": "Tue, 29 Dec 2026 10:08:55 +0530"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Good news on Ōamaru water tests, but boil-water notice still in place",
-      "link": "https://www.rnz.co.nz/news/regions_otago/3382802/good-news-on-oamaru-water-tests-but-boil-water-notice-still-in-place",
-      "date": "Tue, 29 Dec 2026 17:38:30 +1300"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Greene says Trump has 'blown it' for future of GOP, calls him 'complete narcissist'",
-      "link": "https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/",
-      "date": "Tue, 29 Dec 2026 04:17:27 +0000"
+      "title": "Kazakhstan Reports Growth Across Key Economic Sectors in 2026",
+      "link": "https://astanatimes.com/2026/12/kazakhstan-reports-growth-across-key-economic-sectors-in-2026/",
+      "date": "2026-12-29T07:07:03Z"
     }
   ],
   "feeds_status": [
