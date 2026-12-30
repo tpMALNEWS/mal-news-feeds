@@ -1,23 +1,287 @@
 {
-  "generated": "2026-12-30T00:31:50.347Z",
+  "generated": "2026-12-30T03:42:33.101Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "National Assembly panel proposes 15-year agriculture plan",
+      "link": "https://www.dawn.com/news/2054676/national-assembly-panel-proposes-15-year-agriculture-plan",
+      "date": "Wed, 30 Dec 2026 08:38:19 +0500"
+    },
+    {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million",
-      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
-      "date": "Wed, 30 Dec 2026 00:30:07 +0000"
+      "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+      "date": "Wed, 30 Dec 2026 03:36:22 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Situationer: Industrial tariff cut: At whose cost?",
+      "link": "https://www.dawn.com/news/2054717/situationer-industrial-tariff-cut-at-whose-cost",
+      "date": "Wed, 30 Dec 2026 08:32:25 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Trump pressured to justify Cuba attack as US vows to drive out communism",
+      "link": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/",
+      "date": "Wed, 30 Dec 2026 11:22:43 +0800"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
+      "link": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
+      "date": "Wed, 30 Dec 2026 03:20:08 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Islamabad serves as ‘mediator of choice’ in major disputes: envoy",
+      "link": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy",
+      "date": "Wed, 30 Dec 2026 08:18:11 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Video | Emergencia por incendio en Manizales dejó varias familias afectadas y graves daños en viviendas que fueron alcanzadas por la conflagración",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/video-emergencia-por-incendio-en-manizales-dejo-varias-familias-afectadas-y-graves-danos-en-viviendas-que-fueron-alcanzadas-por-la-conflagracion-3612436",
+      "date": "2026-12-29T22:12:19-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Industry itself to repay relief debt: Awais",
+      "link": "https://www.dawn.com/news/2054719/industry-itself-to-repay-relief-debt-awais",
+      "date": "Wed, 30 Dec 2026 08:05:38 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Where to catch the fireworks in your city this New Year's Eve",
+      "link": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932",
+      "date": "Wed, 30 Dec 2026 03:02:07 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+      "link": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+      "date": "Wed, 30 Dec 2026 03:00:16 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 02:59:33 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "South Korea’s first home-grown helicopter missile flies closer to deployment",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3379749/south-koreas-first-home-grown-helicopter-missile-flies-closer-deployment",
+      "date": "Wed, 30 Dec 2026 02:52:23 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump Is Daring Congress to End His Presidency",
+      "link": "https://www.thebulwark.com/p/trump-is-daring-congress-to-end-his",
+      "date": "Wed, 30 Dec 2026 02:48:00 GMT"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "WNBL insists it is not affected by recent refereeing controversies",
+      "link": "https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324",
+      "date": "Wed, 30 Dec 2026 02:37:31 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Haley criticizes President Trump for military strikes against Cuba",
+      "link": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+      "date": "Wed, 30 Dec 2026 02:31:33 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 02:30:36 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
+      "link": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/",
+      "date": "Wed, 30 Dec 2026 02:30:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "EV company urges customers to ground trucks after charging station fire",
+      "link": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
+      "date": "Wed, 30 Dec 2026 02:27:31 +0000"
     },
     {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Inmate shot dead after reported American Samoa prison incident",
-      "link": "https://www.rnz.co.nz/news/pacific/3383331/inmate-shot-dead-after-reported-american-samoa-prison-incident",
-      "date": "Wed, 30 Dec 2026 13:28:08 +1300"
+      "title": "El Niño prompts water warnings after three drownings since Christmas Eve",
+      "link": "https://www.rnz.co.nz/news/environment_climate/3383699/el-nino-prompts-water-warnings-after-three-drownings-since-christmas-eve",
+      "date": "Wed, 30 Dec 2026 15:26:43 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 02:19:40 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "SmackDown Goes Back To 3 Hours On New Year's Day, And WWE Is Still Wasting Cody Rhodes' Time With Baron Corbin",
+      "link": "https://www.forbes.com/sites/brianmazique/2026/12/29/smackdown-goes-back-to-3-hours-on-new-years-day-and-wwe-is-still-wasting-cody-rhodes-time-with-baron-corbin/",
+      "date": "Tue, 29 Dec 2026 21:14:44 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump says Rubio and Cuban government having \"extremely good talks\"",
+      "link": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+      "date": "Wed, 30 Dec 2026 02:11:17 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The Twist Ending Of ‘Avengers: Doomsday,’ Explained",
+      "link": "https://www.forbes.com/sites/danidiplacido/2026/12/29/the-twist-ending-of-avengers-doomsday-explained/",
+      "date": "Tue, 29 Dec 2026 21:00:39 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Family rescued after kayaks capsize off Yorke Peninsula",
+      "link": "https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840",
+      "date": "Wed, 30 Dec 2026 01:59:46 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Major clean-up lies ahead for West Melton",
+      "link": "https://www.rnz.co.nz/news/regions_canterbury/3382810/major-clean-up-lies-ahead-for-west-melton",
+      "date": "Wed, 30 Dec 2026 14:58:06 +1300"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "North Korea’s Kim calls US strike on Cuba ‘barbaric’ but he has ‘good feelings’ toward Trump",
+      "link": "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/",
+      "date": "Wed, 30 Dec 2026 09:57:44 +0800"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Former White House Lawyer Shreds Trump's Case for War in Cuba (w/ Tess Bridgeman)",
+      "link": "https://www.thebulwark.com/p/former-white-house-lawyer-shreds",
+      "date": "Wed, 30 Dec 2026 01:51:12 GMT"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "2026 in review: the year that was in Pacific news",
+      "link": "https://www.rnz.co.nz/news/pacific/3383515/2026-in-review-the-year-that-was-in-pacific-news",
+      "date": "Wed, 30 Dec 2026 14:43:47 +1300"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Police detain man after attempted armed robbery in New Plymouth",
+      "link": "https://www.rnz.co.nz/news/crime-and-justice/3383580/police-detain-man-after-attempted-armed-robbery-in-new-plymouth",
+      "date": "Wed, 30 Dec 2026 14:40:49 +1300"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
+      "link": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+      "date": "Wed, 30 Dec 2026 01:15:37 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 01:13:25 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Speaking of Cuba … burn your Che T-shirts",
+      "link": "https://www.spectator.com.au/2026/12/speaking-of-cuba-burn-your-che-t-shirts/",
+      "date": "Wed, 30 Dec 2026 00:57:10 +0000"
+    },
+    {
+      "fuente": "Novastan",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "From opera to rap: Gaini Qel on Kazakhstan’s evolving music scene",
+      "link": "https://novastan.org/en/culture-sports/gaini-qel-opera-rap-kazakhstan-music/",
+      "date": "Wed, 30 Dec 2026 00:54:25 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb",
+      "link": "https://www.al-monitor.com/originals/2026/12/democratic-lawmakers-say-israel-should-release-palestinian-us-citizen-hatem",
+      "date": "2026-12-29T19:46:31-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Iraq's Kataib Hezbollah reaffirms backing for arms control pact",
+      "link": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-reaffirms-backing-arms-control-pact",
+      "date": "2026-12-29T19:46:31-0500"
     },
     {
       "fuente": "UnHerd",
@@ -26,14 +290,6 @@
       "title": "The permanent Kwanzaa government",
       "link": "https://unherd.com/2026/12/the-permanent-kwanzaa-government/?edition=us",
       "date": "Wed, 30 Dec 2026 00:15:08 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China’s military build-up raises crisis risk with US and allies, Pentagon warns",
-      "link": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
-      "date": "Wed, 30 Dec 2026 00:14:52 +0000"
     },
     {
       "fuente": "Premium Times",
@@ -66,262 +322,6 @@
       "title": "Will Burnham survive 2027?",
       "link": "https://unherd.com/2026/12/will-burnham-survive/?edition=us",
       "date": "Wed, 30 Dec 2026 00:02:50 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "The hypocrisy of the Epstein panic",
-      "link": "https://unherd.com/2026/12/the-hypocrisy-of-the-epstein-panic/?edition=us",
-      "date": "Wed, 30 Dec 2026 00:01:52 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 00:01:08 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Hundreds of homes evacuated as Hawaii battles large brush fire",
-      "link": "https://www.rnz.co.nz/news/pacific/3383287/hundreds-of-homes-evacuated-as-hawaii-battles-large-brush-fire",
-      "date": "Wed, 30 Dec 2026 13:00:43 +1300"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Japan’s 620-hour language and culture plan for foreigners draws backlash",
-      "link": "https://www.scmp.com/week-asia/people/article/3379680/japans-620-hour-language-and-culture-plan-foreigners-draws-backlash",
-      "date": "Wed, 30 Dec 2026 00:00:25 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Young Chinese officials warned to put party and country ahead of career ambitions",
-      "link": "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions",
-      "date": "Wed, 30 Dec 2026 00:00:20 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Astronauts complete spacewalk to repair ISS cooling system",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 23:58:34 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Manchester City draw at Everton to stumble in Premier League title race",
-      "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 23:52:07 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Diputado del Cauca denunció ataque armado cuando se movilizaba por la vía Panamericana: viajaba con su esposa y esquema de seguridad",
-      "link": "https://www.eltiempo.com/colombia/cali/diputado-del-cauca-denuncio-ataque-armado-cuando-se-movilizaba-por-la-via-panamericana-viajaba-con-su-esposa-y-esquema-de-seguridad-3612598",
-      "date": "2026-12-29T18:51:05-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "¿Qué viene para Nariño tras la declaratoria de calamidad pública por el avance del mar en la costa Pacífica de la región? Las acciones por la erosión",
-      "link": "https://www.eltiempo.com/colombia/cali/que-viene-para-narino-tras-la-declaratoria-de-calamidad-publica-por-el-avance-del-mar-en-la-costa-pacifica-de-la-region-las-acciones-por-la-erosion-3612640",
-      "date": "2026-12-29T18:49:06-05:00"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Impey remembered as 'true leader and one-of-a-kind person'",
-      "link": "https://www.abc.net.au/news/2026-12-30/hawks-power-afl-teammates-remember-jarman-impey/107544702",
-      "date": "Tue, 29 Dec 2026 23:47:16 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The oddest news RNZ covered in 2026",
-      "link": "https://www.rnz.co.nz/news/world/3383205/the-oddest-news-rnz-covered-in-2026",
-      "date": "Wed, 30 Dec 2026 12:38:51 +1300"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Ancient rock art rediscovered with help of AI-equipped drones",
-      "link": "https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940",
-      "date": "Tue, 29 Dec 2026 23:35:46 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "US mission to Riyadh issues security alert to Americans in the Middle East",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east",
-      "date": "Tue, 29 Dec 2026 23:32:16 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "From Nikki Haley to MTG, Republican Frustration With Trump Is Spilling Into Public View",
-      "link": "https://www.thebulwark.com/p/from-nikki-haley-to-mtg-republican",
-      "date": "Tue, 29 Dec 2026 23:30:26 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Trump Signs Bill Giving Pharmacists Medicare Pay To ‘Test And Treat’",
-      "link": "https://www.forbes.com/sites/brucejapsen/2026/12/29/trump-signs-bill-giving-pharmacists-medicare-pay-to-test-and-treat/",
-      "date": "Tue, 29 Dec 2026 18:25:09 -0500"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Central Africa: Eastern DRC - Why International Accountability Must Go Beyond Blaming Rwanda",
-      "link": "https://allafrica.com/stories/202612290503.html",
-      "date": "Tue, 29 Dec 2026 23:22:05 GMT"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Central Africa: How Rwanda Aims to Unlock $1bn in Tourism Revenue",
-      "link": "https://allafrica.com/stories/202612290496.html",
-      "date": "Tue, 29 Dec 2026 23:22:00 GMT"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Te Waihou Blue Spring walk closes for safety, environmental protection",
-      "link": "https://www.rnz.co.nz/news/environment/3383172/te-waihou-blue-spring-walk-closes-for-safety-environmental-protection",
-      "date": "Wed, 30 Dec 2026 12:20:10 +1300"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Talarico among 4 newcomers on Arms Services panel",
-      "link": "https://thehill.com/newsletters/defense-national-security/6307061-talarico-among-4-newcomers-on-arms-services-panel/",
-      "date": "Tue, 29 Dec 2026 23:19:37 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
-      "link": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/",
-      "date": "Tue, 29 Dec 2026 23:12:25 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump holds Shield of the Americas meeting: What to know",
-      "link": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/",
-      "date": "Tue, 29 Dec 2026 23:07:39 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
-      "link": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-      "date": "Tue, 29 Dec 2026 23:05:16 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Senate Democrats unveil Foreign Relations, other committees’ lineup: What to know",
-      "link": "https://www.al-monitor.com/originals/2026/12/senate-democrats-unveil-foreign-relations-other-committees-lineup-what-know",
-      "date": "2026-12-29T18:02:52-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Senate Democrats unveil Foreign Relations, other committees’ lineup: What to know",
-      "link": "https://www.al-monitor.com/originals/2026/12/senate-democrats-unveil-foreign-relations-other-committees-lineup-what-know",
-      "date": "2026-12-29T18:02:52-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Senate Democrats unveil Foreign Relations, other committees’ lineup: What to know",
-      "link": "https://www.al-monitor.com/originals/2026/12/senate-democrats-unveil-foreign-relations-other-committees-lineup-what-know",
-      "date": "2026-12-29T18:02:52-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Senate Democrats unveil Foreign Relations, other committees’ lineup: What to know",
-      "link": "https://www.al-monitor.com/originals/2026/12/senate-democrats-unveil-foreign-relations-other-committees-lineup-what-know",
-      "date": "2026-12-29T18:02:52-0500"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Who Would Spy for Donald Trump’s America?",
-      "link": "https://www.thebulwark.com/p/who-would-spy-for-donald-trumps-america",
-      "date": "Tue, 29 Dec 2026 22:59:22 GMT"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran warns South Korea over decision to expand naval mission near Hormuz",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
-      "date": "Tue, 29 Dec 2026 22:58:18 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports",
-      "date": "Tue, 29 Dec 2026 22:51:38 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Tanker hit by projectile in Strait of Hormuz, UKMTO says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says",
-      "date": "Tue, 29 Dec 2026 22:47:23 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Energy Security In The U.S. Is Up And Down Since The Year 2000",
-      "link": "https://www.forbes.com/sites/ianpalmer/2026/12/29/energy-security-in-the-us-is-up-and-down-since-the-year-2000/",
-      "date": "Tue, 29 Dec 2026 17:42:28 -0500"
     }
   ],
   "feeds_status": [
