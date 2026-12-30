@@ -1,191 +1,143 @@
 {
-  "generated": "2026-12-30T15:38:19.972Z",
+  "generated": "2026-12-30T18:33:27.794Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027",
-      "link": "https://www.middleeasteye.net/opinion/democratic-congress-trump-china-russia-iran-israel-foreign-policy",
-      "date": "Wed, 30 Dec 2026 15:35:01 +0000"
+      "title": "UK family sentenced over 84 dogs kept in ‘filth and squalor’",
+      "link": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor",
+      "date": "Wed, 30 Dec 2026 18:32:01 +0000"
     },
     {
-      "fuente": "Business Standard",
-      "region": "India",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Govt extends foreign asset disclosure deadline to Jan 31; ₹22K cr declared",
-      "link": "https://www.business-standard.com/economy/news/govt-extends-foreign-asset-disclosure-deadline-to-jan-31-22k-cr-declared-126123001223_1.html",
-      "date": "Wed, 30 Dec 2026 20:59:35 +0530"
+      "title": "Is property investing dead? Your 2027 investing questions answered",
+      "link": "https://www.abc.net.au/news/2026-12-31/how-to-learn-to-invest-and-sort-your-super-in-2027/107533858",
+      "date": "Wed, 30 Dec 2026 18:30:00 +0000"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Kano Assembly raises 2027 budget to N1.22 trillion",
-      "link": "https://www.premiumtimesng.com/regional/nwest/935826-kano-assembly-raises-2027-budget-to-n1-22-trillion.html",
-      "date": "Wed, 30 Dec 2026 15:29:15 +0000"
+      "title": "Cuba vows not to 'kneel' before US as Trump touts 'good talks'",
+      "link": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+      "date": "Wed, 30 Dec 2026 18:27:28 +0000"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Medical board says Bushra Bibi facing chronic eye issues, notes overall fitness after limited check-up",
-      "link": "https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up",
-      "date": "Wed, 30 Dec 2026 20:28:53 +0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "SAE recupera apartamento en Medellín que habría sido ocupado irregularmente por hermano del exalcalde Daniel Quintero: investigan contrato de arriendo",
-      "link": "https://www.eltiempo.com/colombia/medellin/sae-recupera-apartamento-en-medellin-que-habria-sido-ocupado-irregularmente-por-hermano-del-exalcalde-daniel-quintero-investigan-contrato-de-arriendo-3612730",
-      "date": "2026-12-30T10:28:00-05:00"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
-      "link": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
-      "date": "Wed, 30 Dec 2026 15:22:15 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "2026 — The year US support for Israel came under scrutiny",
-      "link": "https://www.dawn.com/news/2054790/2026-the-year-us-support-for-israel-came-under-scrutiny",
-      "date": "Wed, 30 Dec 2026 20:22:12 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR",
-      "link": "https://www.dawn.com/news/2054794/services-chiefs-stress-modernising-defence-forces-institutionalising-lessons-from-marka-i-haq-ispr",
-      "date": "Wed, 30 Dec 2026 20:21:06 +0500"
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump Blames Democrats For Siding With Cuba | Command Post",
+      "link": "https://www.thebulwark.com/p/trump-blames-democrats-for-siding",
+      "date": "Wed, 30 Dec 2026 18:24:46 GMT"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Denuncian que dos perros fueron hallados sin vida y colgados de un árbol en Villa de Leyva: piden a las autoridades investigar este caso",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/denuncian-que-dos-perros-fueron-hallados-sin-vida-y-colgados-de-un-arbol-en-villa-de-leyva-piden-a-las-autoridades-investigar-este-caso-3612728",
-      "date": "2026-12-30T10:19:20-05:00"
+      "title": "En estado de embriaguez, influencer protagonizó aparatoso accidente de tránsito en Cartagena: carro que conducía el joven terminó volcado, según DATT",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/en-estado-de-embriaguez-influencer-protagonizo-aparatoso-accidente-de-transito-en-cartagena-carro-que-conducia-el-joven-termino-volcado-segun-datt-3612804",
+      "date": "2026-12-30T13:19:09-05:00"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Jarman Impey lived life in the fast lane but always behaved, friend says",
+      "link": "https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218",
+      "date": "Wed, 30 Dec 2026 18:16:23 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Airline passenger burned after charger catches fire before takeoff",
-      "link": "https://thehill.com/policy/transportation/6307769-united-airlines-passenger-burned-delayed-flight-chicago/",
-      "date": "Wed, 30 Dec 2026 15:16:07 +0000"
+      "title": "Measles cases approaching 10,000 for 2026",
+      "link": "https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/",
+      "date": "Wed, 30 Dec 2026 18:16:23 +0000"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli",
-      "date": "Wed, 30 Dec 2026 15:12:25 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "INEC extends PVC collection deadline by one week",
-      "link": "https://www.premiumtimesng.com/news/top-news/935822-inec-extends-pvc-collection-deadline-by-one-week.html",
-      "date": "Wed, 30 Dec 2026 15:08:08 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-      "link": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 15:08:04 +0000"
-    },
-    {
-      "fuente": "Project Syndicate",
-      "region": "Global",
-      "tipo": "opinion",
-      "title": "Will Poland Tear Up the Road to Prosperity?",
-      "link": "https://www.project-syndicate.org/commentary/poland-roadway-buildout-emblematic-of-successful-development-model-by-slawomir-sierakowski-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en",
-      "date": "Wed, 30 Dec 2026 15:06:03 GMT"
+      "title": "Headline inflation projected to reach up to 10.5pc in December",
+      "link": "https://www.dawn.com/news/2054810/headline-inflation-projected-to-reach-up-to-105pc-in-december",
+      "date": "Wed, 30 Dec 2026 23:15:29 +0500"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Las llaves después del terremoto: el nuevo comienzo de doña Libia y las primeras familias que reciben vivienda temporal en Cali",
-      "link": "https://www.eltiempo.com/colombia/cali/las-llaves-despues-del-terremoto-el-nuevo-comienzo-de-dona-libia-y-las-primeras-familias-que-reciben-vivienda-temporal-en-cali-3612738",
-      "date": "2026-12-30T10:05:41-05:00"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "PM-SETU: Only 118 of 1,000 ITIs approved for upgrade, no funds released",
-      "link": "https://www.business-standard.com/economy/news/pm-setu-only-118-of-1-000-itis-approved-for-upgrade-no-funds-released-126123001197_1.html",
-      "date": "Wed, 30 Dec 2026 20:35:35 +0530"
+      "title": "Daniel Quintero respondió tras procedimiento de la SAE en el que se recuperó apartamento que habría ocupado su hermano en Medellín: 'Tiene contrato'",
+      "link": "https://www.eltiempo.com/colombia/medellin/daniel-quintero-exalcalde-de-medellin-respondio-a-informacion-sobre-apartamento-recuperado-por-la-sae-en-medellin-esto-dijo-3612794",
+      "date": "2026-12-30T13:07:05-05:00"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Lindsay Clancy back in court ahead of second murder trial",
-      "link": "https://thehill.com/homenews/state-watch/6307583-lindsay-clancy-back-in-court-ahead-of-second-murder-trial/",
-      "date": "Wed, 30 Dec 2026 15:03:44 +0000"
+      "title": "How a new federal program could give you $1K in 2027",
+      "link": "https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/",
+      "date": "Wed, 30 Dec 2026 18:06:43 +0000"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "RNZ",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Germany questions legality of US strikes on Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 15:02:12 +0000"
+      "title": "2027 New Year Honours: Seven New Zealanders named Knights and Dames",
+      "link": "https://www.rnz.co.nz/news/community/3386728/2027-new-year-honours-seven-new-zealanders-named-knights-and-dames",
+      "date": "Thu, 31 Dec 2026 07:05:22 +1300"
     },
     {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
+      "fuente": "RNZ",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Llega refuerzo de 180 policías a Barranquilla: buscan enfrentar la ola criminal que ha dejado más de 1.120 homicidios en 2026 en el área metropolitana",
-      "link": "https://www.eltiempo.com/colombia/barranquilla/llega-refuerzo-de-180-policias-a-barranquilla-buscan-enfrentar-la-ola-criminal-que-ha-dejado-mas-de-1-120-homicidios-en-2026-en-el-area-metropolitana-3612741",
-      "date": "2026-12-30T10:01:00-05:00"
+      "title": "Woman who died in Rotorua house fire named",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3387237/woman-who-died-in-rotorua-house-fire-named",
+      "date": "Thu, 31 Dec 2026 07:02:35 +1300"
     },
     {
-      "fuente": "Premium Times",
-      "region": "África",
+      "fuente": "SCMP",
+      "region": "China",
       "tipo": "noticia",
-      "title": "2027: Nigerians may vote before courts resolve disputed nominations",
-      "link": "https://www.premiumtimesng.com/news/headlines/935719-2027-nigerians-may-vote-before-courts-resolve-disputed-nominations.html",
-      "date": "Wed, 30 Dec 2026 15:00:25 +0000"
+      "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+      "date": "Wed, 30 Dec 2026 18:02:03 +0000"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Commercial flights to and from Cuba resume",
+      "link": "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/",
+      "date": "Wed, 30 Dec 2026 18:00:26 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 15:00:00 +0000"
+      "title": "2026 was the year we realised how fragile the economy is",
+      "link": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
+      "date": "Wed, 30 Dec 2026 18:00:00 +0000"
     },
     {
       "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "The battle for ethical journalism is far from lost - opinion",
-      "link": "https://www.jpost.com/opinion/article-919700",
-      "date": "Wed, 30 Dec 2026 15:00:00 GMT"
+      "title": "German honor has many fathers. German disgrace has none – opinion",
+      "link": "https://www.jpost.com/opinion/article-919802",
+      "date": "Wed, 30 Dec 2026 18:00:00 GMT"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Jacky Liang's killing should shame a city that let its police force atrophy",
-      "link": "https://thehill.com/opinion/criminal-justice/6289959-ny-police-understaffing-safety/",
-      "date": "Wed, 30 Dec 2026 15:00:00 +0000"
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Iraq's al-Nujaba movement accepts order to dismantle brigade",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade",
+      "date": "Wed, 30 Dec 2026 17:58:33 +0000"
     },
     {
       "fuente": "Dawn",
@@ -193,135 +145,183 @@
       "tipo": "noticia",
       "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
       "link": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
-      "date": "Wed, 30 Dec 2026 19:54:46 +0500"
+      "date": "Wed, 30 Dec 2026 22:57:53 +0500"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "2 National Guard fighter jets collide on Arizona tarmac",
-      "link": "https://thehill.com/policy/defense/6307719-arizona-national-guard-fighter-jet-collision-tucson/",
-      "date": "Wed, 30 Dec 2026 14:48:25 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Under new management, it's business as usual for Israel's legal violations",
-      "link": "https://www.middleeasteye.net/opinion/under-new-management-its-business-usual-apartheid-israel",
-      "date": "Wed, 30 Dec 2026 14:40:26 +0000"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Trump and Putin Discuss Ukraine War in Phone Call as POW Exchange Continues",
-      "link": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-in-phone-call-as-pow-exchange-continues-a812644",
-      "date": "Wed, 30 Dec 2026 14:37:38 GMT"
-    },
-    {
-      "fuente": "ABC News Australia",
+      "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
-      "link": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568",
-      "date": "Wed, 30 Dec 2026 14:27:46 +0000"
+      "title": "Man dies in hospital after Boxing Day crash in Canterbury",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3387215/man-dies-in-hospital-after-boxing-day-crash-in-canterbury",
+      "date": "Thu, 31 Dec 2026 06:57:42 +1300"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 14:26:40 +0000"
+      "title": "Video | La esquina de Soledad (Atlántico) donde denuncian hasta tres accidentes de tránsito en un mismo día: piden intervención antes de otra tragedia",
+      "link": "https://www.eltiempo.com/colombia/barranquilla/video-la-esquina-de-soledad-atlantico-donde-denuncian-hasta-tres-accidentes-de-transito-en-un-mismo-dia-piden-intervencion-antes-de-otra-tragedia-3612771",
+      "date": "2026-12-30T12:55:11-05:00"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Gucci bosses face backlash after leaked comments about 'milking' customers",
-      "link": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
-      "date": "Wed, 30 Dec 2026 14:26:09 +0000"
+      "title": "Info ministry recaps 2026 CT efforts, vows Pakistan will keep hitting ‘proxies of Indian terrorism’",
+      "link": "https://www.dawn.com/news/2054801/info-ministry-recaps-2026-ct-efforts-vows-pakistan-will-keep-hitting-proxies-of-indian-terrorism",
+      "date": "Wed, 30 Dec 2026 22:54:35 +0500"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Israel recalls UAE ambassador and close Netanyahu ally over alleged misconduct at Dubai bar",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports",
-      "date": "Wed, 30 Dec 2026 14:23:34 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Why I’m Not a Doomer About 2027",
-      "link": "https://www.thebulwark.com/p/why-im-not-a-doomer-about-2027-blue-wave-pope-dog-max-zelensky-magyar-eisenkot-ukraine-russia-trump-truth-lawsuit-ai",
-      "date": "Wed, 30 Dec 2026 14:13:43 GMT"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Cuba looks to Singapore’s chairmanship to deepen Asean ties",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379857/cuba-looks-singapores-chairmanship-deepen-asean-ties",
-      "date": "Wed, 30 Dec 2026 14:07:49 +0000"
-    },
-    {
-      "fuente": "The Moscow Times",
-      "region": "Rusia",
-      "tipo": "noticia",
-      "title": "Russia Hikes Tariffs on Coffee, Seafood and Sweets From ‘Unfriendly’ Countries",
-      "link": "https://www.themoscowtimes.com/2026/12/30/russia-hikes-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-a812643",
-      "date": "Wed, 30 Dec 2026 14:03:22 GMT"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes",
-      "date": "Wed, 30 Dec 2026 14:00:19 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "The year narratives overtook reality",
-      "link": "https://www.spectator.com.au/2026/12/the-year-narratives-overtook-reality/",
-      "date": "Wed, 30 Dec 2026 14:00:13 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Eisenkot’s appointment of Yair Golan brings competence and decency back - opinion",
-      "link": "https://www.jpost.com/opinion/article-919692",
-      "date": "Wed, 30 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "The Geopolitical Energy Stories That Will Shape 2027",
-      "link": "https://www.forbes.com/sites/kensilverstein/2026/12/30/the-geopolitical-energy-stories-that-will-shape-2027/",
-      "date": "Wed, 30 Dec 2026 09:00:00 -0500"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Basti Roque’s family grateful as CIDG recommends complaints | The wRap",
-      "link": "https://www.rappler.com/video/daily-wrap/december-30-2026/",
-      "date": "Wed, 30 Dec 2026 22:00:00 +0800"
+      "title": "Bilawal takes notice of PPP workers' protest against governor's rule in KP",
+      "link": "https://www.dawn.com/news/2054806/bilawal-takes-notice-of-ppp-workers-protest-against-governors-rule-in-kp",
+      "date": "Wed, 30 Dec 2026 22:50:31 +0500"
     },
     {
       "fuente": "Al-Monitor",
       "region": "Oriente Medio",
       "tipo": "opinion",
-      "title": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes",
-      "link": "https://www.al-monitor.com/originals/2026/12/right-wing-violence-after-netanyahu-backed-rallies-echoes-dark-israel-episodes",
-      "date": "2026-12-30T08:46:27-0500"
+      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+      "link": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says",
+      "date": "2026-12-30T12:46:29-0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "House Democrat: Mainstream media on Trump's side 'for the most part' on impeachment",
+      "link": "https://thehill.com/homenews/house/6308299-green-accuses-media-trump-impeachment/",
+      "date": "Wed, 30 Dec 2026 17:43:17 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Abiodun rewards Nigeria’s best teacher with new car, N2.5m fuel support",
+      "link": "https://www.premiumtimesng.com/promoted/935867-abiodun-rewards-nigerias-best-teacher-with-new-car-n2-5m-fuel-support.html",
+      "date": "Wed, 30 Dec 2026 17:42:49 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 17:42:11 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "¡Lo buscaban desde Estados Unidos y terminó enterrado! Joven desaparecido hace un mes fue hallado sin vida en Bucaramanga",
+      "link": "https://www.eltiempo.com/colombia/santander/lo-buscaban-desde-estados-unidos-y-termino-enterrado-joven-desaparecido-hace-un-mes-fue-hallado-sin-vida-en-bucaramanga-3612786",
+      "date": "2026-12-30T12:38:49-05:00"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Trump signs bill making 1921 Tulsa Race Massacre site in Oklahoma a national monument",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379862/trump-signs-bill-making-1921-tulsa-race-massacre-site-oklahoma-national-monument",
+      "date": "Wed, 30 Dec 2026 17:36:05 +0000"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Tinubu hails $2.5bn NNPC-UTM FLNG project, says facility will create 7,000 jobs",
+      "link": "https://www.premiumtimesng.com/news/top-news/935864-tinubu-hails-2-5bn-nnpc-utm-flng-project-says-facility-will-create-7000-jobs.html",
+      "date": "Wed, 30 Dec 2026 17:33:42 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Make-A-Wish Presidency",
+      "link": "https://www.thebulwark.com/p/the-make-a-wish-presidency",
+      "date": "Wed, 30 Dec 2026 17:31:06 GMT"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Evacuation orders lifted in Hawai'i after brush fire",
+      "link": "https://www.rnz.co.nz/news/pacific/3387094/evacuation-orders-lifted-in-hawai-i-after-brush-fire",
+      "date": "Thu, 31 Dec 2026 06:30:53 +1300"
+    },
+    {
+      "fuente": "Premium Times",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Lawal approves payment of 13th month salary for Zamfara workers",
+      "link": "https://www.premiumtimesng.com/promoted/935861-lawal-approves-payment-of-13th-month-salary-for-zamfara-workers.html",
+      "date": "Wed, 30 Dec 2026 17:28:45 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Guterres urges Houthis to free arbitrarily detained UN staff",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff",
+      "date": "Wed, 30 Dec 2026 17:23:59 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Aston Villa vs Liverpool LIVE: Premier League",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 17:15:00 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Houthis say they attacked four sites across Saudi Arabia",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia",
+      "date": "Wed, 30 Dec 2026 17:07:03 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended",
+      "date": "Wed, 30 Dec 2026 17:00:08 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Emily In Paris’: How Netflix’s Global Hit Became A Cultural And Economic Phenomenon",
+      "link": "https://www.forbes.com/sites/danafeldman/2026/12/30/emily-in-paris-how-netflixs-global-hit-became-a-cultural-and-economic-phenomenon/",
+      "date": "Wed, 30 Dec 2026 12:00:05 -0500"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "For whom the Bell tolls",
+      "link": "https://www.spectator.com.au/2027/01/for-whom-the-bell-tolls/",
+      "date": "Wed, 30 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "Putting the brakes on the Nanny state",
+      "link": "https://www.spectator.com.au/2027/01/putting-the-brakes-on-the-nanny-state/",
+      "date": "Wed, 30 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "fuente": "The Spectator Australia",
+      "region": "Oceanía",
+      "tipo": "opinion",
+      "title": "The scorpion state",
+      "link": "https://www.spectator.com.au/2027/01/the-scorpion-state/",
+      "date": "Wed, 30 Dec 2026 17:00:00 +0000"
     }
   ],
   "feeds_status": [
