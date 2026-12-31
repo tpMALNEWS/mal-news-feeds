@@ -1,327 +1,327 @@
 {
-  "generated": "2026-12-31T15:38:05.914Z",
+  "generated": "2026-12-31T18:32:59.576Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Pedro Ordóñez, excontralor de Cali asesinado, había pedido reforzar su esquema de un solo escolta a UNP: 'Le dijeron que no era sujeto de seguridad'",
-      "link": "https://www.eltiempo.com/colombia/cali/pedro-ordonez-excontralor-de-cali-asesinado-habia-pedido-reforzar-su-esquema-de-un-solo-escolta-a-unp-le-dijeron-que-no-era-sujeto-de-seguridad-3612984",
-      "date": "2026-12-31T10:30:53-05:00"
-    },
-    {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Russian tourist rescued in GB's Ghanche after being stranded due to heavy snowfall",
-      "link": "https://www.dawn.com/news/2054985/russian-tourist-rescued-in-gbs-ghanche-after-being-stranded-due-to-heavy-snowfall",
-      "date": "Thu, 31 Dec 2026 20:30:02 +0500"
+      "title": "FO slams India's 'recurring practice of implicating Pakistan in every incident'",
+      "link": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
+      "date": "Thu, 31 Dec 2026 23:31:06 +0500"
     },
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Pakistan to feature in eight-team men’s cricket Olympic qualifier in February 2028",
-      "link": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
-      "date": "Thu, 31 Dec 2026 20:29:20 +0500"
+      "title": "Australia's 'native cat' needs more appreciation — and territory",
+      "link": "https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360",
+      "date": "Thu, 31 Dec 2026 18:30:00 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader",
+      "link": "https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742",
+      "date": "Thu, 31 Dec 2026 18:30:00 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 18:20:35 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "New Zealanders welcome 2027 with New Year celebrations",
+      "link": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
+      "date": "Fri, 01 Jan 2027 07:19:57 +1300"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Murder file of Melbourne gangland figure released",
+      "link": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032",
+      "date": "Thu, 31 Dec 2026 18:18:36 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 18:16:35 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 18:13:52 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "UN says Israeli attacks on civilians in Gaza may constitute war crimes",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-says-israeli-attacks-civilians-gaza-may-constitute-war-crimes",
-      "date": "Thu, 31 Dec 2026 15:29:09 +0000"
+      "title": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-roads-fresh-disarmament-protest",
+      "date": "Thu, 31 Dec 2026 18:11:01 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Hassett calls Trump’s economic opinions ‘interesting’ after president labels Fed US enemy",
+      "link": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+      "date": "Thu, 31 Dec 2026 18:10:35 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Videos | Habitantes del Cauca graban la guerra desde las ventanas: el alto riesgo para población por el ataque de disidentes con drones en fin de año",
+      "link": "https://www.eltiempo.com/colombia/cali/videos-habitantes-del-cauca-graban-la-guerra-desde-las-ventanas-el-alto-riesgo-para-poblacion-por-el-ataque-de-disidentes-con-drones-en-fin-de-ano-3613035",
+      "date": "2026-12-31T13:09:53-05:00"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "2026 in review: Top 10 stories that Dawn readers locked in on",
-      "link": "https://www.dawn.com/news/2054360/2026-in-review-top-10-stories-that-dawn-readers-locked-in-on",
-      "date": "Thu, 31 Dec 2026 20:25:56 +0500"
+      "title": "New provinces debate: Sanaullah says PM has devised 'formula' for 'win-win situation' for all",
+      "link": "https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all",
+      "date": "Thu, 31 Dec 2026 23:08:13 +0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Oklahoma AG seeks unredacted Epstein files, cites at least four potential victims",
+      "link": "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/",
+      "date": "Thu, 31 Dec 2026 18:07:35 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Childhood dementia among conditions causing kids to lose skills they once had",
+      "link": "https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052",
+      "date": "Thu, 31 Dec 2026 18:07:26 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+      "link": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+      "date": "Thu, 31 Dec 2026 18:01:30 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 18:01:29 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Epstein's looming ghost: Trump’s war on Cuba is about distraction, not liberation - opinion",
+      "link": "https://www.jpost.com/opinion/article-919957",
+      "date": "Thu, 31 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Lutnick Says Commerce Department Never Received TikTok Settlement Funds",
+      "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/lutnick-says-commerce-department-never-received-tiktok-settlement-funds/",
+      "date": "Thu, 31 Dec 2026 12:59:18 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "House Ethics staff demands Nancy Mace pay back excess lodging reimbursements",
+      "link": "https://thehill.com/homenews/house/6310269-house-ethics-nancy-mace-lodging-reimbursements/",
+      "date": "Thu, 31 Dec 2026 17:56:33 +0000"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Gobernador de Boyacá designa a Óscar García como alcalde de Villa de Leyva en reemplazo de Víctor Gamboa, quien sigue privado de libertad en La Picota",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-de-boyaca-designa-a-oscar-garcia-como-alcalde-de-villa-de-leyva-en-reemplazo-de-victor-gamboa-quien-sigue-privado-de-libertad-en-la-picota-3612923",
-      "date": "2026-12-31T10:23:47-05:00"
+      "title": "Violento cierre de año en el Nordeste de Antioquia: tres militares muertos y cuatro heridos en dos ataques con drones en menos de 48 horas",
+      "link": "https://www.eltiempo.com/colombia/medellin/violento-cierre-de-ano-en-el-nordeste-de-antioquia-tres-militares-muertos-y-cuatro-heridos-en-dos-ataques-con-drones-en-menos-de-48-horas-3613040",
+      "date": "2026-12-31T12:46:36-05:00"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Bengals’ $5 Million Lineman Undergoes Emergency Surgery Ahead Of New Year’s Eve Game?",
+      "link": "https://www.forbes.com/sites/kevin-sweeney/2026/12/31/bengals-5-million-lineman-undergoes-emergency-surgery-ahead-of-new-years-eve-game/",
+      "date": "Thu, 31 Dec 2026 12:32:23 -0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "In Yemen, Taiz residents tormented by fear of snipers",
+      "link": "https://www.al-monitor.com/originals/2026/12/yemen-taiz-residents-tormented-fear-snipers",
+      "date": "2026-12-31T12:30:24-0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Fireworks in Australia and New Zealand, as the world welcomes 2027",
+      "link": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+      "date": "Thu, 31 Dec 2026 17:29:24 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel to return Palestinian detainee’s body after 18 months",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months",
+      "date": "Thu, 31 Dec 2026 17:24:49 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Getty Images’ Expansive Archive Connects The Past, Present, And Future Of Pop Culture",
+      "link": "https://www.forbes.com/sites/sabrinareed/2026/12/31/getty-images-expansive-archive-connects-the-past-present-and-future-of-pop-culture/",
+      "date": "Thu, 31 Dec 2026 12:14:07 -0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
+      "link": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
+      "date": "Thu, 31 Dec 2026 22:13:23 +0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Ultimate Columbo Book’ Will Add Just One More Thing To Legacy Of Peter Falk’s Shabby Detective",
+      "link": "https://www.forbes.com/sites/joshweiss/2026/12/31/ultimate-columbo-book-will-add-just-one-more-thing-to-legacy-of-peter-falks-shabby-detective/",
+      "date": "Thu, 31 Dec 2026 12:12:34 -0500"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Tragedia de fin de año en Barrancabermeja: dos hermanos de 8 y 4 años murieron en accidente con tractomula",
-      "link": "https://www.eltiempo.com/colombia/santander/tragedia-de-fin-de-ano-en-barrancabermeja-dos-hermanos-de-8-y-4-anos-murieron-en-accidente-con-tractomula-3612990",
-      "date": "2026-12-31T10:16:23-05:00"
+      "title": "Las medidas de seguridad, movilidad y salud en Nariño para fin de año y el Carnaval de Negros y Blancos: alerta naranja en el Hospital Universitario",
+      "link": "https://www.eltiempo.com/colombia/cali/las-medidas-de-seguridad-movilidad-y-salud-en-narino-para-fin-de-ano-y-el-carnaval-de-negros-y-blancos-alerta-naranja-en-el-hospital-universitario-3613028",
+      "date": "2026-12-31T12:12:18-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "18 soldiers martyred in Noshki attack, 5 in KP operations; 45 terrorists killed: ISPR",
+      "link": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+      "date": "Thu, 31 Dec 2026 22:08:37 +0500"
     },
     {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
-      "title": "Cucurumana, el pueblo wayuu de La Guajira donde muchos cumplen años hoy, 31 de diciembre, porque así quedó escrito en sus cédulas de ciudadanía",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/cucurumana-el-pueblo-wayuu-de-la-guajira-donde-muchos-cumplen-anos-hoy-31-de-diciembre-porque-asi-quedo-escrito-en-sus-cedulas-de-ciudadania-3612988",
-      "date": "2026-12-31T10:15:42-05:00"
+      "title": "Pese a los ataques terroristas con drones en el sur, Bolívar despide 2026 con seis municipios en cero homicidios",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/pese-a-los-ataques-terroristas-con-drones-en-el-sur-bolivar-despide-2026-con-seis-municipios-en-cero-homicidios-3613022",
+      "date": "2026-12-31T12:05:31-05:00"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Aliyah or passport tourism? The truth behind Yisrael Beytenu’s immigration agenda - opinion",
+      "link": "https://www.jpost.com/opinion/article-919956",
+      "date": "Thu, 31 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Yacht catches fire off Hong Kong’s Kwun Tong before New Year’s Eve fireworks",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379992/yacht-catches-fire-hong-kongs-kwun-tong-new-years-eve-fireworks",
+      "date": "Thu, 31 Dec 2026 16:59:21 +0000"
+    },
+    {
+      "fuente": "AllAfrica",
+      "region": "África",
+      "tipo": "noticia",
+      "title": "Liberia: Liberia Held the Gavel as the United Nations Made History",
+      "link": "https://allafrica.com/stories/202612310483.html",
+      "date": "Thu, 31 Dec 2026 16:52:47 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US Centcom says $475m in Iranian-linked cryptocurrency seized in 2026",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-says-475m-iranian-linked-cryptocurrency-seized-2026",
+      "date": "Thu, 31 Dec 2026 16:49:17 +0000"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
       "title": "Palestinian-led Joint List calls on Fifa to investigate anti-Arab racism in Israeli stadiums",
-      "link": "https://www.middleeasteye.net/news/palestinian-led-joint-list-calls-fifa-investigate-racism-islamophobia-israeli-stadiums",
-      "date": "Thu, 31 Dec 2026 15:03:23 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Pezeshkian says Iran faces ‘full-scale economic war’",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/pezeshkian-says-iran-faces-full-scale-economic-war",
-      "date": "Thu, 31 Dec 2026 15:02:36 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "NSA identifies vulnerable cryptographic algorithms",
-      "link": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks/",
-      "date": "Thu, 31 Dec 2026 15:00:02 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Vance supplies the grievance, Carlson supplies the scapegoat - opinion",
-      "link": "https://www.jpost.com/opinion/article-919794",
-      "date": "Thu, 31 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Before the ‘silver tsunami’ hits, Congress must rein in private equity in eldercare",
-      "link": "https://thehill.com/opinion/congress-blog/6308467-congress-eldercare-reform-mandate/",
-      "date": "Thu, 31 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "World ushers in 2027 as celebrations offer brief pause from global crises",
-      "link": "https://www.dawn.com/news/2055000/world-ushers-in-2027-as-celebrations-offer-brief-pause-from-global-crises",
-      "date": "Thu, 31 Dec 2026 19:52:59 +0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "House Democrat: Republican's claim that Cuba poses threat 'absolutely ridiculous'",
-      "link": "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/",
-      "date": "Thu, 31 Dec 2026 14:49:35 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "MSF condemns Israel’s appointment to UNICEF executive board",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/msf-condemns-israels-appointment-unicef-executive-board",
-      "date": "Thu, 31 Dec 2026 14:48:32 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
-      "link": "https://thehill.com/homenews/administration/6309699-watch-live-national-capital-planning-commission-new-years-eve-meeting-donald-trump-dc-projects/",
-      "date": "Thu, 31 Dec 2026 14:47:05 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
-      "link": "https://www.al-monitor.com/originals/2026/12/israel-aims-revive-india-middle-east-europe-economic-corridor-plan",
-      "date": "2026-12-31T09:46:28-0500"
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-led-joint-list-calls-fifa-investigate-anti-arab-racism",
+      "date": "Thu, 31 Dec 2026 16:27:44 +0000"
     },
     {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
-      "date": "Thu, 31 Dec 2026 14:45:56 +0000"
-    },
-    {
-      "fuente": "The Bulwark",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "A personal favor from an old Army general",
-      "link": "https://www.thebulwark.com/p/a-personal-favor-from-an-old-army",
-      "date": "Thu, 31 Dec 2026 14:44:43 GMT"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "How Trump’s Interventions Are Worse Than Iraq",
-      "link": "https://www.nationalreview.com/article/how-trump-s-interventions-are-worse-than-iraq",
-      "date": "Thu, 31 Dec 2026 14:41:52 +0000"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "RBI raises states' WMA limit by 11.2% to ₹67,839 crore from January 1, 2027",
-      "link": "https://www.business-standard.com/economy/news/rbi-raises-states-wma-limit-by-11-2-to-67-839-crore-from-january-1-2027-126123101040_1.html",
-      "date": "Thu, 31 Dec 2026 20:10:13 +0530"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-      "link": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-      "date": "Thu, 31 Dec 2026 14:30:07 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Kering CEO Got Caught In A Controversy That Could Compromise The Gucci Brand",
-      "link": "https://www.forbes.com/sites/pamdanziger/2026/12/31/kering-ceo-got-caught-in-a-controversy-that-could-compromise-the-gucci-brand/",
-      "date": "Thu, 31 Dec 2026 09:22:07 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "World No. 1 Zverev Reflects On Poor Performance At Six Kings Slam: ‘I Don’t Play Much Tennis [During The Off-Season]’",
-      "link": "https://www.forbes.com/sites/adamzagoria/2026/12/31/world-no-1-zverev-reflects-on-poor-performance-at-six-kings-slam-i-dont-play-much-tennis-during-the-off-season/",
-      "date": "Thu, 31 Dec 2026 09:20:13 -0500"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "RBI raises WMA limit for states and UTs to ₹67,839 crore from ₹61,008 crore",
-      "link": "https://www.business-standard.com/economy/news/rbi-raises-wma-limit-for-states-and-uts-to-67-839-crore-from-61-008-crore-126123100940_1.html",
-      "date": "Thu, 31 Dec 2026 19:47:07 +0530"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "NJPW Wrestle Kingdom 21 Date, Start Time, Match Card, Streaming Info",
-      "link": "https://www.forbes.com/sites/robwolkenbrod/2026/12/31/njpw-wrestle-kingdom-21-date-start-time-match-card-streaming-info/",
-      "date": "Thu, 31 Dec 2026 09:16:13 -0500"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Integration, not assimilation",
-      "link": "https://www.spectator.com.au/2027/01/integration-not-assimilation/",
-      "date": "Thu, 31 Dec 2026 14:15:04 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "In New Year’s speech, Xi focuses China on key Communist Party congress",
-      "link": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
-      "date": "Thu, 31 Dec 2026 14:12:02 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "The 2006 super 'surprise' that shocked the finance minister",
-      "link": "https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444",
-      "date": "Thu, 31 Dec 2026 14:10:15 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Little gods with feet of clay",
-      "link": "https://www.spectator.com.au/2027/01/little-gods-with-feet-of-clay/",
-      "date": "Thu, 31 Dec 2026 14:00:38 +0000"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "The students got it right, Bar-Ilan University's administration got it wrong - opinion",
-      "link": "https://www.jpost.com/opinion/article-919793",
-      "date": "Thu, 31 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Howard cabinet minister Minchin questions 9/11 Pentagon terror attack",
-      "link": "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332",
-      "date": "Thu, 31 Dec 2026 13:56:57 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 13:55:28 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Why Trading Matt LaFleur Makes Perfect Sense For The Green Bay Packers",
-      "link": "https://www.forbes.com/sites/robreischel/2026/12/31/why-trading-matt-lafleur-makes-perfect-sense-for-the-green-bay-packers/",
-      "date": "Thu, 31 Dec 2026 08:51:26 -0500"
+      "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
+      "date": "Thu, 31 Dec 2026 16:08:36 +0000"
     },
     {
       "fuente": "Project Syndicate",
       "region": "Global",
       "tipo": "opinion",
-      "title": "How Prediction Markets Can Inform Economic Policymaking",
-      "link": "https://www.project-syndicate.org/commentary/prediction-markets-in-economic-policymaking-by-yasuto-watanabe-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en",
-      "date": "Thu, 31 Dec 2026 13:48:59 GMT"
+      "title": "Asia Needs Its Own Collective-Security Pact",
+      "link": "https://www.project-syndicate.org/commentary/asian-middle-powers-must-take-security-into-own-hands-by-thitinan-pongsudhirak-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en",
+      "date": "Thu, 31 Dec 2026 16:04:20 GMT"
     },
     {
-      "fuente": "Al Jazeera",
+      "fuente": "The Jerusalem Post",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 13:48:53 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
       "tipo": "opinion",
-      "title": "Exclusive: One Nation philosopher to contest NSW Upper House",
-      "link": "https://www.spectator.com.au/2027/01/exclusive-one-nation-philosopher-to-contest-nsw-upper-house/",
-      "date": "Thu, 31 Dec 2026 13:46:54 +0000"
+      "title": "The State of the Jews: What Herzl really envisioned - opinion",
+      "link": "https://www.jpost.com/opinion/article-919806",
+      "date": "Thu, 31 Dec 2026 16:00:00 GMT"
     },
     {
-      "fuente": "Al Jazeera",
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Govt meets 62% of FY27 capex target in Apr-Nov as spending rises nearly 15%",
+      "link": "https://www.business-standard.com/economy/news/govt-meets-62-of-fy27-capex-target-in-apr-nov-as-spending-rises-nearly-15-126123101137_1.html",
+      "date": "Thu, 31 Dec 2026 21:20:17 +0530"
+    },
+    {
+      "fuente": "Al-Monitor",
       "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 13:42:20 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Mexico Goes All In for Dictators",
-      "link": "https://www.nationalreview.com/article/mexico-goes-all-in-for-dictators",
-      "date": "Thu, 31 Dec 2026 13:41:53 +0000"
+      "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+      "link": "https://www.al-monitor.com/originals/2026/12/un-rights-chief-urges-probe-strike-sudan-killed-al-jazeera-cameraman",
+      "date": "2026-12-31T10:46:28-0500"
     }
   ],
   "feeds_status": [
