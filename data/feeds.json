@@ -1,45 +1,269 @@
 {
-  "generated": "2026-12-31T00:32:03.526Z",
+  "generated": "2026-12-31T03:41:07.781Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "AJK okays Rs60m for Muzaffarabad master plan review",
+      "link": "https://www.dawn.com/news/2054931/ajk-okays-rs60m-for-muzaffarabad-master-plan-review",
+      "date": "Thu, 31 Dec 2026 08:36:34 +0500"
+    },
+    {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
-      "title": "Free shipping isn’t free: Hong Kong reckons with the costs of cheap online shopping",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3379855/free-shipping-isnt-free-hong-kong-reckons-costs-cheap-online-shopping",
-      "date": "Thu, 31 Dec 2026 00:30:08 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Firefighters brace for shifting winds at West Melton",
-      "link": "https://www.rnz.co.nz/news/emergencies_local/3388441/firefighters-brace-for-shifting-winds-at-west-melton",
-      "date": "Thu, 31 Dec 2026 13:23:20 +1300"
+      "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree low",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low",
+      "date": "Thu, 31 Dec 2026 03:36:28 +0000"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Stolen SUV crashes into NSW home with mother and children inside",
-      "link": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944",
-      "date": "Thu, 31 Dec 2026 00:14:47 +0000"
+      "title": "Ice cream maker apologises as supply problems prompt customer 'angst'",
+      "link": "https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004",
+      "date": "Thu, 31 Dec 2026 03:28:58 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Police charge woman over fatal Swannanoa crash",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3389914/police-charge-woman-over-fatal-swannanoa-crash",
+      "date": "Thu, 31 Dec 2026 16:26:04 +1300"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
+      "link": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
+      "date": "Thu, 31 Dec 2026 03:24:37 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "link": "https://www.rappler.com/technology/social-media/us-judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law/",
+      "date": "Thu, 31 Dec 2026 11:23:56 +0800"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Industrial tariff",
+      "link": "https://www.dawn.com/news/2054902/industrial-tariff",
+      "date": "Thu, 31 Dec 2026 08:21:58 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Así fue el ataque que dejó sin vida al excontralor de Cali Pedro Ordóñez: 'Estaba sin escoltas'; ofrecen $ 100 millones de recompensa por asesinos",
+      "link": "https://www.eltiempo.com/colombia/cali/asi-fue-el-ataque-que-dejo-sin-vida-al-excontralor-de-cali-pedro-ordonez-estaba-sin-escoltas-ofrecen-100-millones-de-recompensa-por-asesinos-3612907",
+      "date": "2026-12-30T22:20:36-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Se activan medidas de seguridad en las vías para los viajes de Año Nuevo: las limitaciones para el transporte de carga durante el puente festivo",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/se-activan-medidas-de-seguridad-en-las-vias-para-los-viajes-de-ano-nuevo-las-limitaciones-para-el-transporte-de-carga-durante-el-puente-festivo-3612909",
+      "date": "2026-12-30T22:16:34-05:00"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Indignación por jóvenes que lanzan perritos vivos al mar en Cartagena: animalistas exigen identificarlos y capturarlos; alcalde se pronunció",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/indignacion-por-jovenes-que-lanzan-perritos-vivos-al-mar-en-cartagena-animalistas-exigen-identificarlos-y-capturarlos-alcalde-se-pronuncio-3612910",
+      "date": "2026-12-30T22:13:16-05:00"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Govt moves Supreme Court over motorway police ticket scam",
+      "link": "https://www.dawn.com/news/2054920/govt-moves-supreme-court-over-motorway-police-ticket-scam",
+      "date": "Thu, 31 Dec 2026 08:09:02 +0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Crash blocks State Highway 1 in Northland",
+      "link": "https://www.rnz.co.nz/news/regions_northland/3389470/crash-blocks-state-highway-1-in-northland",
+      "date": "Thu, 31 Dec 2026 16:07:43 +1300"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Esta sería la causa de muerte del chef colombiano Luis Alberto Lizcano, fallecido durante viaje con amigos en Bali: hizo una compra afuera del hotel",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/esta-seria-la-causa-de-muerte-del-chef-colombiano-luis-alberto-lizcano-fallecido-durante-viaje-con-amigos-en-bali-hizo-una-compra-afuera-del-hotel-3612899",
+      "date": "2026-12-30T22:06:24-05:00"
     },
     {
       "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 00:06:23 +0000"
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 03:05:58 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 03:03:33 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
+      "link": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+      "date": "Thu, 31 Dec 2026 03:00:15 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Zaffar Abbas retires as Dawn Editor today; Bahzad Alam takes over",
+      "link": "https://www.dawn.com/news/2054941/zaffar-abbas-retires-as-dawn-editor-today-bahzad-alam-takes-over",
+      "date": "Thu, 31 Dec 2026 07:49:34 +0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Jet skis collide near Benmore on New Year's Eve",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3389393/jet-skis-collide-near-benmore-on-new-year-s-eve",
+      "date": "Thu, 31 Dec 2026 15:46:45 +1300"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Epstein report exposes 'societal failures' for not investigating abuse",
+      "link": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
+      "date": "Thu, 31 Dec 2026 02:44:04 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[Vantage Point] The Philippine economy’s 2026 bill and my growth forecast for 2027",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-philippine-economy-2026-bill-growth-forecast-2027/",
+      "date": "Thu, 31 Dec 2026 10:37:27 +0800"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 02:33:12 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Kiwis brush off online ball-tampering accusations as a 'low five'",
+      "link": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
+      "date": "Thu, 31 Dec 2026 02:31:01 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Woolworths reveals financial toll of pre-Christmas cyberhack",
+      "link": "https://www.rnz.co.nz/news/business/3389508/woolworths-reveals-financial-toll-of-pre-christmas-cyberhack",
+      "date": "Thu, 31 Dec 2026 15:29:29 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 02:27:02 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+      "link": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
+      "date": "Thu, 31 Dec 2026 02:20:23 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Why are South Korean students protesting against another president?",
+      "link": "https://www.scmp.com/week-asia/people/article/3379858/why-are-south-korean-students-protesting-against-another-president",
+      "date": "Thu, 31 Dec 2026 02:00:45 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
+      "link": "https://www.rappler.com/world/europe/new-year-truce-russia-ukraine-war/",
+      "date": "Thu, 31 Dec 2026 10:00:13 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Spurs-Knicks Game Becomes NBA’s Record-Setting Christmas Day Opener",
+      "link": "https://www.forbes.com/sites/markmedina/2026/12/30/spurs-knicks-game-becomes-nbas-record-setting-christmas-day-opener/",
+      "date": "Wed, 30 Dec 2026 20:12:35 -0500"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Musk says SpaceX-Anthropic dispute resolved after cut-off",
+      "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+      "link": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+      "date": "Thu, 31 Dec 2026 01:07:16 +0000"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Bulwark Predicts a Massive Political Shakeup in 2027",
+      "link": "https://www.thebulwark.com/p/the-bulwark-predicts-a-massive-political",
+      "date": "Thu, 31 Dec 2026 00:56:54 GMT"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "How Rosalía, BTS And Ariana Grande Fueled A Year Of Concert Films",
+      "link": "https://www.forbes.com/sites/oliviashalhoup/2026/12/30/how-rosala-bts-and-ariana-grande-fueled-a-year-of-concert-films/",
+      "date": "Wed, 30 Dec 2026 19:39:24 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Year In Review: World Cup, USMNT, Balogun, Dominate U.S.  Headlines",
+      "link": "https://www.forbes.com/sites/michaellewis/2026/12/30/year-in-review-world-cup-usmnt-balogun-dominate-us--headlines/",
+      "date": "Wed, 30 Dec 2026 19:32:45 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
       "link": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
       "date": "Thu, 31 Dec 2026 00:05:56 +0000"
     },
@@ -50,14 +274,6 @@
       "title": "2027: the year AI takes over",
       "link": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/?edition=us",
       "date": "Thu, 31 Dec 2026 00:04:25 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Turbulent '26 - Pacific Sport year in review",
-      "link": "https://www.rnz.co.nz/news/pacific/3388871/turbulent-26-pacific-sport-year-in-review",
-      "date": "Thu, 31 Dec 2026 13:02:11 +1300"
     },
     {
       "fuente": "UnHerd",
@@ -76,52 +292,12 @@
       "date": "Thu, 31 Dec 2026 00:02:05 +0000"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Surf lifesaving exchange a three-decade friendship built on saving lives",
-      "link": "https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048",
-      "date": "Thu, 31 Dec 2026 00:01:35 +0000"
-    },
-    {
       "fuente": "UnHerd",
       "region": "Reino Unido",
       "tipo": "opinion",
       "title": "How psychotherapy lost its mind",
       "link": "https://unherd.com/2026/12/how-psychotherapy-lost-its-mind/?edition=us",
       "date": "Thu, 31 Dec 2026 00:01:15 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 00:00:45 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma",
-      "date": "Thu, 31 Dec 2026 00:00:21 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
-      "date": "Thu, 31 Dec 2026 00:00:16 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 00:00:00 +0000"
     },
     {
       "fuente": "Rappler",
@@ -140,188 +316,12 @@
       "date": "Wed, 30 Dec 2026 23:59:14 GMT"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Man charged with murder over alleged hit-and-run in Hunter Valley",
-      "link": "https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020",
-      "date": "Wed, 30 Dec 2026 23:52:15 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Teenager killed in jet ski incident was visiting from tiny Pacific nation",
-      "link": "https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824",
-      "date": "Wed, 30 Dec 2026 23:48:43 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "date": "Thu, 31 Dec 2026 12:48:28 +1300"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Cámaras captaron a sujeto que robó una billetera con $650.000 en un negocio de Barranquilla",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/camaras-captaron-a-sujeto-que-robo-una-billetera-con-650-000-en-un-negocio-de-barranquilla-3612866",
-      "date": "2026-12-30T18:47:22-05:00"
-    },
-    {
       "fuente": "The Bulwark",
       "region": "EE.UU.",
       "tipo": "opinion",
       "title": "Tim Miller Has Some Unfinished Business With Tucker Carlson (w/ Mario Nawfal)",
       "link": "https://www.thebulwark.com/p/tim-miller-has-some-unfinished-business",
       "date": "Wed, 30 Dec 2026 23:46:37 GMT"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Explosion heard in Riyadh after Houthis threaten to target commercial tower",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower",
-      "date": "Wed, 30 Dec 2026 23:43:36 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
-      "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
-      "date": "Wed, 30 Dec 2026 23:40:13 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Top Brazil court rejects sentence reduction for Bolsonaro over coup plot",
-      "link": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
-      "date": "Wed, 30 Dec 2026 23:30:00 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 23:29:19 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
-      "link": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
-      "date": "Wed, 30 Dec 2026 23:28:22 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Police use of firearms under spotlight after fatal incident at American Samoa prison",
-      "link": "https://www.rnz.co.nz/news/pacific/3388707/police-use-of-firearms-under-spotlight-after-fatal-incident-at-american-samoa-prison",
-      "date": "Thu, 31 Dec 2026 12:25:58 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Joe Rogan Told Dana White To Forget Boxing And Pitched A Different Combat Sport Instead",
-      "link": "https://www.forbes.com/sites/brianmazique/2026/12/30/joe-rogan-told-dana-white-to-forget-boxing-and-pitched-a-different-combat-sport-instead/",
-      "date": "Wed, 30 Dec 2026 18:20:55 -0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Days later, Trump formally informs Congress of Cuba strikes",
-      "link": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-      "date": "Wed, 30 Dec 2026 23:16:10 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Tanzania: China's Lygend to Acquire Tanzania Nickel Project in $831m Deal",
-      "link": "https://allafrica.com/stories/202612300410.html",
-      "date": "Wed, 30 Dec 2026 23:13:26 GMT"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "'Me preocupa que el Estado llegue con bombarderos a donde no llegó con carreteras': exalcalde de Jamundí Andrés Felipe Ramírez sobre vía en el Naya",
-      "link": "https://www.eltiempo.com/colombia/cali/me-preocupa-que-el-estado-llegue-con-bombarderos-a-donde-no-llego-con-carreteras-exalcalde-de-jamundi-andres-felipe-ramirez-sobre-via-en-el-naya-3612817",
-      "date": "2026-12-30T17:59:48-05:00"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Rocket Lab Loses Protest On NASA’s Mars Orbiter Award To Blue Origin",
-      "link": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/30/rocket-lab-loses-protest-on-nasas-mars-orbiter-award-to-blue-origin/",
-      "date": "Wed, 30 Dec 2026 17:54:37 -0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0",
-      "date": "Wed, 30 Dec 2026 22:52:56 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-      "link": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say",
-      "date": "2026-12-30T17:46:28-0500"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Chef colombiano Luis Alberto Lizcano murió en Bali durante viaje con amigos: consumió bebida alcohólica y se investiga presunta intoxicación",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/chef-colombiano-luis-alberto-lizcano-murio-en-bali-durante-viaje-con-amigos-consumio-bebida-alcoholica-y-se-investiga-presunta-intoxicacion-3612846",
-      "date": "2026-12-30T17:44:34-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Syria receives bodies of six men killed by Israel near Golan Heights",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights",
-      "date": "Wed, 30 Dec 2026 22:38:49 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Se completa la excavación de los 18 túneles para conectar a Medellín con el mar de Urabá: cayó la última roca del proyecto Túnel del Toyo",
-      "link": "https://www.eltiempo.com/colombia/medellin/se-completa-la-excavacion-de-los-18-tuneles-para-conectar-a-medellin-con-el-mar-de-uraba-cayo-la-ultima-roca-del-proyecto-tunel-del-toyo-3612856",
-      "date": "2026-12-30T17:38:36-05:00"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Weak investment?: Texas wants to divest from Israel Bonds and halt new purchases",
-      "link": "https://www.middleeasteye.net/news/weak-investment-texas-wants-divest-israel-bonds-and-halt-new-purchases",
-      "date": "Wed, 30 Dec 2026 22:00:12 +0000"
-    },
-    {
-      "fuente": "Premium Times",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
-      "link": "https://www.premiumtimesng.com/business/business-news/935903-otedola-acquires-n12-63-billion-worth-of-firstholdco-shares.html",
-      "date": "Wed, 30 Dec 2026 21:58:32 +0000"
     }
   ],
   "feeds_status": [
