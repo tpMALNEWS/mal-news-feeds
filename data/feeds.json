@@ -1,23 +1,271 @@
 {
-  "generated": "2027-01-01T00:34:22.203Z",
+  "generated": "2027-01-01T03:45:05.191Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "SCMP",
-      "region": "China",
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "Hongkongers face wave of fee increases in 2027, from power to parking to bus fares",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3379967/hongkongers-face-wave-fee-increases-2027-power-parking-bus-fares",
-      "date": "Fri, 01 Jan 2027 00:30:07 +0000"
+      "title": "Why Cuba matters",
+      "link": "https://www.dawn.com/news/2055126/why-cuba-matters",
+      "date": "Fri, 01 Jan 2027 08:43:17 +0500"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Intervene we must",
+      "link": "https://www.dawn.com/news/2055128/intervene-we-must",
+      "date": "Fri, 01 Jan 2027 08:36:24 +0500"
     },
     {
       "fuente": "ABC News Australia",
       "region": "Oceanía",
       "tipo": "noticia",
-      "title": "Four men in custody over alleged New Year's assault at Devonport",
-      "link": "https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376",
-      "date": "Fri, 01 Jan 2027 00:21:12 +0000"
+      "title": "Secrets of seasonal shifts revealed using AI – Aboriginal intelligence",
+      "link": "https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876",
+      "date": "Fri, 01 Jan 2027 03:32:22 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "New year wish for 2027: Happy na ba tayo sa bilog?",
+      "link": "https://www.rappler.com/voices/thought-leaders/happy-new-year-2027-wish-2028-elections/",
+      "date": "Fri, 01 Jan 2027 11:31:11 +0800"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Navigating 2027",
+      "link": "https://www.dawn.com/news/2055122/navigating-2027",
+      "date": "Fri, 01 Jan 2027 08:30:30 +0500"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Red alert for Hutt River after toxic algae found",
+      "link": "https://www.rnz.co.nz/news/environment/3397747/red-alert-for-hutt-river-after-toxic-algae-found",
+      "date": "Fri, 01 Jan 2027 16:25:07 +1300"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Medical episode delayed midnight fireworks, police say",
+      "link": "https://www.abc.net.au/news/2027-01-01/sa-new-years-eve-police-arrests/107549402",
+      "date": "Fri, 01 Jan 2027 03:18:15 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "In 2007, Hong Kong bans indoor smoking in restaurants and workplaces – SCMP archive",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3378887/2007-hong-kong-bans-indoor-smoking-restaurants-and-workplaces-scmp-archive",
+      "date": "Fri, 01 Jan 2027 03:15:06 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "At least 5 babies born in Hong Kong in first 20 minutes of New Year’s Day",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3380014/least-5-babies-born-hong-kong-first-20-minutes-new-years-day",
+      "date": "Fri, 01 Jan 2027 03:13:40 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Australian ex-minister questions whether plane hit Pentagon on 9/11",
+      "link": "https://www.scmp.com/news/asia/australasia/article/3380013/australian-ex-minister-questions-whether-plane-hit-pentagon-9/11",
+      "date": "Fri, 01 Jan 2027 03:12:06 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+      "link": "https://www.rappler.com/world/us-canada/trump-federal-probes-cold-war-era-law-outlawed-communist-party/",
+      "date": "Fri, 01 Jan 2027 11:05:45 +0800"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "US intelligence finds no evidence of Cuban missiles",
+      "link": "https://www.dawn.com/news/2055153/us-intelligence-finds-no-evidence-of-cuban-missiles",
+      "date": "Fri, 01 Jan 2027 08:01:45 +0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Woman accused of defrauding man of $1.1m over six years",
+      "link": "https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644",
+      "date": "Fri, 01 Jan 2027 03:00:51 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Trump urges US probes under Cold War-era anti-communist law",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+      "date": "Fri, 01 Jan 2027 02:52:47 +0000"
+    },
+    {
+      "fuente": "Business Standard",
+      "region": "India",
+      "tipo": "noticia",
+      "title": "Jet fuel prices reduced by ₹19.68 per litre, LPG rates remain unchanged",
+      "link": "https://www.business-standard.com/economy/news/jet-fuel-prices-reduced-by-19-68-per-litre-lpg-rates-remain-unchanged-127010100069_1.html",
+      "date": "Fri, 01 Jan 2027 08:17:45 +0530"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 02:47:11 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 02:45:44 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Jerry Jones Calls 33-Year-Old Dak Prescott A ‘Big Cornerstone’ Of Dallas Cowboys’ Future",
+      "link": "https://www.forbes.com/sites/trevorwoods/2026/12/31/jerry-jones-calls-33-year-old-dak-prescott-a-big-cornerstone-of-dallas-cowboys-future/",
+      "date": "Thu, 31 Dec 2026 21:45:36 -0500"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Nazareth is Canberra's first baby of 2027",
+      "link": "https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344",
+      "date": "Fri, 01 Jan 2027 02:35:58 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "State Highway 2 reopens after fire near Lake Tūtira",
+      "link": "https://www.rnz.co.nz/news/emergencies_local/3397497/state-highway-2-reopens-after-fire-near-lake-tutira",
+      "date": "Fri, 01 Jan 2027 15:33:57 +1300"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 02:18:25 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "[Market Rider] Behind the divestment deals of Ayala Corp. and JG Summit",
+      "link": "https://www.rappler.com/business/market-rider-question-behind-divestment-deals-ayala-corp-imi-jg-summit/",
+      "date": "Fri, 01 Jan 2027 10:17:52 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The Songs K-Pop Fans Are Playing First For A Lucky New Year In 2027",
+      "link": "https://www.forbes.com/sites/jeffbenjamin/2026/12/31/the-songs-k-pop-fans-are-playing-first-for-a-lucky-new-year-in-2027/",
+      "date": "Thu, 31 Dec 2026 21:15:26 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "SpaceX Wants To Sunset Dragon Capsule - What If NASA Takes It Over?",
+      "link": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/31/spacex-wants-to-sunset-dragon-capsulewhat-if-nasa-takes-it-over/",
+      "date": "Thu, 31 Dec 2026 20:49:50 -0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "El joven estudiante de Medicina al que asesinaron para robarle una manilla de oro frente a una joyería en Valledupar, Cesar: así ocurrió el crimen",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-joven-estudiante-de-medicina-al-que-asesinaron-para-robarle-una-manilla-de-oro-frente-a-una-joyeria-en-valledupar-cesar-asi-ocurrio-el-crimen-3613095",
+      "date": "2026-12-31T20:44:32-05:00"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 01:41:26 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
+      "link": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
+      "date": "Fri, 01 Jan 2027 01:35:29 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+      "link": "https://www.rappler.com/world/middle-east/iran-ready-war-trump-weighs-resuming-strikes/",
+      "date": "Fri, 01 Jan 2027 09:25:58 +0800"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027?",
+      "link": "https://www.forbes.com/sites/dbloom/2026/12/31/will-hollywood-finally-surrender-more-widely-adopt-ai-tools-in-2027/",
+      "date": "Thu, 31 Dec 2026 20:15:21 -0500"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Cuban drones could reach Mar-a-Lago, Trump says",
+      "link": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+      "date": "Fri, 01 Jan 2027 01:09:13 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Crews work on 50 hotspots in West Melton, residents able to go home",
+      "link": "https://www.rnz.co.nz/news/regional/3397383/crews-work-on-50-hotspots-in-west-melton-residents-able-to-go-home",
+      "date": "Fri, 01 Jan 2027 13:57:07 +1300"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump Picked a Trade War With the Wrong Countries (w/ Soumaya Keynes)",
+      "link": "https://www.thebulwark.com/p/trump-picked-a-trade-war-with-the",
+      "date": "Fri, 01 Jan 2027 00:48:48 GMT"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "En el Tolima secuestraron a cuatro trabajadores de una empresa contratista de Celsia: hombres armados los interceptaron en el municipio de Rioblanco",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/en-el-tolima-secuestraron-a-cuatro-trabajadores-de-una-empresa-contratista-de-celsia-hombres-armados-los-interceptaron-en-el-municipio-de-rioblanco-3613092",
+      "date": "2026-12-31T19:42:38-05:00"
     },
     {
       "fuente": "El Tiempo",
@@ -25,15 +273,31 @@
       "tipo": "noticia",
       "title": "Gobernadora del Tolima denuncia nuevo hostigamiento contra base militar de Rioblanco este 31 de diciembre: les lanzaron granadas desde drones",
       "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobernadora-del-tolima-denuncia-hostigamiento-con-drones-contra-base-militar-de-rioblanco-les-lanzaron-granadas-este-31-de-diciembre-3613089",
-      "date": "2026-12-31T19:19:42-05:00"
+      "date": "2026-12-31T19:36:02-05:00"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
+      "link": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+      "date": "Fri, 01 Jan 2027 00:33:32 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "DC planning commission approves Trump's East Potomac Park golf course renovations",
+      "link": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+      "date": "Fri, 01 Jan 2027 00:31:16 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
       "tipo": "noticia",
-      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 00:16:17 +0000"
+      "title": "Murió el elefante africano ‘Pirinolo’ de Ukumarí: fue uno de los animales que trajo el extinto narcotraficante Pablo Escobar a la hacienda Nápoles",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/murio-el-elefante-africano-pirinolo-de-ukumari-fue-uno-de-los-animales-que-trajo-el-extinto-narcotraficante-pablo-escobar-a-la-hacienda-napoles-3613082",
+      "date": "2026-12-31T19:25:38-05:00"
     },
     {
       "fuente": "UnHerd",
@@ -42,22 +306,6 @@
       "title": "Inside a ‘rape’ kangaroo court at Cornell",
       "link": "https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us",
       "date": "Fri, 01 Jan 2027 00:15:12 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River",
-      "link": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
-      "date": "Fri, 01 Jan 2027 00:10:05 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Danes brave icy North Sea for New Year’s Eve swim",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 00:06:57 +0000"
     },
     {
       "fuente": "UnHerd",
@@ -74,254 +322,6 @@
       "title": "27 ways to survive the Hinge of History",
       "link": "https://unherd.com/2027/01/27-ways-to-survive-the-hinge-of-history/?edition=us",
       "date": "Fri, 01 Jan 2027 00:02:26 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Community garden digs deep to ease cost-of-living pressures",
-      "link": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924",
-      "date": "Fri, 01 Jan 2027 00:01:53 +0000"
-    },
-    {
-      "fuente": "UnHerd",
-      "region": "Reino Unido",
-      "tipo": "opinion",
-      "title": "Why Marxists are lazy",
-      "link": "https://unherd.com/2027/01/why-marxists-are-lazy/?edition=us",
-      "date": "Fri, 01 Jan 2027 00:01:19 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
-      "link": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
-      "date": "Fri, 01 Jan 2027 00:00:16 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 00:00:00 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Yemeni government forces renew amnesty offer for Houthi defectors",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
-      "date": "Thu, 31 Dec 2026 23:58:09 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "US stocks close out year with worst final trading day since 2015",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015",
-      "date": "Thu, 31 Dec 2026 23:57:17 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 23:47:25 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Van Orden: Blue wave wouldn't have happened if people paid attention",
-      "link": "https://thehill.com/homenews/house/6311109-derrick-van-orden-blue-wave-election-defends-trump/",
-      "date": "Thu, 31 Dec 2026 23:47:05 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Today’s Wordle #2022 Hints, Clues And Answer For Friday January 1",
-      "link": "https://www.forbes.com/sites/erikkain/2026/12/31/wordle-hints-clues-answer-friday-january-1/",
-      "date": "Thu, 31 Dec 2026 18:36:06 -0500"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Sierra Club sues over RFK Stadium green rules exemptions",
-      "link": "https://thehill.com/homenews/6311025-sierra-club-dc-stadium-lawsuit/",
-      "date": "Thu, 31 Dec 2026 23:32:55 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
-      "date": "Thu, 31 Dec 2026 23:29:15 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Bucaramanga moderniza sus cámaras de seguridad tras 10 años sin inversión y se golpearon 21 estructuras: así cerraron las cifras de delitos en 2026",
-      "link": "https://www.eltiempo.com/colombia/santander/bucaramanga-moderniza-sus-camaras-de-seguridad-tras-10-anos-sin-inversion-y-se-golpearon-21-estructuras-asi-cerraron-las-cifras-de-delitos-en-3613088",
-      "date": "2026-12-31T18:27:37-05:00"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "1996 cabinet records show NT grappling with same issues as today",
-      "link": "https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134",
-      "date": "Thu, 31 Dec 2026 23:18:27 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "El Hospital Internacional de Colombia alerta por sobreocupación del 400 % en urgencias de Piedecuesta en pleno cierre de fin de año",
-      "link": "https://www.eltiempo.com/colombia/santander/el-hospital-internacional-de-colombia-alerta-por-sobreocupacion-del-400-en-urgencias-de-piedecuesta-en-pleno-cierre-de-fin-de-ano-3613085",
-      "date": "2026-12-31T18:15:06-05:00"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Murió el elefante africano ‘Pirinolo’ de Ukumarí: fue uno de los animales que trajo el extinto narcotraficante Pablo Escobar a la hacienda Nápoles",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/murio-el-elefante-africano-pirinolo-de-ukumari-fue-uno-de-los-animales-que-trajo-el-extinto-narcotraficante-pablo-escobar-a-la-hacienda-napoles-3613082",
-      "date": "2026-12-31T18:09:50-05:00"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Innisbrook Gets New Owner In Concert With Big Plans For Golf Courses",
-      "link": "https://www.forbes.com/sites/erikmatuszewski/2026/12/31/innisbrook-gets-new-owner-in-concert-with-big-plans-for-golf-courses/",
-      "date": "Thu, 31 Dec 2026 18:00:26 -0500"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
-      "link": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
-      "date": "Thu, 31 Dec 2026 23:00:15 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Chief justice urges mutual respect among branches heading into 2027",
-      "link": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
-      "date": "Thu, 31 Dec 2026 23:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Bacon: 'I think the president lives in a bubble'",
-      "link": "https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/",
-      "date": "Thu, 31 Dec 2026 22:58:07 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "How 2026 Defined Yeonjun As A Global Music Artist",
-      "link": "https://www.forbes.com/sites/laurasirikul/2026/12/31/how-2026-defined-yeonjun-as-a-global-music-artist/",
-      "date": "Thu, 31 Dec 2026 17:55:51 -0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Palestinian US citizen detained by Israel begins hunger strike, family says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-us-citizen-detained-israel-begins-hunger-strike-family-says",
-      "date": "Thu, 31 Dec 2026 22:54:43 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Local Government NZ wants stronger punishment for council code of conduct breaches",
-      "link": "https://www.rnz.co.nz/news/community/3397172/local-government-nz-wants-stronger-punishment-for-council-code-of-conduct-breaches",
-      "date": "Fri, 01 Jan 2027 11:49:32 +1300"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Annenberg Inclusion Initiative Study Finds Women Directors Faced Limited Representation In 2026",
-      "link": "https://www.forbes.com/sites/dominiquefluker/2026/12/31/annenberg-inclusion-initiative-study-finds-women-directors-faced-limited-representation-in-2026/",
-      "date": "Thu, 31 Dec 2026 17:48:44 -0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Annual increase in road deaths a reversal of progress, police say",
-      "link": "https://www.rnz.co.nz/news/emergency/3397077/annual-increase-in-road-deaths-a-reversal-of-progress-police-say",
-      "date": "Fri, 01 Jan 2027 11:22:43 +1300"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
-      "date": "Thu, 31 Dec 2026 21:58:05 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Homicide inquiry launched after teen dies in Wellington CBD",
-      "link": "https://www.rnz.co.nz/news/regional/3396921/homicide-inquiry-launched-after-teen-dies-in-wellington-cbd",
-      "date": "Fri, 01 Jan 2027 10:48:17 +1300"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2",
-      "link": "https://www.dawn.com/news/2055008/petrol-price-raised-by-rs2-per-litre-diesel-rate-cut-by-rs2",
-      "date": "Fri, 01 Jan 2027 02:39:36 +0500"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Busy New Year's Eve for ambulance crews",
-      "link": "https://www.rnz.co.nz/news/emergency/3396592/busy-new-year-s-eve-for-ambulance-crews",
-      "date": "Fri, 01 Jan 2027 10:18:05 +1300"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "World ushers in 2027 as celebrations offer brief pause from global crises",
-      "link": "https://www.dawn.com/news/2055000/world-ushers-in-2027-as-celebrations-offer-brief-pause-from-global-crises",
-      "date": "Fri, 01 Jan 2027 01:47:46 +0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
-      "link": "https://www.al-monitor.com/originals/2026/12/trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida",
-      "date": "2026-12-31T15:46:26-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Latest developments: World welcomes 2027",
-      "link": "https://www.al-monitor.com/originals/2026/12/latest-developments-world-welcomes-2027",
-      "date": "2026-12-31T15:30:40-0500"
     }
   ],
   "feeds_status": [
