@@ -1,31 +1,239 @@
 {
-  "generated": "2027-01-01T18:27:48.089Z",
+  "generated": "2027-01-01T21:25:17.145Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Middle East Eye",
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The Top Ten (or So!) Best Movies of 2026",
+      "link": "https://www.thebulwark.com/p/the-top-ten-or-so-best-movies-of",
+      "date": "Fri, 01 Jan 2027 21:19:15 GMT"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Army beats navy in lesser-known Sydney Hobart competition",
+      "link": "https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094",
+      "date": "Fri, 01 Jan 2027 21:15:33 +0000"
+    },
+    {
+      "fuente": "RNZ",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Hamilton police appeal for help finding girl",
+      "link": "https://www.rnz.co.nz/news/regional/3401938/hamilton-police-appeal-for-help-finding-girl",
+      "date": "Sat, 02 Jan 2027 10:13:13 +1300"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Dave Rubin’s 2026 Predictions Are a Comedy Goldmine",
+      "link": "https://www.thebulwark.com/p/dave-rubins-2026-predictions-are",
+      "date": "Fri, 01 Jan 2027 21:08:41 GMT"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Brisbane International to carry on during Olympic redevelopment",
+      "link": "https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946",
+      "date": "Fri, 01 Jan 2027 21:06:30 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Life as a small town's only police officer",
+      "link": "https://www.abc.net.au/news/2027-01-02/single-officer-police-station-victoria-birregurra/107402890",
+      "date": "Fri, 01 Jan 2027 21:00:27 +0000"
+    },
+    {
+      "fuente": "ABC News Australia",
+      "region": "Oceanía",
+      "tipo": "noticia",
+      "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
+      "link": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
+      "date": "Fri, 01 Jan 2027 20:43:36 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Palestinian  American held at notorious Ofer prison begins hunger strike",
-      "link": "https://www.middleeasteye.net/news/palestinian-american-held-notorious-ofer-prison-begins-hunger-strike",
-      "date": "Fri, 01 Jan 2027 18:24:17 +0000"
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 20:41:10 +0000"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Ataque de abejas dejó cuatro personas lesionadas en el cerro de las Tres Cruces de Medellín: los bomberos acudieron a la emergencia",
+      "link": "https://www.eltiempo.com/colombia/medellin/ataque-de-abejas-dejo-cuatro-personas-lesionadas-en-el-cerro-de-las-tres-cruces-de-medellin-los-bomberos-acudieron-a-la-emergencia-3613151",
+      "date": "2027-01-01T15:39:20-05:00"
     },
     {
       "fuente": "Middle East Eye",
       "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-palestinian-gazas-deir-al-balah",
-      "date": "Fri, 01 Jan 2027 18:21:27 +0000"
+      "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "link": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country",
+      "date": "Fri, 01 Jan 2027 20:39:04 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UK withdraws staff from embassy in Tehran",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+      "date": "Fri, 01 Jan 2027 20:28:34 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 20:18:34 +0000"
     },
     {
       "fuente": "The Hill",
       "region": "EE.UU.",
       "tipo": "opinion",
-      "title": "Mamdani introduces new cats, Lovey and Dovey",
-      "link": "https://thehill.com/blogs/in-the-know/6311762-mamdani-adopts-acc-cats/",
-      "date": "Fri, 01 Jan 2027 18:10:31 +0000"
+      "title": "China threatens countermeasures after Trump signs car import ban",
+      "link": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
+      "date": "Fri, 01 Jan 2027 20:08:26 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "MLB’s Rob Manfred Responds To Congressional Letter Without Real Answers",
+      "link": "https://www.forbes.com/sites/danfreedman/2027/01/01/mlbs-rob-manfred-responds-to-congressional-letter-without-real-answers/",
+      "date": "Fri, 01 Jan 2027 15:06:40 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Thousands take part in Dutch new year dive into sea",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 20:00:43 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 19:59:05 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Ahmad Tibi is telling us the truth - are we listening? - opinion",
+      "link": "https://www.jpost.com/opinion/article-919948",
+      "date": "Fri, 01 Jan 2027 19:52:48 GMT"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says",
+      "date": "Fri, 01 Jan 2027 19:42:08 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "Everything Coming To Netflix In January 2027 — All The New Movies, TV Shows And More",
+      "link": "https://www.forbes.com/sites/erikkain/2027/01/01/everything-coming-to-netflix-january-2027/",
+      "date": "Fri, 01 Jan 2027 14:32:14 -0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Cuba showed the predator class doesn't always win. It's been punished ever since",
+      "link": "https://www.middleeasteye.net/opinion/cuba-showed-predator-class-doesnt-always-win-its-been-punished-ever",
+      "date": "Fri, 01 Jan 2027 19:28:21 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Rose Bowl game postponed due to Southern California storm",
+      "link": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
+      "date": "Fri, 01 Jan 2027 19:27:25 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "UK pulls embassy staff from Iran amid tensions",
+      "link": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/",
+      "date": "Fri, 01 Jan 2027 19:17:50 +0000"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "‘Werwulf’ Banned From Theaters In India Over ‘Excessive Depravity’ And Other Elements",
+      "link": "https://www.forbes.com/sites/timlammers/2027/01/01/werwulf-banned-from-theaters-in-india-over-excessive-depravity-and-other-elements/",
+      "date": "Fri, 01 Jan 2027 14:17:16 -0500"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "The U.S. Navy Will Retire Its Oldest Active Aircraft Carrier In 2027",
+      "link": "https://www.forbes.com/sites/petersuciu/2027/01/01/the-us-navy-will-retire-its-oldest-active-aircraft-carrier-in-2027/",
+      "date": "Fri, 01 Jan 2027 14:13:11 -0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "Así quedó el batallón del Ejército en Pamplona tras el atentado: imágenes y videos muestran los daños",
+      "link": "https://www.eltiempo.com/colombia/otras-ciudades/asi-quedo-el-batallon-del-ejercito-en-pamplona-tras-el-atentado-imagenes-y-videos-muestran-los-danos-3613106",
+      "date": "2027-01-01T14:06:39-05:00"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Multiple people hurt after vehicle explodes in New York City: FDNY",
+      "link": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
+      "date": "Fri, 01 Jan 2027 18:59:03 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "A front-row seat to Jewish history: 41 years at the 'Post' - comment",
+      "link": "https://www.jpost.com/opinion/article-919915",
+      "date": "Fri, 01 Jan 2027 18:47:39 GMT"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "The Middle East was reshaped in 2026 - Israel must seize the opportunities of 2027 - opinion",
+      "link": "https://www.jpost.com/opinion/article-919899",
+      "date": "Fri, 01 Jan 2027 18:33:31 GMT"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "My predictions for Israel in 2027, and why I hope some prove wrong - opinion",
+      "link": "https://www.jpost.com/opinion/article-919962",
+      "date": "Fri, 01 Jan 2027 18:33:16 GMT"
     },
     {
       "fuente": "RNZ",
@@ -44,30 +252,6 @@
       "date": "Sat, 02 Jan 2027 07:01:10 +1300"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Mental health presentations hit record highs, but complex needs unmet",
-      "link": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846",
-      "date": "Fri, 01 Jan 2027 18:00:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "'Like pulling teeth': The reality of buying furniture direct from China",
-      "link": "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080",
-      "date": "Fri, 01 Jan 2027 18:00:00 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
-      "link": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/",
-      "date": "Fri, 01 Jan 2027 17:58:55 +0000"
-    },
-    {
       "fuente": "SCMP",
       "region": "China",
       "tipo": "noticia",
@@ -84,52 +268,12 @@
       "date": "Sat, 02 Jan 2027 06:55:42 +1300"
     },
     {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Woman filmed harassing California train passenger fired by employer",
-      "link": "https://thehill.com/homenews/6311778-woman-fired-caltrain-racist-harassment/",
-      "date": "Fri, 01 Jan 2027 17:52:26 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Cuba relying on China to develop drones, US intel assessment claims",
-      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 17:42:13 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
-      "link": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
-      "date": "Fri, 01 Jan 2027 17:41:50 +0000"
-    },
-    {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
       "title": "Medellín registró 180 capturados, 837 intervenciones de control y 5.150 armas blancas incautadas en 2026: 500 llamadas de emergencia en fin de año",
       "link": "https://www.eltiempo.com/colombia/medellin/medellin-registro-180-capturados-837-intervenciones-de-control-y-5-150-armas-blancas-incautadas-en-2026-500-llamadas-de-emergencia-en-fin-de-ano-3613133",
       "date": "2027-01-01T12:41:42-05:00"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Pair to appear in court over Ōpōtiki death",
-      "link": "https://www.rnz.co.nz/news/regional/3401698/pair-to-appear-in-court-over-opotiki-death",
-      "date": "Sat, 02 Jan 2027 06:41:10 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 17:33:51 +0000"
     },
     {
       "fuente": "The Moscow Times Opinion",
@@ -140,68 +284,12 @@
       "date": "Fri, 01 Jan 2027 17:31:47 GMT"
     },
     {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
-      "date": "Fri, 01 Jan 2027 17:26:05 +0000"
-    },
-    {
       "fuente": "El Tiempo",
       "region": "LATAM",
       "tipo": "noticia",
       "title": "En medio de pleitos judiciales y disputa por 158.000 millones de pesos en Valle, el Área Metropolitana del Suroccidente asume funciones: así operará",
       "link": "https://www.eltiempo.com/colombia/cali/en-medio-de-pleitos-judiciales-y-disputa-por-158-000-millones-de-pesos-en-valle-el-area-metropolitana-del-suroccidente-asume-funciones-asi-operara-3613122",
       "date": "2027-01-01T12:11:36-05:00"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "New Year floods and landslides hit Indonesia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 17:11:11 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 17:06:40 +0000"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Nirvana Ends A 15-Year Wait With Its Grammy-Winning Album",
-      "link": "https://www.forbes.com/sites/hughmcintyre/2027/01/01/nirvana-ends-a-15-year-wait-with-its-grammy-winning-album/",
-      "date": "Fri, 01 Jan 2027 12:00:00 -0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Israeli fire wounds child in southern Gaza Strip",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-child-southern-gaza-strip",
-      "date": "Fri, 01 Jan 2027 16:55:03 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "Luto en el periodismo: adiós a María del Rosario ‘la Nena’ Arrázola, la voz cartagenera que retrató el alma de Colombia",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/luto-en-el-periodismo-adios-a-maria-del-rosario-la-nena-arrazola-la-voz-cartagenera-que-retrato-el-alma-de-colombia-3613127",
-      "date": "2027-01-01T11:44:41-05:00"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Note To Congress: Four Ways To Cut The Pentagon Budget",
-      "link": "https://www.forbes.com/sites/williamhartung/2027/01/01/note-to-congress-four-ways-to-cut-the-pentagon-budget/",
-      "date": "Fri, 01 Jan 2027 11:38:21 -0500"
     },
     {
       "fuente": "Dawn",
@@ -228,100 +316,12 @@
       "date": "Fri, 01 Jan 2027 15:51:31 GMT"
     },
     {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Taiwan urges peace as Xi pushes reunification in New Year address",
-      "link": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
-      "date": "Fri, 01 Jan 2027 15:48:22 +0000"
-    },
-    {
-      "fuente": "El Tiempo",
-      "region": "LATAM",
-      "tipo": "noticia",
-      "title": "El presidente Abelardo De La Espriella se pronunció tras atentado en Pamplona: '¡El terrorismo no doblegará al Estado colombiano!'",
-      "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-presidente-abelardo-de-la-espriella-se-pronuncio-tras-atentado-en-pamplona-el-terrorismo-no-doblegara-al-estado-colombiano-3613113",
-      "date": "2027-01-01T10:38:31-05:00"
-    },
-    {
       "fuente": "AllAfrica",
       "region": "África",
       "tipo": "noticia",
       "title": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
       "link": "https://allafrica.com/stories/202701010197.html",
       "date": "Fri, 01 Jan 2027 15:28:04 GMT"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Over one-third of Po Pin Chau visitors skip New Year’s Day bookings in Hong Kong",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3380096/over-one-third-po-pin-chau-visitors-skip-new-years-day-bookings-hong-kong",
-      "date": "Fri, 01 Jan 2027 15:20:04 +0000"
-    },
-    {
-      "fuente": "AllAfrica",
-      "region": "África",
-      "tipo": "noticia",
-      "title": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
-      "link": "https://allafrica.com/stories/202701010196.html",
-      "date": "Fri, 01 Jan 2027 15:18:52 GMT"
-    },
-    {
-      "fuente": "Business Standard",
-      "region": "India",
-      "tipo": "noticia",
-      "title": "President Murmu gives assent to three GST Bills to ease compliance burden",
-      "link": "https://www.business-standard.com/economy/news/president-murmu-gives-assent-to-three-gst-bills-to-ease-compliance-burden-127010100986_1.html",
-      "date": "Fri, 01 Jan 2027 20:35:48 +0530"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "MLS Enters Fresh Stadium Era Under New Commissioner",
-      "link": "https://www.forbes.com/sites/timnewcomb/2027/01/01/mls-enters-fresh-stadium-era-under-new-commissioner/",
-      "date": "Fri, 01 Jan 2027 10:00:00 -0500"
-    },
-    {
-      "fuente": "Forbes Business",
-      "region": "Global",
-      "tipo": "noticia",
-      "title": "Lady Gaga Celebrates Two Impressive Chart Milestones In The Same Week",
-      "link": "https://www.forbes.com/sites/hughmcintyre/2027/01/01/lady-gaga-celebrates-two-impressive-chart-milestones-in-the-same-week/",
-      "date": "Fri, 01 Jan 2027 10:00:00 -0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
-      "link": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
-      "date": "Fri, 01 Jan 2027 19:52:15 +0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Sudanese forced to abandon their elderly as they flee fighting in former haven",
-      "link": "https://www.al-monitor.com/originals/2027/01/sudanese-forced-abandon-their-elderly-they-flee-fighting-former-haven",
-      "date": "2027-01-01T09:30:27-0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-      "link": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
-      "date": "Fri, 01 Jan 2027 19:17:29 +0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
-      "link": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
-      "date": "Fri, 01 Jan 2027 19:02:26 +0500"
     }
   ],
   "feeds_status": [
