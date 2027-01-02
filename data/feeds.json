@@ -1,23 +1,287 @@
 {
-  "generated": "2027-01-02T09:27:35.322Z",
+  "generated": "2027-01-02T12:28:28.226Z",
   "max_total": 40,
   "max_per_feed": 4,
   "items": [
     {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Iran Is President Trump’s War",
+      "link": "https://www.nationalreview.com/article/iran-is-president-trump-s-war",
+      "date": "Sat, 02 Jan 2027 12:26:30 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
       "tipo": "noticia",
-      "title": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
-      "link": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
-      "date": "Sat, 02 Jan 2027 14:23:40 +0500"
+      "title": "US embassy in Doha and Riyadh targeted by drones as Iran launches wave of retaliatory strikes",
+      "link": "https://www.middleeasteye.net/news/drone-hits-us-embassy-qatar-iran-launches-wave-retaliatory-strikes-across-gulf",
+      "date": "Sat, 02 Jan 2027 12:23:45 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Debris from interception kills 12 in Saudi Arabia's capital",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-interception-kills-12-saudi-arabias-capital",
+      "date": "Sat, 02 Jan 2027 12:21:41 +0000"
     },
     {
       "fuente": "Dawn",
       "region": "Asia del Sur",
       "tipo": "noticia",
-      "title": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
-      "link": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
-      "date": "Sat, 02 Jan 2027 14:21:04 +0500"
+      "title": "As city takes to running, Karachi Marathon set for record turnout",
+      "link": "https://www.dawn.com/news/2055309/as-city-takes-to-running-karachi-marathon-set-for-record-turnout",
+      "date": "Sat, 02 Jan 2027 17:12:39 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+      "link": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+      "date": "Sat, 02 Jan 2027 12:08:19 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 12:08:01 +0000"
+    },
+    {
+      "fuente": "The Moscow Times",
+      "region": "Rusia",
+      "tipo": "noticia",
+      "title": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+      "link": "https://www.themoscowtimes.com/2027/01/02/russia-condemns-renewed-us-israeli-strikes-on-iran-a812652",
+      "date": "Sat, 02 Jan 2027 12:05:33 GMT"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+      "link": "https://www.dawn.com/news/2055541/us-strikes-in-iran-what-is-the-mother-of-all-bombs",
+      "date": "Sat, 02 Jan 2027 17:02:34 +0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3380119/us-pressure-south-china-sea-will-not-ease-despite-cuba-strikes-leading-scholar-says",
+      "date": "Sat, 02 Jan 2027 12:00:10 +0000"
+    },
+    {
+      "fuente": "Latinoamérica21",
+      "region": "LATAM",
+      "tipo": "opinion",
+      "title": "El Estado como patrimonio familiar: la fórmula de poder de Trump",
+      "link": "https://latinoamerica21.com/es/el-estado-como-patrimonio-familiar-la-formula-de-poder-de-trump/",
+      "date": "Sat, 02 Jan 2027 12:00:00 +0000"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "US Embassy in Riyadh ablaze after drone attack",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-ablaze-after-drone-attack",
+      "date": "Sat, 02 Jan 2027 11:58:17 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 11:54:55 +0000"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Reaction to renewed US and Israeli strikes on Iran",
+      "link": "https://www.al-monitor.com/originals/2027/01/reaction-renewed-us-and-israeli-strikes-iran",
+      "date": "2027-01-02T06:46:30-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+      "link": "https://www.al-monitor.com/originals/2027/01/trumps-new-iran-strikes-test-democrats-power-rein-his-military-ambitions",
+      "date": "2027-01-02T06:46:30-0500"
+    },
+    {
+      "fuente": "Middle East Eye",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Israel seals off Al-Aqsa Mosque to Muslim worshippers amid attacks on Iran",
+      "link": "https://www.middleeasteye.net/news/israel-closes-al-aqsa-mosque-muslim-worshippers-amid-attacks-iran",
+      "date": "Sat, 02 Jan 2027 11:45:20 +0000"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "Iran’s top security official vows retaliation",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 11:38:43 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+      "link": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+      "date": "Sat, 02 Jan 2027 16:35:15 +0500"
+    },
+    {
+      "fuente": "El Tiempo",
+      "region": "LATAM",
+      "tipo": "noticia",
+      "title": "La otra violencia que superó al crimen en Medellín: ¿por qué las vías ya matan más que los homicidios?",
+      "link": "https://www.eltiempo.com/colombia/medellin/la-otra-violencia-que-supero-al-crimen-en-medellin-por-que-las-vias-ya-matan-mas-que-los-homicidios-3613160",
+      "date": "2027-01-02T06:32:59-05:00"
+    },
+    {
+      "fuente": "Forbes Business",
+      "region": "Global",
+      "tipo": "noticia",
+      "title": "America’s Top Architects: Exercising Architectural Restraint At A Utah Mountain Retreat",
+      "link": "https://www.forbes.com/sites/fredalbert/2027/01/02/americas-top-architects-exercising-architectural-restraint-at-a-utah-mountain-retreat/",
+      "date": "Sat, 02 Jan 2027 06:30:00 -0500"
+    },
+    {
+      "fuente": "Al Jazeera",
+      "region": "Oriente Medio",
+      "tipo": "noticia",
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 11:19:59 +0000"
+    },
+    {
+      "fuente": "The Jerusalem Post",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "The war we cannot see: What is happening behind Iran's internet blackout? - comment",
+      "link": "https://www.jpost.com/opinion/article-920109",
+      "date": "Sat, 02 Jan 2027 11:17:40 GMT"
+    },
+    {
+      "fuente": "The Bulwark",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Sarah Saw the GOP Collapse Coming but Couldn’t Quite Believe It (w/ Conor Kilgore)",
+      "link": "https://www.thebulwark.com/p/sarah-saw-the-gop-collapse-coming",
+      "date": "Sat, 02 Jan 2027 11:01:51 GMT"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "The U.S. Must Be Ready to Deploy a Modern Nuclear ICBM Force",
+      "link": "https://www.nationalreview.com/article/the-u-s-must-be-ready-to-deploy-a-modern-nuclear-icbm-force",
+      "date": "Sat, 02 Jan 2027 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Van Eyck’s Portraits, on View in London",
+      "link": "https://www.nationalreview.com/article/van-eyck-s-portraits-on-view-in-london",
+      "date": "Sat, 02 Jan 2027 11:00:00 +0000"
+    },
+    {
+      "fuente": "National Review",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "America Didn’t Bring War to Ukraine",
+      "link": "https://www.nationalreview.com/article/america-didn-t-bring-war-to-ukraine",
+      "date": "Sat, 02 Jan 2027 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Florida Democrats walk political tightrope over Trump's Cuba strikes",
+      "link": "https://thehill.com/homenews/state-watch/6310738-florida-democrats-trump-cuba-strike/",
+      "date": "Sat, 02 Jan 2027 11:00:00 +0000"
+    },
+    {
+      "fuente": "The Hill",
+      "region": "EE.UU.",
+      "tipo": "opinion",
+      "title": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
+      "link": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
+      "date": "Sat, 02 Jan 2027 11:00:00 +0000"
+    },
+    {
+      "fuente": "Dawn",
+      "region": "Asia del Sur",
+      "tipo": "noticia",
+      "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
+      "link": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+      "date": "Sat, 02 Jan 2027 15:58:55 +0500"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "PAL, Cebu Pacific cancel Middle East flights amid renewed US-Israel strikes on Iran",
+      "link": "https://www.rappler.com/business/flight-cancellations-us-israel-strikes-iran-january-2027/",
+      "date": "Sat, 02 Jan 2027 18:49:03 +0800"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy",
+      "link": "https://www.al-monitor.com/originals/2027/01/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy",
+      "date": "2027-01-02T05:46:30-0500"
+    },
+    {
+      "fuente": "Al-Monitor",
+      "region": "Oriente Medio",
+      "tipo": "opinion",
+      "title": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy",
+      "link": "https://www.al-monitor.com/originals/2027/01/eu-says-escalation-middle-east-threatens-global-peace-urges-return-diplomacy",
+      "date": "2027-01-02T05:46:30-0500"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Eyeing China, US turns to Asian allies to plug weapons production gaps",
+      "link": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps",
+      "date": "Sat, 02 Jan 2027 10:05:05 +0000"
+    },
+    {
+      "fuente": "SCMP",
+      "region": "China",
+      "tipo": "noticia",
+      "title": "Chinese man jailed for killing debt collector to protect mum now owns stores, has family",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3380092/chinese-man-jailed-killing-debt-collector-protect-mum-now-owns-stores-has-family",
+      "date": "Sat, 02 Jan 2027 10:00:11 +0000"
+    },
+    {
+      "fuente": "Rappler",
+      "region": "Sudeste asiático",
+      "tipo": "noticia",
+      "title": "The Philippines’ new spy law goes too far. And not far enough.",
+      "link": "https://www.rappler.com/voices/thought-leaders/philippines-spy-law-new-espionage-act/",
+      "date": "Sat, 02 Jan 2027 17:50:41 +0800"
+    },
+    {
+      "fuente": "Astana Times",
+      "region": "Asia central",
+      "tipo": "noticia",
+      "title": "Kazakhstan Reports 12 Flight Cancellations Amid Middle East Airspace Restrictions",
+      "link": "https://astanatimes.com/2027/01/kazakhstan-reports-12-flight-cancellations-amid-middle-east-airspace-restrictions/",
+      "date": "2027-01-02T09:48:26Z"
     },
     {
       "fuente": "Rappler",
@@ -28,84 +292,12 @@
       "date": "Sat, 02 Jan 2027 17:15:34 +0800"
     },
     {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran pledges military response after new US-Israel attacks on key officials",
-      "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
-      "date": "Sat, 02 Jan 2027 09:03:12 +0000"
-    },
-    {
       "fuente": "RNZ",
       "region": "Oceanía",
       "tipo": "noticia",
       "title": "Lower Hutt to 'assess damage' after heavy rain",
       "link": "https://www.rnz.co.nz/news/emergencies_local/3406032/lower-hutt-to-assess-damage-after-heavy-rain",
       "date": "Sat, 02 Jan 2027 22:01:00 +1300"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
-      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
-      "date": "Sat, 02 Jan 2027 08:57:50 +0000"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
-      "date": "Sat, 02 Jan 2027 08:48:47 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-      "link": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news",
-      "date": "2027-01-02T03:46:29-0500"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
-      "link": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
-      "date": "Sat, 02 Jan 2027 13:44:34 +0500"
-    },
-    {
-      "fuente": "Al Jazeera",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
-      "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
-      "date": "Sat, 02 Jan 2027 08:42:48 +0000"
-    },
-    {
-      "fuente": "Dawn",
-      "region": "Asia del Sur",
-      "tipo": "noticia",
-      "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
-      "link": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
-      "date": "Sat, 02 Jan 2027 13:35:15 +0500"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iran's Pezeshkian vows 'crushing' response to US-Israeli attacks",
-      "link": "https://www.middleeasteye.net/news/irans-pezeshkian-vows-crushing-response-us-israeli-attacks",
-      "date": "Sat, 02 Jan 2027 08:31:10 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Food delivery riders deserve proper work protection, not just sympathy",
-      "link": "https://www.scmp.com/opinion/china-opinion/article/3379953/food-delivery-riders-deserve-proper-work-protection-not-just-sympathy",
-      "date": "Sat, 02 Jan 2027 08:30:08 +0000"
     },
     {
       "fuente": "ABC News Australia",
@@ -130,198 +322,6 @@
       "title": "With Labor-funded EV trucks, Australia stops!",
       "link": "https://www.spectator.com.au/2027/01/with-labor-funded-ev-trucks-australia-stops/",
       "date": "Sat, 02 Jan 2027 08:14:42 +0000"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Saudi Arabia issues all-clear in Al-Kharj and Riyadh City",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-issues-all-clear-al-kharj-and-riyadh-city",
-      "date": "Sat, 02 Jan 2027 08:05:01 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "China’s car industry braces for perilous 2027 with no demand spark in sight",
-      "link": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
-      "date": "Sat, 02 Jan 2027 08:00:11 +0000"
-    },
-    {
-      "fuente": "Astana Times",
-      "region": "Asia central",
-      "tipo": "noticia",
-      "title": "Kazakhstan Calls for Diplomacy Amid Middle East Escalation, Issues Travel Advisory for Citizens",
-      "link": "https://astanatimes.com/2027/01/kazakhstan-calls-for-diplomacy-amid-middle-east-escalation-issues-travel-advisory-for-citizens/",
-      "date": "2027-01-02T07:59:39Z"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Morning recap",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-185",
-      "date": "Sat, 02 Jan 2027 07:55:00 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Last 9 of 17 defendants in fatal Kowloon Peak landslide case charged, denied bail",
-      "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380118/last-9-17-defendants-fatal-kowloon-peak-landslide-case-charged-denied-bail",
-      "date": "Sat, 02 Jan 2027 07:54:49 +0000"
-    },
-    {
-      "fuente": "SCMP",
-      "region": "China",
-      "tipo": "noticia",
-      "title": "Why fresh US-Israel strikes on Iran risk a forever war under ‘reckless’ Trump",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
-      "date": "Sat, 02 Jan 2027 07:52:26 +0000"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Analysis-With strikes on Cuba and Iran Trump looks past risks to his legacy",
-      "link": "https://www.al-monitor.com/originals/2027/01/analysis-strikes-cuba-and-iran-trump-looks-past-risks-his-legacy",
-      "date": "2027-01-02T02:46:27-0500"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Trump may be giving Iran its 1945 – opinion",
-      "link": "https://www.jpost.com/opinion/article-920095",
-      "date": "Sat, 02 Jan 2027 07:46:08 GMT"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "3 deaths, 802 injuries due to firecrackers in 2027 New Year revelry — DOH",
-      "link": "https://www.rappler.com/philippines/doh-firecracker-related-injuries-deaths-new-year-january-2-2027/",
-      "date": "Sat, 02 Jan 2027 15:44:54 +0800"
-    },
-    {
-      "fuente": "Middle East Eye",
-      "region": "Oriente Medio",
-      "tipo": "noticia",
-      "title": "Iranian missile attack triggers alert at British base in Cyprus, report says",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-missile-attack-triggers-alert-british-base-cyprus-report-says",
-      "date": "Sat, 02 Jan 2027 07:31:24 +0000"
-    },
-    {
-      "fuente": "The Spectator Australia",
-      "region": "Oceanía",
-      "tipo": "opinion",
-      "title": "Australia’s education system can be saved",
-      "link": "https://www.spectator.com.au/2027/01/australias-education-system-can-be-saved/",
-      "date": "Sat, 02 Jan 2027 07:25:46 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "US restricts China’s access to AI chips following Nvidia scandal",
-      "link": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
-      "date": "Sat, 02 Jan 2027 15:19:49 +0800"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Cummins fronts sandpaper forum as CEO says saga has taken a toll on players",
-      "link": "https://www.abc.net.au/news/2027-01-02/pat-cummins-part-of-sandpapergate-open-forum/107551636",
-      "date": "Sat, 02 Jan 2027 07:16:32 +0000"
-    },
-    {
-      "fuente": "RNZ",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "New Zealanders told not to travel to Middle East",
-      "link": "https://www.rnz.co.nz/news/emergency/3404459/new-zealanders-told-not-to-travel-to-middle-east",
-      "date": "Sat, 02 Jan 2027 20:04:53 +1300"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
-      "link": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-says-iran-confirms-attacks-fordow-nuclear-facility",
-      "date": "2027-01-02T01:46:30-0500"
-    },
-    {
-      "fuente": "Al-Monitor",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
-      "link": "https://www.al-monitor.com/originals/2027/01/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development",
-      "date": "2027-01-02T01:46:30-0500"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Trump delivered a lethal message to Iran in defiance of new Congress",
-      "link": "https://www.abc.net.au/news/2027-01-02/the-message-behind-trump-s-strike-on-iran/107551248",
-      "date": "Sat, 02 Jan 2027 06:28:04 +0000"
-    },
-    {
-      "fuente": "Confidencial",
-      "region": "LATAM",
-      "tipo": "opinion",
-      "title": "Ante la ausencia definitiva de Daniel Ortega en Nicaragua",
-      "link": "https://confidencial.digital/opinion/ante-la-ausencia-definitiva-de-daniel-ortega-en-nicaragua/",
-      "date": "Sat, 02 Jan 2027 06:15:00 +0000"
-    },
-    {
-      "fuente": "ABC News Australia",
-      "region": "Oceanía",
-      "tipo": "noticia",
-      "title": "Sydney rock oyster has new competition in Queensland",
-      "link": "https://www.abc.net.au/news/2027-01-02/qld-sunshine-oyster-launched-for-queensland/107551262",
-      "date": "Sat, 02 Jan 2027 06:14:22 +0000"
-    },
-    {
-      "fuente": "Rappler",
-      "region": "Sudeste asiático",
-      "tipo": "noticia",
-      "title": "Trump cites alleged Iranian fentanyl threat to justify new airstrikes",
-      "link": "https://www.rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes/",
-      "date": "Sat, 02 Jan 2027 13:05:29 +0800"
-    },
-    {
-      "fuente": "The Jerusalem Post",
-      "region": "Oriente Medio",
-      "tipo": "opinion",
-      "title": "Eisenkot must not break the trust Netanyahu built between Israel and the Iranian people - opinion",
-      "link": "https://www.jpost.com/opinion/article-919932",
-      "date": "Sat, 02 Jan 2027 04:22:42 GMT"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Read: White House declassifies intelligence documents on Iran",
-      "link": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
-      "date": "Sat, 02 Jan 2027 03:55:15 +0000"
-    },
-    {
-      "fuente": "The Hill",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
-      "link": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
-      "date": "Sat, 02 Jan 2027 03:51:54 +0000"
-    },
-    {
-      "fuente": "National Review",
-      "region": "EE.UU.",
-      "tipo": "opinion",
-      "title": "In Iran and Cuba, a President Unbound",
-      "link": "https://www.nationalreview.com/article/in-iran-and-cuba-a-president-unbound",
-      "date": "Sat, 02 Jan 2027 03:49:24 +0000"
     }
   ],
   "feeds_status": [
